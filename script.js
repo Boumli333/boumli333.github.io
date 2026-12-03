@@ -67,7 +67,7 @@ const PROJECTS = [
     en: { name: "Unity Game", desc: "A small game built in Unity as part of the BTS SIO program.", tags: ["Unity", "C#"] },
   },
   {
-    link: "#",
+    link: "https://naohed.fr/",
     fr: { name: "Site Nao'Hed", desc: "Site web de l'association Nao'Hed, dont Lucas est président-fondateur.", tags: ["Web", "Asso"] },
     en: { name: "Nao'Hed Website", desc: "Website for Nao'Hed, the association Lucas founded and presides over.", tags: ["Web", "Club"] },
   },
@@ -78,8 +78,8 @@ const PROJECTS = [
 // Remplace les deux exemples ci-dessous par tes vraies certifications.
 const CERTIFICATIONS = [
   {
-    link: "#",
-    fr: { name: "Certification 1", desc: "[Décris ici la certification : organisme, date d'obtention, compétences validées.]", tags: ["À compléter"] },
+    link: "https://tryhackme.com/p/debruyne.lucas",
+    fr: { name: "TryHackMe", desc: "85 Salles complétées et 12534 points à l'heure actuelle, voici mon profil !", tags: ["Cybersecurité"] },
     en: { name: "Certification 1", desc: "[Describe the certification here: issuing body, date obtained, skills validated.]", tags: ["To fill in"] },
   },
   {
