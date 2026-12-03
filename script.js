@@ -628,23 +628,30 @@ function renderIcons(){
    MOTEUR I18N
    ========================================================= */
 
+// Repli en mémoire si le navigateur bloque localStorage (mode privé, cookies bloqués, aperçu sandboxé…)
+let memoryLang = null;
+
 function getLang(){
+  let saved = memoryLang;
+  try { saved = localStorage.getItem('site-lang') || saved; } catch (e) {}
+  if (saved && TRANSLATIONS[saved]) return saved;
   return 'fr';
 }
 
 function setLangStorage(lang){
-  localStorage.setItem('site-lang', lang);
+  memoryLang = lang;
+  try { localStorage.setItem('site-lang', lang); } catch (e) {}
 }
 
 function t(key){
-  const lang = 'fr';
+  const lang = getLang();
   const val = TRANSLATIONS[lang] && TRANSLATIONS[lang][key];
   if (val !== undefined) return val;
   return (TRANSLATIONS.fr && TRANSLATIONS.fr[key]) || '';
 }
 
 function applyTranslations(){
-  const lang = 'fr';
+  const lang = getLang();
   document.documentElement.setAttribute('lang', lang);
 
   document.querySelectorAll('[data-i18n]').forEach(el => {
@@ -672,7 +679,7 @@ function applyTranslations(){
 }
 
 function updateLangSwitcherUI(){
-  const lang = 'fr';
+  const lang = getLang();
   document.querySelectorAll('#lang-current').forEach(el => {
     el.textContent = lang.toUpperCase();
   });
@@ -761,7 +768,7 @@ function hpColor(level, max){
 }
 
 function renderSkills(){
-  const lang = 'fr';
+  const lang = getLang();
   const skillsList = document.getElementById('skills-list');
   if (skillsList){
     skillsList.innerHTML = '';
@@ -829,7 +836,7 @@ let activeProjectIndex = 0;
 let activeTagFilter = 'all';
 
 function renderProjects(){
-  const lang = 'fr';
+  const lang = getLang();
   const isCerts = document.body.dataset.collection === 'certifications';
   const ITEMS = isCerts ? CERTIFICATIONS : PROJECTS;
   const K = isCerts ? 'certs' : 'projects';
@@ -979,19 +986,23 @@ function initMenuToggle(){
   });
 }
 
+// Lance fn quand le DOM est prêt — même si le script est chargé après DOMContentLoaded
+function onReady(fn){
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn);
+  else fn();
+}
+
 // Highlight current nav link based on filename
 (function markActiveNav(){
   const path = location.pathname.split('/').pop() || 'index.html';
-  document.addEventListener('DOMContentLoaded', () => {
+  onReady(() => {
     document.querySelectorAll('.ingame-menu a').forEach(a => {
       if (a.getAttribute('href') === path) a.classList.add('active');
     });
-    applyTranslations();
-    renderSkills();
-    renderProjects();
-    renderIcons();
-    initLangSwitcher();
-    initMenuToggle();
-    restartHomeIntro();
+    // Chaque étape est isolée : si l'une échoue, les autres fonctionnent quand même
+    [applyTranslations, renderSkills, renderProjects, renderIcons, initLangSwitcher, initMenuToggle, restartHomeIntro]
+      .forEach(step => {
+        try { step(); } catch (e) { console.error('[portfolio] ' + step.name + ' a échoué :', e); }
+      });
   });
 })();
