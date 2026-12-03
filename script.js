@@ -631,11 +631,32 @@ function renderIcons(){
 // Repli en mémoire si le navigateur bloque localStorage (mode privé, cookies bloqués, aperçu sandboxé…)
 let memoryLang = null;
 
+// Langue passée dans l'adresse (ex. about.html?lang=en) : fonctionne même sans stockage navigateur
+function langFromUrl(){
+  try {
+    const l = new URLSearchParams(location.search).get('lang');
+    return l && TRANSLATIONS[l] ? l : null;
+  } catch (e) { return null; }
+}
+
+// Priorité : choix fait sur cette page > ?lang= dans l'adresse > localStorage > français
 function getLang(){
-  let saved = memoryLang;
-  try { saved = localStorage.getItem('site-lang') || saved; } catch (e) {}
-  if (saved && TRANSLATIONS[saved]) return saved;
-  return 'fr';
+  let lang = memoryLang || langFromUrl();
+  if (!lang) { try { lang = localStorage.getItem('site-lang'); } catch (e) {} }
+  return (lang && TRANSLATIONS[lang]) ? lang : 'fr';
+}
+
+// Ajoute ?lang=xx à tous les liens internes (.html) pour garder la langue d'une page à l'autre
+function decorateLinks(){
+  const lang = getLang();
+  document.querySelectorAll('a[href]').forEach(a => {
+    if (!a.dataset.baseHref) {
+      const href = a.getAttribute('href');
+      if (!/^(?![a-z][a-z0-9+.-]*:|#)[^?#]*\.html$/i.test(href)) return;
+      a.dataset.baseHref = href;
+    }
+    a.setAttribute('href', a.dataset.baseHref + '?lang=' + lang);
+  });
 }
 
 function setLangStorage(lang){
@@ -676,6 +697,7 @@ function applyTranslations(){
   if (titleKey) document.title = t(titleKey);
 
   updateLangSwitcherUI();
+  decorateLinks();
 }
 
 function updateLangSwitcherUI(){
@@ -898,6 +920,7 @@ function renderProjects(){
       <div class="proj-tags">${loc.tags.map(tag => `<span class="tag">${tag}</span>`).join('')}</div>
       <a class="proj-link" href="${p.link}"${(p.link.startsWith('http') || p.link.endsWith('.pdf')) ? ' target="_blank" rel="noopener"' : ''}>${p.link === '#' ? t(K + '.link.pending') : t(K + '.link.view')}</a>
     `;
+    decorateLinks();
   }
 
   const slotByIndex = {};
@@ -999,6 +1022,8 @@ function onReady(fn){
     document.querySelectorAll('.ingame-menu a').forEach(a => {
       if (a.getAttribute('href') === path) a.classList.add('active');
     });
+    const urlLang = langFromUrl();
+    if (urlLang) setLangStorage(urlLang);
     // Chaque étape est isolée : si l'une échoue, les autres fonctionnent quand même
     [applyTranslations, renderSkills, renderProjects, renderIcons, initLangSwitcher, initMenuToggle, restartHomeIntro]
       .forEach(step => {
