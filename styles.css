@@ -77,6 +77,7 @@ img{max-width:100%;display:block;}
 }
 @keyframes blink2{0%,90%,100%{opacity:1;}95%{opacity:.3;}}
 .status-right{
+  margin-left:auto;
   display:flex;
   align-items:center;
   gap:14px;
@@ -99,41 +100,85 @@ img{max-width:100%;display:block;}
 .lang-btn:hover{background:var(--gold);color:var(--night);}
 .lang-menu{
   position:absolute;
-  top:calc(100% + 6px);
+  top:calc(100% + 8px);
   right:0;
-  background:var(--cream);
-  border:3px solid var(--border);
-  padding:6px;
+  width:230px;
   list-style:none;
   margin:0;
-  min-width:150px;
+  padding:0 6px 6px;
   z-index:300;
-  box-shadow:4px 4px 0 rgba(0,0,0,.5);
+  /* texture : trame en damier sur fond crème, comme les boîtes du site */
+  background-color:var(--cream);
+  background-image:
+    linear-gradient(45deg, var(--cream-2) 25%, transparent 25%, transparent 75%, var(--cream-2) 75%),
+    linear-gradient(45deg, var(--cream-2) 25%, transparent 25%, transparent 75%, var(--cream-2) 75%);
+  background-size:8px 8px;
+  background-position:0 0, 4px 4px;
+  border:4px solid var(--border);
+  box-shadow:inset 0 0 0 2px var(--gold), 5px 5px 0 rgba(0,0,0,.5);
 }
 .lang-menu[hidden]{display:none;}
-.lang-menu li{margin:0;}
+.lang-menu li{margin:0 0 4px;}
+.lang-menu li:last-child{margin-bottom:0;}
+/* bandeau « ciel + herbe », rappel de l'en-tête des pages */
+.lang-menu .lang-menu-title{
+  margin:0 -6px 6px;
+  padding:10px 8px 12px;
+  text-align:center;
+  font-size:9px;
+  color:var(--white);
+  text-shadow:2px 2px 0 var(--ink);
+  background:
+    repeating-linear-gradient(90deg, var(--route-dark) 0 4px, transparent 4px 8px) bottom/100% 4px no-repeat,
+    linear-gradient(to bottom, #7fb8c9 0 65%, var(--route) 65% 100%);
+  border-bottom:3px solid var(--border);
+}
 .lang-menu button{
+  --accent:var(--route);
   width:100%;
   text-align:left;
-  background:none;
-  border:none;
+  background:var(--white);
+  border:2px solid var(--border);
+  border-left:8px solid var(--accent);
   color:var(--ink);
   font-family:'VT323', monospace;
-  font-size:18px;
-  padding:8px 10px;
+  font-size:19px;
+  line-height:1.2;
+  padding:7px 8px;
   cursor:pointer;
   display:flex;
   align-items:center;
-  gap:8px;
+  gap:10px;
+  box-shadow:2px 2px 0 rgba(0,0,0,.25);
+  transition:transform .08s ease;
 }
-.lang-menu button:hover{background:var(--rose);color:var(--white);}
-.lang-menu button.active{background:var(--route);color:var(--white);}
-.lang-menu button .flag{
-  font-family:'Press Start 2P', monospace;
-  font-size:9px;
-  opacity:.7;
-  min-width:24px;
+.lang-menu button[data-lang="fr"]{--accent:#2b4c9b;}
+.lang-menu button[data-lang="en"]{--accent:#7a4fa0;}
+.lang-menu button[data-lang="es"]{--accent:#e08a3c;}
+.lang-menu button[data-lang="de"]{--accent:#3a3a3a;}
+.lang-menu button[data-lang="pt"]{--accent:#2f7d46;}
+.lang-menu button[data-lang="it"]{--accent:#4fa21e;}
+.lang-menu button[data-lang="nl"]{--accent:#d64545;}
+.lang-menu button:hover,
+.lang-menu button:focus-visible{
+  background:repeating-linear-gradient(135deg, var(--rose) 0 6px, #e3a3b5 6px 12px);
+  transform:translateX(-2px);
 }
+.lang-menu button:focus-visible{outline:3px solid var(--ink);outline-offset:-1px;}
+.lang-menu button.active{
+  background:repeating-linear-gradient(135deg, var(--gold) 0 6px, #f2c866 6px 12px);
+}
+.lang-menu .flag{
+  flex:0 0 auto;
+  width:28px;
+  border:2px solid var(--ink);
+  display:flex;
+}
+.lang-menu .flag svg{width:100%;height:auto;display:block;}
+.lang-menu .lang-name{flex:1;}
+.lang-menu .lang-code{font-family:'Press Start 2P', monospace;font-size:8px;}
+.lang-menu button.active .lang-code::before{content:"▶ ";}
+@media (prefers-reduced-motion: reduce){.lang-menu button{transition:none;}}
 
 /* ---------- nav (in-game pause menu) ---------- */
 .status-left{
@@ -643,3 +688,14 @@ footer.site-footer{background:#0e1026;color:#8f8ab0;text-align:center;padding:20
 .icon-lg{font-size:28px;}
 .icon-md{font-size:20px;}
 .icon-sm{font-size:14px;}
+
+/* ---------- mots longs (allemand, néerlandais…) et petits écrans ---------- */
+.about-grid{grid-template-columns:minmax(0,1fr);}
+.dialog-box,.section-title,.quick-card{overflow-wrap:break-word;hyphens:auto;min-width:0;}
+.section-title{overflow-wrap:anywhere;}
+.save-slot > span:last-child{min-width:0;overflow-wrap:anywhere;}
+.page-nav{flex-wrap:wrap;}
+.page-nav a{min-width:0;overflow-wrap:anywhere;}
+@media (max-width:480px){
+  .page-nav a{flex-basis:100%;}
+}
