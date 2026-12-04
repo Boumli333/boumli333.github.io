@@ -26,6 +26,31 @@ const PROFILE_LANGUAGES = {
     { name: "German", level: "Intermediate" },
     { name: "Breton", level: "Beginner" },
   ],
+  es: [
+    { name: "Inglés", level: "Avanzado" },
+    { name: "Alemán", level: "Intermedio" },
+    { name: "Bretón", level: "Principiante" },
+  ],
+  de: [
+    { name: "Englisch", level: "Fortgeschritten" },
+    { name: "Deutsch", level: "Mittelstufe" },
+    { name: "Bretonisch", level: "Anfänger" },
+  ],
+  pt: [
+    { name: "Inglês", level: "Avançado" },
+    { name: "Alemão", level: "Intermédio" },
+    { name: "Bretão", level: "Iniciante" },
+  ],
+  it: [
+    { name: "Inglese", level: "Avanzato" },
+    { name: "Tedesco", level: "Intermedio" },
+    { name: "Bretone", level: "Principiante" },
+  ],
+  nl: [
+    { name: "Engels", level: "Gevorderd" },
+    { name: "Duits", level: "Gemiddeld" },
+    { name: "Bretons", level: "Beginner" },
+  ],
 };
 
 // Pré-remplis depuis le CV — remplace "link" par tes vraies URLs (GitHub, démo…)
@@ -35,41 +60,81 @@ const PROJECTS = [
     link: "stage.html",
     fr: { name: "Stage — IP Développement", desc: "Présentation de mon stage : l'entreprise IP Développement et les missions que j'y ai menées.", tags: ["Stage"] },
     en: { name: "Internship — IP Développement", desc: "Overview of my internship: the company IP Développement and the tasks I worked on.", tags: ["Internship"] },
+    es: { name: "Prácticas — IP Développement", desc: "Presentación de mis prácticas: la empresa IP Développement y las tareas que realicé.", tags: ["Prácticas"] },
+    de: { name: "Praktikum — IP Développement", desc: "Mein Praktikum: das Unternehmen IP Développement und meine Aufgaben dort.", tags: ["Praktikum"] },
+    pt: { name: "Estágio — IP Développement", desc: "Apresentação do meu estágio: a empresa IP Développement e as tarefas que realizei.", tags: ["Estágio"] },
+    it: { name: "Stage — IP Développement", desc: "Presentazione del mio stage: l’azienda IP Développement e le attività svolte.", tags: ["Stage"] },
+    nl: { name: "Stage — IP Développement", desc: "Over mijn stage: het bedrijf IP Développement en de taken die ik uitvoerde.", tags: ["Stage"] },
   },
   {
     link: "#",
     fr: { name: "Dijkstra Métro", desc: "Optimiseur de trajet dans le métro parisien basé sur l'algorithme de Dijkstra.", tags: ["Python", "Algo"] },
     en: { name: "Paris Metro Optimizer", desc: "Route optimizer for the Paris metro, built on Dijkstra's algorithm.", tags: ["Python", "Algorithm"] },
+    es: { name: "Metro Dijkstra", desc: "Optimizador de rutas del metro de París basado en el algoritmo de Dijkstra.", tags: ["Python", "Algoritmo"] },
+    de: { name: "Dijkstra-Metro", desc: "Routenoptimierer für die Pariser Metro auf Basis des Dijkstra-Algorithmus.", tags: ["Python", "Algorithmus"] },
+    pt: { name: "Metrô Dijkstra", desc: "Otimizador de trajetos no metrô de Paris baseado no algoritmo de Dijkstra.", tags: ["Python", "Algoritmo"] },
+    it: { name: "Metro Dijkstra", desc: "Ottimizzatore di percorsi nella metro di Parigi basato sull’algoritmo di Dijkstra.", tags: ["Python", "Algoritmo"] },
+    nl: { name: "Dijkstra-metro", desc: "Routeoptimalisatie voor de metro van Parijs op basis van het algoritme van Dijkstra.", tags: ["Python", "Algoritme"] },
   },
   {
     link: "#",
     fr: { name: "Football Manager", desc: "Jeu de gestion de club de football inspiré de Football Manager.", tags: ["Python"] },
     en: { name: "Football Manager", desc: "A football club management game inspired by Football Manager.", tags: ["Python"] },
+    es: { name: "Football Manager", desc: "Juego de gestión de un club de fútbol inspirado en Football Manager.", tags: ["Python"] },
+    de: { name: "Football Manager", desc: "Fußball-Managerspiel, inspiriert von Football Manager.", tags: ["Python"] },
+    pt: { name: "Football Manager", desc: "Jogo de gestão de um clube de futebol inspirado em Football Manager.", tags: ["Python"] },
+    it: { name: "Football Manager", desc: "Gioco gestionale di una squadra di calcio ispirato a Football Manager.", tags: ["Python"] },
+    nl: { name: "Football Manager", desc: "Voetbalmanagementspel geïnspireerd op Football Manager.", tags: ["Python"] },
   },
   {
     link: "#",
     fr: { name: "FUT Card Generator", desc: "Page web permettant de générer sa propre carte FIFA Ultimate Team.", tags: ["HTML", "JS"] },
     en: { name: "FUT Card Generator", desc: "A web page that generates your own FIFA Ultimate Team card.", tags: ["HTML", "JS"] },
+    es: { name: "Generador de cartas FUT", desc: "Página web para generar tu propia carta de FIFA Ultimate Team.", tags: ["HTML", "JS"] },
+    de: { name: "FUT-Kartengenerator", desc: "Webseite zum Erstellen der eigenen FIFA-Ultimate-Team-Karte.", tags: ["HTML", "JS"] },
+    pt: { name: "Gerador de cartas FUT", desc: "Página web para gerar a sua própria carta FIFA Ultimate Team.", tags: ["HTML", "JS"] },
+    it: { name: "Generatore di carte FUT", desc: "Pagina web per creare la propria carta FIFA Ultimate Team.", tags: ["HTML", "JS"] },
+    nl: { name: "FUT-kaartgenerator", desc: "Webpagina om je eigen FIFA Ultimate Team-kaart te maken.", tags: ["HTML", "JS"] },
   },
   {
     link: "#",
     fr: { name: "Jeu du Craps", desc: "Implémentation du jeu de dés « Craps » avec gestion des mises.", tags: ["C#"] },
     en: { name: "Craps Game", desc: "Implementation of the dice game Craps, with bet management.", tags: ["C#"] },
+    es: { name: "Juego de Craps", desc: "Implementación del juego de dados Craps con gestión de apuestas.", tags: ["C#"] },
+    de: { name: "Craps-Spiel", desc: "Umsetzung des Würfelspiels Craps mit Verwaltung der Einsätze.", tags: ["C#"] },
+    pt: { name: "Jogo de Craps", desc: "Implementação do jogo de dados Craps com gestão de apostas.", tags: ["C#"] },
+    it: { name: "Gioco del Craps", desc: "Implementazione del gioco di dadi Craps con gestione delle puntate.", tags: ["C#"] },
+    nl: { name: "Craps-spel", desc: "Implementatie van het dobbelspel Craps met inzetbeheer.", tags: ["C#"] },
   },
   {
     link: "#",
     fr: { name: "Gestion Course Cycliste", desc: "Site web de gestion d'une course de cyclisme (coureurs, étapes, classements).", tags: ["HTML", "PHP", "CSS"] },
     en: { name: "Cycling Race Manager", desc: "A website to manage a cycling race (riders, stages, standings).", tags: ["HTML", "PHP", "CSS"] },
+    es: { name: "Gestión de carrera ciclista", desc: "Web para gestionar una carrera ciclista (corredores, etapas, clasificaciones).", tags: ["HTML", "PHP", "CSS"] },
+    de: { name: "Radrennen-Verwaltung", desc: "Website zur Verwaltung eines Radrennens (Fahrer, Etappen, Wertungen).", tags: ["HTML", "PHP", "CSS"] },
+    pt: { name: "Gestão de corrida de ciclismo", desc: "Site para gerir uma corrida de ciclismo (ciclistas, etapas, classificações).", tags: ["HTML", "PHP", "CSS"] },
+    it: { name: "Gestione corsa ciclistica", desc: "Sito per gestire una corsa ciclistica (corridori, tappe, classifiche).", tags: ["HTML", "PHP", "CSS"] },
+    nl: { name: "Beheer wielerwedstrijd", desc: "Website om een wielerwedstrijd te beheren (renners, etappes, klassementen).", tags: ["HTML", "PHP", "CSS"] },
   },
   {
     link: "#",
     fr: { name: "Jeu Unity", desc: "Petit jeu développé sous Unity dans le cadre du BTS SIO.", tags: ["Unity", "C#"] },
     en: { name: "Unity Game", desc: "A small game built in Unity as part of the BTS SIO program.", tags: ["Unity", "C#"] },
+    es: { name: "Juego Unity", desc: "Pequeño juego desarrollado en Unity durante el BTS SIO.", tags: ["Unity", "C#"] },
+    de: { name: "Unity-Spiel", desc: "Kleines Spiel, im Rahmen des BTS SIO mit Unity entwickelt.", tags: ["Unity", "C#"] },
+    pt: { name: "Jogo Unity", desc: "Pequeno jogo desenvolvido em Unity no âmbito do BTS SIO.", tags: ["Unity", "C#"] },
+    it: { name: "Gioco Unity", desc: "Piccolo gioco sviluppato in Unity nell’ambito del BTS SIO.", tags: ["Unity", "C#"] },
+    nl: { name: "Unity-game", desc: "Kleine game, in Unity ontwikkeld tijdens de BTS SIO.", tags: ["Unity", "C#"] },
   },
   {
     link: "https://naohed.fr/",
     fr: { name: "Site Nao'Hed", desc: "Site web de l'association Nao'Hed, dont Lucas est président-fondateur.", tags: ["Web", "Asso"] },
     en: { name: "Nao'Hed Website", desc: "Website for Nao'Hed, the association Lucas founded and presides over.", tags: ["Web", "Club"] },
+    es: { name: "Web de Nao'Hed", desc: "Sitio web de la asociación Nao'Hed, de la que Lucas es presidente fundador.", tags: ["Web", "Asociación"] },
+    de: { name: "Nao'Hed-Website", desc: "Website des Vereins Nao'Hed, den Lucas gegründet hat und leitet.", tags: ["Web", "Verein"] },
+    pt: { name: "Site da Nao'Hed", desc: "Site da associação Nao'Hed, da qual Lucas é presidente-fundador.", tags: ["Web", "Associação"] },
+    it: { name: "Sito di Nao'Hed", desc: "Sito dell’associazione Nao'Hed, di cui Lucas è presidente fondatore.", tags: ["Web", "Associazione"] },
+    nl: { name: "Website Nao'Hed", desc: "Website van de vereniging Nao'Hed, die Lucas oprichtte en voorzit.", tags: ["Web", "Vereniging"] },
   },
 ];
 
@@ -80,12 +145,22 @@ const CERTIFICATIONS = [
   {
     link: "https://tryhackme.com/p/debruyne.lucas",
     fr: { name: "TryHackMe", desc: "85 Salles complétées et 12534 points à l'heure actuelle, voici mon profil !", tags: ["Cybersecurité"] },
-    en: { name: "Certification 1", desc: "[Describe the certification here: issuing body, date obtained, skills validated.]", tags: ["To fill in"] },
+    en: { name: "TryHackMe", desc: "85 rooms completed and 12,534 points so far: here is my profile!", tags: ["Cybersecurity"] },
+    es: { name: "TryHackMe", desc: "85 salas completadas y 12 534 puntos hasta ahora: ¡este es mi perfil!", tags: ["Ciberseguridad"] },
+    de: { name: "TryHackMe", desc: "Bisher 85 Räume abgeschlossen und 12.534 Punkte: hier ist mein Profil!", tags: ["Cybersicherheit"] },
+    pt: { name: "TryHackMe", desc: "85 salas concluídas e 12 534 pontos até agora: este é o meu perfil!", tags: ["Cibersegurança"] },
+    it: { name: "TryHackMe", desc: "85 stanze completate e 12.534 punti finora: ecco il mio profilo!", tags: ["Cybersicurezza"] },
+    nl: { name: "TryHackMe", desc: "Tot nu toe 85 rooms voltooid en 12.534 punten: dit is mijn profiel!", tags: ["Cybersecurity"] },
   },
   {
     link: "https://canva.link/ae6avkee0s8nx7b",
     fr: { name: "Mon Projet Professionnel", desc: "Voici la présentation de mon projet professionnel avec les certifications passées en 1ere année de BTS SIO SLAM", tags: ["À compléter"] },
-    en: { name: "Certification 2", desc: "[Describe the certification here: issuing body, date obtained, skills validated.]", tags: ["To fill in"] },
+    en: { name: "My Career Plan", desc: "A presentation of my career plan, with the certifications taken during the 1st year of BTS SIO SLAM.", tags: ["To be completed"] },
+    es: { name: "Mi proyecto profesional", desc: "Presentación de mi proyecto profesional con las certificaciones obtenidas en el 1er año de BTS SIO SLAM.", tags: ["Por completar"] },
+    de: { name: "Mein Berufsprojekt", desc: "Präsentation meines Berufsprojekts mit den Zertifizierungen aus dem 1. Jahr des BTS SIO SLAM.", tags: ["Noch offen"] },
+    pt: { name: "O meu projeto profissional", desc: "Apresentação do meu projeto profissional com as certificações realizadas no 1.º ano do BTS SIO SLAM.", tags: ["A completar"] },
+    it: { name: "Il mio progetto professionale", desc: "Presentazione del mio progetto professionale con le certificazioni sostenute nel 1º anno di BTS SIO SLAM.", tags: ["Da completare"] },
+    nl: { name: "Mijn loopbaanplan", desc: "Presentatie van mijn loopbaanplan met de certificeringen uit het 1e jaar van BTS SIO SLAM.", tags: ["Aan te vullen"] },
   },
 ];
 
@@ -119,9 +194,9 @@ const TRANSLATIONS = {
     "footer.tagline": "Portfolio de Lucas Debruyne — thème Pokémon Émeraude",
 
     "home.dialog.who": "LUCAS :",
-    "home.intro": "Étudiant en BTS SIO SLAM, à la recherche d'une alternance en développement informatique dès septembre 2026.",
+    "home.intro": "Étudiant en BTS SIO SLAM, à la recherche d'une alternance en développement informatique dès septembre 2027.",
     "home.trainercard.title": "APERÇU",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Recherche alternance dès septembre 2026",
+    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Recherche alternance dès septembre 2027",
     "home.badge.python": "Python",
     "home.badge.web": "Web",
     "home.badge.unity": "Unity",
@@ -135,6 +210,8 @@ const TRANSLATIONS = {
     "home.quick.education.desc": "Mon parcours scolaire",
     "home.quick.projects.label": "PROJETS",
     "home.quick.projects.desc": "Mes réalisations techniques",
+    "home.quick.certs.label": "CERTIFICATIONS",
+    "home.quick.certs.desc": "Toutes mes certifications",
     "home.quick.cv.label": "CV",
     "home.quick.cv.desc": "Télécharger le PDF",
     "home.quick.contact.label": "CONTACT",
@@ -142,7 +219,7 @@ const TRANSLATIONS = {
 
     "about.section.title": "À PROPOS",
     "about.dialog.who": "À PROPOS :",
-    "about.intro": "Étudiant en 1<sup>ère</sup> année de BTS SIO, spécialité SLAM (Solutions Logicielles et Applications Métiers), au Lycée Carcouet à Nantes. Je recherche une alternance à partir de septembre 2026 en développement informatique.",
+    "about.intro": "Étudiant en 1<sup>ère</sup> année de BTS SIO, spécialité SLAM (Solutions Logicielles et Applications Métiers), au Lycée Carcouet à Nantes. Je recherche une alternance à partir de septembre 2027 en développement informatique.",
     "about.badge.foot": "FOOT",
     "about.badge.code": "CODE",
     "about.badge.music": "MUSIQUE",
@@ -270,9 +347,9 @@ const TRANSLATIONS = {
     "footer.tagline": "Lucas Debruyne's portfolio — Pokémon Emerald theme",
 
     "home.dialog.who": "LUCAS:",
-    "home.intro": "First-year BTS SIO SLAM student, looking for a work-study placement in software development starting September 2026.",
+    "home.intro": "First-year BTS SIO SLAM student, looking for a work-study placement in software development starting September 2027.",
     "home.trainercard.title": "OVERVIEW",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Looking for a work-study placement from September 2026",
+    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Looking for a work-study placement from September 2027",
     "home.badge.python": "Python",
     "home.badge.web": "Web",
     "home.badge.unity": "Unity",
@@ -286,6 +363,8 @@ const TRANSLATIONS = {
     "home.quick.education.desc": "My academic background",
     "home.quick.projects.label": "PROJECTS",
     "home.quick.projects.desc": "My technical work",
+    "home.quick.certs.label": "CERTIFICATIONS",
+    "home.quick.certs.desc": "All my certifications",
     "home.quick.cv.label": "CV",
     "home.quick.cv.desc": "Download the PDF",
     "home.quick.contact.label": "CONTACT",
@@ -293,7 +372,7 @@ const TRANSLATIONS = {
 
     "about.section.title": "ABOUT",
     "about.dialog.who": "ABOUT ME:",
-    "about.intro": "First-year BTS SIO student, SLAM track (Software Solutions and Business Applications), at Lycée Carcouet in Nantes. I'm looking for a work-study placement (alternance) in software development starting September 2026.",
+    "about.intro": "First-year BTS SIO student, SLAM track (Software Solutions and Business Applications), at Lycée Carcouet in Nantes. I'm looking for a work-study placement (alternance) in software development starting September 2027.",
     "about.badge.foot": "FOOTBALL",
     "about.badge.code": "CODE",
     "about.badge.music": "MUSIC",
@@ -396,12 +475,717 @@ const TRANSLATIONS = {
     "contact.value.location": "Nort-sur-Erdre, France",
     "contact.note": "Note for Lucas: your phone number and full address (from your CV) aren't shown here. Since this is for personal use, add them directly in this file if you want them to appear, or swap them for your GitHub / LinkedIn links.",
   },
+
+  es: {
+    "nav.home": "INICIO",
+    "nav.profile": "PERFIL",
+    "nav.pokedex": "HABILIDADES",
+    "nav.education": "FORMACIÓN",
+    "nav.experience": "EXPERIENCIA",
+    "nav.internship": "PRÁCTICAS",
+    "nav.projects": "PROYECTOS",
+    "nav.certifications": "CERTIFICADOS",
+    "nav.cv": "CV",
+    "nav.contact": "CONTACTO",
+    "nav.menu": "MENÚ",
+    "nav.close": "CERRAR",
+    "status.home": "INICIO",
+    "status.profile": "PERFIL",
+    "status.pokedex": "HABILIDADES",
+    "status.education": "FORMACIÓN",
+    "status.experience": "EXPERIENCIA",
+    "status.internship": "PRÁCTICAS",
+    "status.projects": "PROYECTOS",
+    "status.certifications": "CERTIFICADOS",
+    "status.cv": "CV",
+    "status.contact": "CONTACTO",
+    "footer.tagline": "Portafolio de Lucas Debruyne — tema Pokémon Esmeralda",
+    "home.dialog.who": "LUCAS:",
+    "home.intro": "Estudiante de BTS SIO SLAM, busco una formación en alternancia en desarrollo informático a partir de septiembre de 2027.",
+    "home.trainercard.title": "RESUMEN",
+    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Busco alternancia desde septiembre de 2027",
+    "home.badge.python": "Python",
+    "home.badge.web": "Web",
+    "home.badge.unity": "Unity",
+    "home.badge.music": "Música",
+    "home.badge.football": "Fútbol",
+    "home.quick.profile.label": "PERFIL",
+    "home.quick.pokedex.label": "HABILIDADES",
+    "home.quick.education.label": "FORMACIÓN",
+    "home.quick.projects.label": "PROYECTOS",
+    "home.quick.cv.label": "CV",
+    "home.quick.contact.label": "CONTACTO",
+    "home.quick.certs.label": "CERTIFICADOS",
+    "home.quick.profile.desc": "Quién soy, en breve",
+    "home.quick.pokedex.desc": "Habilidades e idiomas",
+    "home.quick.education.desc": "Mi trayectoria académica",
+    "home.quick.projects.desc": "Mis trabajos técnicos",
+    "home.quick.certs.desc": "Todos mis certificados",
+    "home.quick.cv.desc": "Descargar el PDF",
+    "home.quick.contact.desc": "Mis datos de contacto",
+    "about.section.title": "SOBRE MÍ",
+    "about.dialog.who": "SOBRE MÍ:",
+    "about.intro": "Estudiante de 1<sup>er</sup> año de BTS SIO, especialidad SLAM (Soluciones de Software y Aplicaciones Empresariales), en el Lycée Carcouet de Nantes. Busco una formación en alternancia en desarrollo informático a partir de septiembre de 2027.",
+    "about.badge.foot": "FÚTBOL",
+    "about.badge.code": "CÓDIGO",
+    "about.badge.music": "MÚSICA",
+    "about.badge.design": "DISEÑO",
+    "skills.title.tech": "HABILIDADES TÉCNICAS",
+    "skills.title.languages": "IDIOMAS",
+    "education.section.title": "ITINERARIO — EDUCACIÓN",
+    "education.bts.date": "SEPT. 2025 — JUNIO 2027",
+    "education.bts.title": "BTS SIO SLAM — Lycée Carcouet, Nantes",
+    "education.bts.list": `
+        <li>Desarrollo de aplicaciones web y móviles (HTML, CSS, JavaScript, PHP, Python…)</li>
+        <li>Diseño y mantenimiento de bases de datos (MySQL, SQL Server)</li>
+        <li>Análisis de las necesidades de los usuarios y redacción de documentación técnica</li>
+        <li>Aprendizaje del framework web Bootstrap</li>
+        <li>Implantación, pruebas y despliegue de aplicaciones empresariales</li>
+        <li>Proyectos: juego en Unity, juego de dados Craps en C#, web de gestión de una carrera ciclista (HTML/PHP/CSS)</li>
+      `,
+    "education.bac.date": "SEPT. 2022 — JULIO 2025",
+    "education.bac.title": "Bachillerato general francés — Lycée Caroline Aigle, Nort-sur-Erdre",
+    "education.bac.list": `
+        <li>Bases sólidas de algoritmia y programación (principalmente Python)</li>
+        <li>Diseño de programas: funciones, estructuras de datos, recursividad</li>
+        <li>Comprensión de las arquitecturas informáticas (redes, sistemas, bases de datos)</li>
+        <li>Razonamiento matemático, lógica, estadística y modelización</li>
+        <li>Proyectos: optimizador de rutas del metro de París (algoritmo de Dijkstra), juego tipo «Football Manager» en Python, generador de cartas FIFA Ultimate Team (HTML/JS)</li>
+      `,
+    "experience.section.title": "VOLUNTARIADO",
+    "experience.naohed.date": "ENERO 2025 — ACTUALIDAD",
+    "experience.naohed.title": "Presidente — Fundador, Nao'Hed (Nantes)",
+    "experience.naohed.list": `
+        <li>Desarrollo y mantenimiento de las páginas web de la asociación</li>
+        <li>Creación de más de 270 diseños y publicaciones (Instagram, Twitter/X, Facebook)</li>
+      `,
+    "stage.company.title": "LA EMPRESA — IP DÉVELOPPEMENT",
+    "stage.company.text": `
+      <p>IP Développement es la empresa donde hice mis prácticas.</p>
+      <ul class="stage-facts">
+        <li><b>Sector</b>: Venta de equipos informáticos de red</li>
+        <li><b>Ubicación</b>: 1 agencia en Nantes (Treillières), 1 agencia en Béziers</li>
+        <li><b>Número de empleados</b>: 2</li>
+        <li><b>Proyecto en el que trabajamos</b>:</li>
+      </ul>
+      `,
+    "stage.work.title": "LO QUE HICE",
+    "stage.work.text": `
+      <p>Durante mis prácticas trabajé en la parte Backend (la que se ve en amarillo en el esquema). En concreto, normalicé las llamadas API de los proveedores para hacerlas compatibles con nuestra API y construí las llamadas API a los proveedores para extraer la información de los productos que vendemos a través de ellos.</p>
+      <p class="stage-techs"><b>Tecnologías utilizadas</b>: <span class="tag">Postman</span> <span class="tag">Bruno</span> <span class="tag">PHP</span> <span class="tag">CURL</span></p>
+      `,
+    "stage.photo.hint": "Añade una foto aquí",
+    "experience.internship.date": "[Fechas de las prácticas]",
+    "experience.internship.title": "Desarrollador Backend en prácticas — IP Développement",
+    "experience.internship.list": `
+        <li>Normalización de las llamadas API de los proveedores para hacerlas compatibles con nuestra API</li>
+        <li>Construcción de llamadas API a los proveedores para extraer información de los productos vendidos</li>
+        <li>Tecnologías: Postman, Bruno, PHP, CURL</li>
+      `,
+    "experience.internship.link": "Ver el detalle de las prácticas →",
+    "projects.hero.title": "PROYECTOS",
+    "projects.section.title": "PROYECTOS INFORMÁTICOS",
+    "projects.btn.party": "HABILIDADES",
+    "projects.btn.close": "VOLVER",
+    "projects.empty.hint": "Haz clic en un proyecto<br>de la caja →",
+    "projects.count.suffix": "PROYECTOS",
+    "projects.link.pending": "ENLACE PRÓXIMAMENTE",
+    "projects.link.view": "VER EL PROYECTO",
+    "projects.data.label": "DETALLE DEL PROYECTO",
+    "projects.filter.all": "TODOS",
+    "certs.section.title": "MIS CERTIFICADOS",
+    "certs.empty.hint": "Haz clic en un certificado<br>de la caja →",
+    "certs.count.suffix": "CERTIFICADOS",
+    "certs.data.label": "DETALLE",
+    "certs.link.pending": "ENLACE PRÓXIMAMENTE",
+    "certs.link.view": "VER EL CERTIFICADO",
+    "cv.section.title": "CURRÍCULUM VITAE",
+    "cv.intro": "Encuentra toda mi trayectoria, mis habilidades y mis datos de contacto en mi CV.",
+    "cv.download.button": "DESCARGAR EL CV",
+    "cv.item.formation.label": "FORMACIÓN",
+    "cv.item.formation.value": "BTS SIO SLAM — Nantes",
+    "cv.item.skills.label": "HABILIDADES",
+    "cv.item.skills.value": "Python, C#, Web, Unity…",
+    "cv.item.languages.label": "IDIOMAS",
+    "cv.item.languages.value": "Inglés, alemán, bretón",
+    "cv.item.passions.label": "PASIONES",
+    "cv.item.passions.value": "Fútbol, música, diseño gráfico",
+    "contact.section.title": "CONTACTO",
+    "contact.label.email": "CORREO",
+    "contact.label.location": "UBICACIÓN",
+    "contact.value.location": "Nort-sur-Erdre, Francia",
+  },
+
+  de: {
+    "nav.home": "START",
+    "nav.profile": "PROFIL",
+    "nav.pokedex": "KÖNNEN",
+    "nav.education": "BILDUNG",
+    "nav.experience": "ERFAHRUNG",
+    "nav.internship": "PRAKTIKUM",
+    "nav.projects": "PROJEKTE",
+    "nav.certifications": "ZERTIFIKATE",
+    "nav.cv": "CV",
+    "nav.contact": "KONTAKT",
+    "nav.menu": "MENÜ",
+    "nav.close": "SCHLIESSEN",
+    "status.home": "START",
+    "status.profile": "PROFIL",
+    "status.pokedex": "KÖNNEN",
+    "status.education": "BILDUNG",
+    "status.experience": "ERFAHRUNG",
+    "status.internship": "PRAKTIKUM",
+    "status.projects": "PROJEKTE",
+    "status.certifications": "ZERTIFIKATE",
+    "status.cv": "CV",
+    "status.contact": "KONTAKT",
+    "footer.tagline": "Portfolio von Lucas Debruyne — Pokémon-Smaragd-Design",
+    "home.dialog.who": "LUCAS:",
+    "home.intro": "BTS-SIO-SLAM-Student auf der Suche nach einer dualen Ausbildungsstelle in der Softwareentwicklung ab September 2027.",
+    "home.trainercard.title": "ÜBERBLICK",
+    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Suche duale Stelle ab September 2027",
+    "home.badge.python": "Python",
+    "home.badge.web": "Web",
+    "home.badge.unity": "Unity",
+    "home.badge.music": "Musik",
+    "home.badge.football": "Fußball",
+    "home.quick.profile.label": "PROFIL",
+    "home.quick.pokedex.label": "KÖNNEN",
+    "home.quick.education.label": "BILDUNG",
+    "home.quick.projects.label": "PROJEKTE",
+    "home.quick.cv.label": "CV",
+    "home.quick.contact.label": "KONTAKT",
+    "home.quick.certs.label": "ZERTIFIKATE",
+    "home.quick.profile.desc": "Wer ich bin, kurz gesagt",
+    "home.quick.pokedex.desc": "Fähigkeiten & Sprachen",
+    "home.quick.education.desc": "Mein Bildungsweg",
+    "home.quick.projects.desc": "Meine technischen Arbeiten",
+    "home.quick.certs.desc": "Alle meine Zertifikate",
+    "home.quick.cv.desc": "PDF herunterladen",
+    "home.quick.contact.desc": "Meine Kontaktdaten",
+    "about.section.title": "ÜBER MICH",
+    "about.dialog.who": "ÜBER MICH:",
+    "about.intro": "Student im 1. Jahr des BTS SIO, Fachrichtung SLAM (Softwarelösungen und Geschäftsanwendungen), am Lycée Carcouet in Nantes. Ich suche ab September 2027 eine duale Ausbildungsstelle in der Softwareentwicklung.",
+    "about.badge.foot": "FUSSBALL",
+    "about.badge.code": "CODE",
+    "about.badge.music": "MUSIK",
+    "about.badge.design": "GRAFIK",
+    "skills.title.tech": "TECHNISCHES KÖNNEN",
+    "skills.title.languages": "SPRACHEN",
+    "education.section.title": "ROUTE — BILDUNG",
+    "education.bts.date": "SEPT. 2025 — JUNI 2027",
+    "education.bts.title": "BTS SIO SLAM — Lycée Carcouet, Nantes",
+    "education.bts.list": `
+        <li>Entwicklung von Web- und Mobilanwendungen (HTML, CSS, JavaScript, PHP, Python…)</li>
+        <li>Entwurf und Pflege von Datenbanken (MySQL, SQL Server)</li>
+        <li>Analyse der Nutzeranforderungen und technische Dokumentation</li>
+        <li>Einarbeitung in das Web-Framework Bootstrap</li>
+        <li>Einrichtung, Test und Bereitstellung von Geschäftsanwendungen</li>
+        <li>Projekte: Unity-Spiel, Würfelspiel Craps in C#, Website zur Verwaltung eines Radrennens (HTML/PHP/CSS)</li>
+      `,
+    "education.bac.date": "SEPT. 2022 — JULI 2025",
+    "education.bac.title": "Französisches allgemeines Abitur — Lycée Caroline Aigle, Nort-sur-Erdre",
+    "education.bac.list": `
+        <li>Solide Grundlagen in Algorithmik und Programmierung (vor allem Python)</li>
+        <li>Programmentwurf: Funktionen, Datenstrukturen, Rekursion</li>
+        <li>Verständnis von IT-Architekturen (Netzwerke, Systeme, Datenbanken)</li>
+        <li>Mathematisches und logisches Denken, Statistik und Modellierung</li>
+        <li>Projekte: Routenoptimierer für die Pariser Metro (Dijkstra-Algorithmus), Spiel im Stil von „Football Manager“ in Python, FIFA-Ultimate-Team-Kartengenerator (HTML/JS)</li>
+      `,
+    "experience.section.title": "EHRENAMT",
+    "experience.naohed.date": "JANUAR 2025 — HEUTE",
+    "experience.naohed.title": "Vorsitzender — Gründer, Nao'Hed (Nantes)",
+    "experience.naohed.list": `
+        <li>Entwicklung und Pflege der Webseiten des Vereins</li>
+        <li>Erstellung von über 270 Grafiken und Beiträgen (Instagram, Twitter/X, Facebook)</li>
+      `,
+    "stage.company.title": "DIE FIRMA — IP DÉVELOPPEMENT",
+    "stage.company.text": `
+      <p>IP Développement ist das Unternehmen, in dem ich mein Praktikum absolviert habe.</p>
+      <ul class="stage-facts">
+        <li><b>Branche</b>: Verkauf von Netzwerk-Hardware</li>
+        <li><b>Standorte</b>: 1 Niederlassung in Nantes (Treillières), 1 in Béziers</li>
+        <li><b>Mitarbeiterzahl</b>: 2</li>
+        <li><b>Projekt, an dem wir gearbeitet haben</b>:</li>
+      </ul>
+      `,
+    "stage.work.title": "MEINE AUFGABEN",
+    "stage.work.text": `
+      <p>Während meines Praktikums habe ich am Backend gearbeitet (im Schema gelb markiert). Konkret habe ich die API-Aufrufe der Lieferanten vereinheitlicht, damit sie mit unserer API kompatibel sind, und die API-Aufrufe an die Lieferanten erstellt, um Informationen zu den Produkten abzurufen, die wir über sie vertreiben.</p>
+      <p class="stage-techs"><b>Eingesetzte Technologien</b>: <span class="tag">Postman</span> <span class="tag">Bruno</span> <span class="tag">PHP</span> <span class="tag">CURL</span></p>
+      `,
+    "stage.photo.hint": "Hier ein Foto einfügen",
+    "experience.internship.date": "[Praktikumszeitraum]",
+    "experience.internship.title": "Praktikant Backend-Entwicklung — IP Développement",
+    "experience.internship.list": `
+        <li>Vereinheitlichung der API-Aufrufe der Lieferanten für die Kompatibilität mit unserer API</li>
+        <li>Erstellung der API-Aufrufe an die Lieferanten, um Informationen zu den verkauften Produkten abzurufen</li>
+        <li>Technologien: Postman, Bruno, PHP, CURL</li>
+      `,
+    "experience.internship.link": "Details zum Praktikum →",
+    "projects.hero.title": "PROJEKTE",
+    "projects.section.title": "IT-PROJEKTE",
+    "projects.btn.party": "KÖNNEN",
+    "projects.btn.close": "ZURÜCK",
+    "projects.empty.hint": "Klicke auf ein Projekt<br>in der Box →",
+    "projects.count.suffix": "PROJEKTE",
+    "projects.link.pending": "LINK FOLGT",
+    "projects.link.view": "PROJEKT ANSEHEN",
+    "projects.data.label": "PROJEKTDETAILS",
+    "projects.filter.all": "ALLE",
+    "certs.section.title": "MEINE ZERTIFIKATE",
+    "certs.empty.hint": "Klicke auf ein Zertifikat<br>in der Box →",
+    "certs.count.suffix": "ZERTIFIKATE",
+    "certs.data.label": "DETAILS",
+    "certs.link.pending": "LINK FOLGT",
+    "certs.link.view": "ZERTIFIKAT ANSEHEN",
+    "cv.section.title": "LEBENSLAUF",
+    "cv.intro": "Meinen vollständigen Werdegang, meine Fähigkeiten und Kontaktdaten findest du in meinem Lebenslauf.",
+    "cv.download.button": "CV LADEN",
+    "cv.item.formation.label": "BILDUNG",
+    "cv.item.formation.value": "BTS SIO SLAM — Nantes",
+    "cv.item.skills.label": "KÖNNEN",
+    "cv.item.skills.value": "Python, C#, Web, Unity…",
+    "cv.item.languages.label": "SPRACHEN",
+    "cv.item.languages.value": "Englisch, Deutsch, Bretonisch",
+    "cv.item.passions.label": "HOBBYS",
+    "cv.item.passions.value": "Fußball, Musik, Grafikdesign",
+    "contact.section.title": "KONTAKT",
+    "contact.label.email": "E-MAIL",
+    "contact.label.location": "STANDORT",
+    "contact.value.location": "Nort-sur-Erdre, Frankreich",
+  },
+
+  pt: {
+    "nav.home": "INÍCIO",
+    "nav.profile": "PERFIL",
+    "nav.pokedex": "COMPETÊNCIAS",
+    "nav.education": "FORMAÇÃO",
+    "nav.experience": "EXPERIÊNCIA",
+    "nav.internship": "ESTÁGIO",
+    "nav.projects": "PROJETOS",
+    "nav.certifications": "CERTIFICADOS",
+    "nav.cv": "CV",
+    "nav.contact": "CONTATO",
+    "nav.menu": "MENU",
+    "nav.close": "FECHAR",
+    "status.home": "INÍCIO",
+    "status.profile": "PERFIL",
+    "status.pokedex": "COMPETÊNCIAS",
+    "status.education": "FORMAÇÃO",
+    "status.experience": "EXPERIÊNCIA",
+    "status.internship": "ESTÁGIO",
+    "status.projects": "PROJETOS",
+    "status.certifications": "CERTIFICADOS",
+    "status.cv": "CV",
+    "status.contact": "CONTATO",
+    "footer.tagline": "Portfólio de Lucas Debruyne — tema Pokémon Esmeralda",
+    "home.dialog.who": "LUCAS:",
+    "home.intro": "Estudante de BTS SIO SLAM, à procura de uma formação em alternância em desenvolvimento de software a partir de setembro de 2027.",
+    "home.trainercard.title": "RESUMO",
+    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Procuro alternância a partir de setembro de 2027",
+    "home.badge.python": "Python",
+    "home.badge.web": "Web",
+    "home.badge.unity": "Unity",
+    "home.badge.music": "Música",
+    "home.badge.football": "Futebol",
+    "home.quick.profile.label": "PERFIL",
+    "home.quick.pokedex.label": "COMPETÊNCIAS",
+    "home.quick.education.label": "FORMAÇÃO",
+    "home.quick.projects.label": "PROJETOS",
+    "home.quick.cv.label": "CV",
+    "home.quick.contact.label": "CONTATO",
+    "home.quick.certs.label": "CERTIFICADOS",
+    "home.quick.profile.desc": "Quem sou, em resumo",
+    "home.quick.pokedex.desc": "Competências e idiomas",
+    "home.quick.education.desc": "O meu percurso escolar",
+    "home.quick.projects.desc": "Os meus trabalhos técnicos",
+    "home.quick.certs.desc": "Todos os meus certificados",
+    "home.quick.cv.desc": "Baixar o PDF",
+    "home.quick.contact.desc": "Os meus contatos",
+    "about.section.title": "SOBRE MIM",
+    "about.dialog.who": "SOBRE MIM:",
+    "about.intro": "Estudante do 1.º ano do BTS SIO, especialidade SLAM (Soluções de Software e Aplicações Empresariais), no Lycée Carcouet, em Nantes. Procuro uma formação em alternância em desenvolvimento de software a partir de setembro de 2027.",
+    "about.badge.foot": "FUTEBOL",
+    "about.badge.code": "CÓDIGO",
+    "about.badge.music": "MÚSICA",
+    "about.badge.design": "DESIGN",
+    "skills.title.tech": "COMPETÊNCIAS TÉCNICAS",
+    "skills.title.languages": "IDIOMAS",
+    "education.section.title": "PERCURSO — EDUCAÇÃO",
+    "education.bts.date": "SET. 2025 — JUNHO 2027",
+    "education.bts.title": "BTS SIO SLAM — Lycée Carcouet, Nantes",
+    "education.bts.list": `
+        <li>Desenvolvimento de aplicações web e móveis (HTML, CSS, JavaScript, PHP, Python…)</li>
+        <li>Concepção e manutenção de bases de dados (MySQL, SQL Server)</li>
+        <li>Análise das necessidades dos utilizadores e redação de documentos técnicos</li>
+        <li>Aprendizagem do framework web Bootstrap</li>
+        <li>Implementação, teste e implantação de aplicações empresariais</li>
+        <li>Projetos: jogo em Unity, jogo de dados Craps em C#, site de gestão de uma corrida de ciclismo (HTML/PHP/CSS)</li>
+      `,
+    "education.bac.date": "SET. 2022 — JULHO 2025",
+    "education.bac.title": "Bac geral francês — Lycée Caroline Aigle, Nort-sur-Erdre",
+    "education.bac.list": `
+        <li>Bases sólidas em algoritmia e programação (principalmente Python)</li>
+        <li>Concepção de programas: funções, estruturas de dados, recursividade</li>
+        <li>Compreensão das arquiteturas informáticas (redes, sistemas, bases de dados)</li>
+        <li>Raciocínio matemático, lógica, estatística e modelação</li>
+        <li>Projetos: otimizador de trajetos no metrô de Paris (algoritmo de Dijkstra), jogo tipo «Football Manager» em Python, gerador de cartas FIFA Ultimate Team (HTML/JS)</li>
+      `,
+    "experience.section.title": "VOLUNTARIADO",
+    "experience.naohed.date": "JANEIRO 2025 — ATUALMENTE",
+    "experience.naohed.title": "Presidente — Fundador, Nao'Hed (Nantes)",
+    "experience.naohed.list": `
+        <li>Desenvolvimento e manutenção das páginas web da associação</li>
+        <li>Criação de mais de 270 artes e publicações (Instagram, Twitter/X, Facebook)</li>
+      `,
+    "stage.company.title": "A EMPRESA — IP DÉVELOPPEMENT",
+    "stage.company.text": `
+      <p>IP Développement é a empresa onde fiz o meu estágio.</p>
+      <ul class="stage-facts">
+        <li><b>Setor</b>: Venda de equipamento informático de rede</li>
+        <li><b>Localização</b>: 1 agência em Nantes (Treillières), 1 agência em Béziers</li>
+        <li><b>Número de funcionários</b>: 2</li>
+        <li><b>Projeto em que trabalhamos</b>:</li>
+      </ul>
+      `,
+    "stage.work.title": "O QUE FIZ",
+    "stage.work.text": `
+      <p>Durante o estágio, trabalhei na parte Backend (a que está a amarelo no esquema). Concretamente, normalizei as chamadas API dos fornecedores para as tornar compatíveis com a nossa API e construí as chamadas API aos fornecedores para extrair as informações dos produtos que vendemos através deles.</p>
+      <p class="stage-techs"><b>Tecnologias utilizadas</b>: <span class="tag">Postman</span> <span class="tag">Bruno</span> <span class="tag">PHP</span> <span class="tag">CURL</span></p>
+      `,
+    "stage.photo.hint": "Adicione uma foto aqui",
+    "experience.internship.date": "[Datas do estágio]",
+    "experience.internship.title": "Estagiário de Desenvolvimento Backend — IP Développement",
+    "experience.internship.list": `
+        <li>Normalização das chamadas API dos fornecedores para as tornar compatíveis com a nossa API</li>
+        <li>Construção das chamadas API aos fornecedores para extrair informações dos produtos vendidos</li>
+        <li>Tecnologias: Postman, Bruno, PHP, CURL</li>
+      `,
+    "experience.internship.link": "Ver detalhes do estágio →",
+    "projects.hero.title": "PROJETOS",
+    "projects.section.title": "PROJETOS DE INFORMÁTICA",
+    "projects.btn.party": "COMPETÊNCIAS",
+    "projects.btn.close": "VOLTAR",
+    "projects.empty.hint": "Clique num projeto<br>na caixa →",
+    "projects.count.suffix": "PROJETOS",
+    "projects.link.pending": "LINK EM BREVE",
+    "projects.link.view": "VER O PROJETO",
+    "projects.data.label": "DETALHES DO PROJETO",
+    "projects.filter.all": "TODOS",
+    "certs.section.title": "MEUS CERTIFICADOS",
+    "certs.empty.hint": "Clique num certificado<br>na caixa →",
+    "certs.count.suffix": "CERTIFICADOS",
+    "certs.data.label": "DETALHES",
+    "certs.link.pending": "LINK EM BREVE",
+    "certs.link.view": "VER O CERTIFICADO",
+    "cv.section.title": "CURRICULUM VITAE",
+    "cv.intro": "Encontre todo o meu percurso, competências e contatos no meu CV.",
+    "cv.download.button": "BAIXAR O CV",
+    "cv.item.formation.label": "FORMAÇÃO",
+    "cv.item.formation.value": "BTS SIO SLAM — Nantes",
+    "cv.item.skills.label": "COMPETÊNCIAS",
+    "cv.item.skills.value": "Python, C#, Web, Unity…",
+    "cv.item.languages.label": "IDIOMAS",
+    "cv.item.languages.value": "Inglês, alemão, bretão",
+    "cv.item.passions.label": "PAIXÕES",
+    "cv.item.passions.value": "Futebol, música, design gráfico",
+    "contact.section.title": "CONTATO",
+    "contact.label.email": "E-MAIL",
+    "contact.label.location": "LOCALIZAÇÃO",
+    "contact.value.location": "Nort-sur-Erdre, França",
+  },
+
+  it: {
+    "nav.home": "HOME",
+    "nav.profile": "PROFILO",
+    "nav.pokedex": "COMPETENZE",
+    "nav.education": "FORMAZIONE",
+    "nav.experience": "ESPERIENZA",
+    "nav.internship": "STAGE",
+    "nav.projects": "PROGETTI",
+    "nav.certifications": "ATTESTATI",
+    "nav.cv": "CV",
+    "nav.contact": "CONTATTI",
+    "nav.menu": "MENU",
+    "nav.close": "CHIUDI",
+    "status.home": "HOME",
+    "status.profile": "PROFILO",
+    "status.pokedex": "COMPETENZE",
+    "status.education": "FORMAZIONE",
+    "status.experience": "ESPERIENZA",
+    "status.internship": "STAGE",
+    "status.projects": "PROGETTI",
+    "status.certifications": "ATTESTATI",
+    "status.cv": "CV",
+    "status.contact": "CONTATTI",
+    "footer.tagline": "Portfolio di Lucas Debruyne — tema Pokémon Smeraldo",
+    "home.dialog.who": "LUCAS:",
+    "home.intro": "Studente di BTS SIO SLAM, cerco un percorso in alternanza scuola-lavoro nello sviluppo software da settembre 2027.",
+    "home.trainercard.title": "PANORAMICA",
+    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Cerco un’alternanza da settembre 2027",
+    "home.badge.python": "Python",
+    "home.badge.web": "Web",
+    "home.badge.unity": "Unity",
+    "home.badge.music": "Musica",
+    "home.badge.football": "Calcio",
+    "home.quick.profile.label": "PROFILO",
+    "home.quick.pokedex.label": "COMPETENZE",
+    "home.quick.education.label": "FORMAZIONE",
+    "home.quick.projects.label": "PROGETTI",
+    "home.quick.cv.label": "CV",
+    "home.quick.contact.label": "CONTATTI",
+    "home.quick.certs.label": "ATTESTATI",
+    "home.quick.profile.desc": "Chi sono, in breve",
+    "home.quick.pokedex.desc": "Competenze e lingue",
+    "home.quick.education.desc": "Il mio percorso di studi",
+    "home.quick.projects.desc": "I miei lavori tecnici",
+    "home.quick.certs.desc": "Tutti i miei attestati",
+    "home.quick.cv.desc": "Scarica il PDF",
+    "home.quick.contact.desc": "I miei recapiti",
+    "about.section.title": "CHI SONO",
+    "about.dialog.who": "CHI SONO:",
+    "about.intro": "Studente del 1º anno di BTS SIO, indirizzo SLAM (Soluzioni Software e Applicazioni Aziendali), al Lycée Carcouet di Nantes. Cerco un percorso in alternanza nello sviluppo software a partire da settembre 2027.",
+    "about.badge.foot": "CALCIO",
+    "about.badge.code": "CODICE",
+    "about.badge.music": "MUSICA",
+    "about.badge.design": "GRAFICA",
+    "skills.title.tech": "COMPETENZE TECNICHE",
+    "skills.title.languages": "LINGUE",
+    "education.section.title": "PERCORSO — ISTRUZIONE",
+    "education.bts.date": "SETT. 2025 — GIUGNO 2027",
+    "education.bts.title": "BTS SIO SLAM — Lycée Carcouet, Nantes",
+    "education.bts.list": `
+        <li>Sviluppo di applicazioni web e mobili (HTML, CSS, JavaScript, PHP, Python…)</li>
+        <li>Progettazione e manutenzione di basi di dati (MySQL, SQL Server)</li>
+        <li>Analisi delle esigenze degli utenti e redazione di documenti tecnici</li>
+        <li>Studio del framework web Bootstrap</li>
+        <li>Realizzazione, test e distribuzione di applicazioni aziendali</li>
+        <li>Progetti: gioco in Unity, gioco di dadi Craps in C#, sito per la gestione di una corsa ciclistica (HTML/PHP/CSS)</li>
+      `,
+    "education.bac.date": "SETT. 2022 — LUGLIO 2025",
+    "education.bac.title": "Maturità generale francese — Lycée Caroline Aigle, Nort-sur-Erdre",
+    "education.bac.list": `
+        <li>Solide basi di algoritmica e programmazione (principalmente Python)</li>
+        <li>Progettazione di programmi: funzioni, strutture dati, ricorsione</li>
+        <li>Comprensione delle architetture informatiche (reti, sistemi, basi di dati)</li>
+        <li>Ragionamento matematico, logica, statistica e modellizzazione</li>
+        <li>Progetti: ottimizzatore di percorsi nella metro di Parigi (algoritmo di Dijkstra), gioco tipo «Football Manager» in Python, generatore di carte FIFA Ultimate Team (HTML/JS)</li>
+      `,
+    "experience.section.title": "VOLONTARIATO",
+    "experience.naohed.date": "GENNAIO 2025 — OGGI",
+    "experience.naohed.title": "Presidente — Fondatore, Nao'Hed (Nantes)",
+    "experience.naohed.list": `
+        <li>Sviluppo e manutenzione delle pagine web dell’associazione</li>
+        <li>Creazione di oltre 270 grafiche e pubblicazioni (Instagram, Twitter/X, Facebook)</li>
+      `,
+    "stage.company.title": "L’AZIENDA — IP DÉVELOPPEMENT",
+    "stage.company.text": `
+      <p>IP Développement è l’azienda in cui ho svolto il mio stage.</p>
+      <ul class="stage-facts">
+        <li><b>Settore</b>: Vendita di apparecchiature informatiche di rete</li>
+        <li><b>Sede</b>: 1 filiale a Nantes (Treillières), 1 filiale a Béziers</li>
+        <li><b>Numero di dipendenti</b>: 2</li>
+        <li><b>Progetto su cui abbiamo lavorato</b>:</li>
+      </ul>
+      `,
+    "stage.work.title": "COSA HO FATTO",
+    "stage.work.text": `
+      <p>Durante lo stage ho lavorato sulla parte Backend (quella in giallo nello schema). In concreto, ho normalizzato le chiamate API dei fornitori per renderle compatibili con la nostra API e ho costruito le chiamate API verso i fornitori per estrarre le informazioni sui prodotti che vendiamo tramite loro.</p>
+      <p class="stage-techs"><b>Tecnologie utilizzate</b>: <span class="tag">Postman</span> <span class="tag">Bruno</span> <span class="tag">PHP</span> <span class="tag">CURL</span></p>
+      `,
+    "stage.photo.hint": "Aggiungi qui una foto",
+    "experience.internship.date": "[Date dello stage]",
+    "experience.internship.title": "Stagista Sviluppatore Backend — IP Développement",
+    "experience.internship.list": `
+        <li>Normalizzazione delle chiamate API dei fornitori per renderle compatibili con la nostra API</li>
+        <li>Creazione delle chiamate API verso i fornitori per estrarre le informazioni sui prodotti venduti</li>
+        <li>Tecnologie: Postman, Bruno, PHP, CURL</li>
+      `,
+    "experience.internship.link": "Vedi i dettagli dello stage →",
+    "projects.hero.title": "PROGETTI",
+    "projects.section.title": "PROGETTI INFORMATICI",
+    "projects.btn.party": "COMPETENZE",
+    "projects.btn.close": "INDIETRO",
+    "projects.empty.hint": "Clicca su un progetto<br>nel box →",
+    "projects.count.suffix": "PROGETTI",
+    "projects.link.pending": "LINK IN ARRIVO",
+    "projects.link.view": "VEDI IL PROGETTO",
+    "projects.data.label": "DETTAGLI PROGETTO",
+    "projects.filter.all": "TUTTI",
+    "certs.section.title": "I MIEI ATTESTATI",
+    "certs.empty.hint": "Clicca su un attestato<br>nel box →",
+    "certs.count.suffix": "ATTESTATI",
+    "certs.data.label": "DETTAGLI",
+    "certs.link.pending": "LINK IN ARRIVO",
+    "certs.link.view": "VEDI L’ATTESTATO",
+    "cv.section.title": "CURRICULUM VITAE",
+    "cv.intro": "Trovi tutto il mio percorso, le competenze e i recapiti nel mio CV.",
+    "cv.download.button": "SCARICA IL CV",
+    "cv.item.formation.label": "FORMAZIONE",
+    "cv.item.formation.value": "BTS SIO SLAM — Nantes",
+    "cv.item.skills.label": "COMPETENZE",
+    "cv.item.skills.value": "Python, C#, Web, Unity…",
+    "cv.item.languages.label": "LINGUE",
+    "cv.item.languages.value": "Inglese, tedesco, bretone",
+    "cv.item.passions.label": "PASSIONI",
+    "cv.item.passions.value": "Calcio, musica, grafica",
+    "contact.section.title": "CONTATTI",
+    "contact.label.email": "E-MAIL",
+    "contact.label.location": "POSIZIONE",
+    "contact.value.location": "Nort-sur-Erdre, Francia",
+  },
+
+  nl: {
+    "nav.home": "HOME",
+    "nav.profile": "PROFIEL",
+    "nav.pokedex": "VAARDIGHEDEN",
+    "nav.education": "OPLEIDING",
+    "nav.experience": "ERVARING",
+    "nav.internship": "STAGE",
+    "nav.projects": "PROJECTEN",
+    "nav.certifications": "CERTIFICATEN",
+    "nav.cv": "CV",
+    "nav.contact": "CONTACT",
+    "nav.menu": "MENU",
+    "nav.close": "SLUITEN",
+    "status.home": "HOME",
+    "status.profile": "PROFIEL",
+    "status.pokedex": "VAARDIGHEDEN",
+    "status.education": "OPLEIDING",
+    "status.experience": "ERVARING",
+    "status.internship": "STAGE",
+    "status.projects": "PROJECTEN",
+    "status.certifications": "CERTIFICATEN",
+    "status.cv": "CV",
+    "status.contact": "CONTACT",
+    "footer.tagline": "Portfolio van Lucas Debruyne — Pokémon Emerald-thema",
+    "home.dialog.who": "LUCAS:",
+    "home.intro": "Student BTS SIO SLAM, op zoek naar een duale leerwerkplek in softwareontwikkeling vanaf september 2027.",
+    "home.trainercard.title": "OVERZICHT",
+    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Zoekt een leerwerkplek vanaf september 2027",
+    "home.badge.python": "Python",
+    "home.badge.web": "Web",
+    "home.badge.unity": "Unity",
+    "home.badge.music": "Muziek",
+    "home.badge.football": "Voetbal",
+    "home.quick.profile.label": "PROFIEL",
+    "home.quick.pokedex.label": "VAARDIGHEDEN",
+    "home.quick.education.label": "OPLEIDING",
+    "home.quick.projects.label": "PROJECTEN",
+    "home.quick.cv.label": "CV",
+    "home.quick.contact.label": "CONTACT",
+    "home.quick.certs.label": "CERTIFICATEN",
+    "home.quick.profile.desc": "Wie ik ben, in het kort",
+    "home.quick.pokedex.desc": "Vaardigheden & talen",
+    "home.quick.education.desc": "Mijn schoolloopbaan",
+    "home.quick.projects.desc": "Mijn technische werk",
+    "home.quick.certs.desc": "Al mijn certificaten",
+    "home.quick.cv.desc": "Download de PDF",
+    "home.quick.contact.desc": "Mijn contactgegevens",
+    "about.section.title": "OVER MIJ",
+    "about.dialog.who": "OVER MIJ:",
+    "about.intro": "1e-jaarsstudent BTS SIO, richting SLAM (softwareoplossingen en bedrijfsapplicaties), aan het Lycée Carcouet in Nantes. Ik zoek vanaf september 2027 een duale leerwerkplek in softwareontwikkeling.",
+    "about.badge.foot": "VOETBAL",
+    "about.badge.code": "CODE",
+    "about.badge.music": "MUZIEK",
+    "about.badge.design": "DESIGN",
+    "skills.title.tech": "TECHNISCHE SKILLS",
+    "skills.title.languages": "TALEN",
+    "education.section.title": "ROUTE — ONDERWIJS",
+    "education.bts.date": "SEPT. 2025 — JUNI 2027",
+    "education.bts.title": "BTS SIO SLAM — Lycée Carcouet, Nantes",
+    "education.bts.list": `
+        <li>Ontwikkeling van web- en mobiele applicaties (HTML, CSS, JavaScript, PHP, Python…)</li>
+        <li>Ontwerp en onderhoud van databases (MySQL, SQL Server)</li>
+        <li>Analyse van gebruikersbehoeften en opstellen van technische documentatie</li>
+        <li>Kennismaking met het webframework Bootstrap</li>
+        <li>Opzetten, testen en uitrollen van bedrijfsapplicaties</li>
+        <li>Projecten: Unity-game, dobbelspel Craps in C#, website voor het beheer van een wielerwedstrijd (HTML/PHP/CSS)</li>
+      `,
+    "education.bac.date": "SEPT. 2022 — JULI 2025",
+    "education.bac.title": "Frans algemeen baccalaureaat — Lycée Caroline Aigle, Nort-sur-Erdre",
+    "education.bac.list": `
+        <li>Stevige basis in algoritmiek en programmeren (vooral Python)</li>
+        <li>Programmaontwerp: functies, datastructuren, recursie</li>
+        <li>Inzicht in computerarchitecturen (netwerken, systemen, databases)</li>
+        <li>Wiskundig en logisch redeneren, statistiek en modelleren</li>
+        <li>Projecten: routeoptimalisatie voor de metro van Parijs (algoritme van Dijkstra), spel in de stijl van ‘Football Manager’ in Python, FIFA Ultimate Team-kaartgenerator (HTML/JS)</li>
+      `,
+    "experience.section.title": "VRIJWILLIGERSWERK",
+    "experience.naohed.date": "JANUARI 2025 — HEDEN",
+    "experience.naohed.title": "Voorzitter — Oprichter, Nao'Hed (Nantes)",
+    "experience.naohed.list": `
+        <li>Ontwikkeling en onderhoud van de webpagina’s van de vereniging</li>
+        <li>Meer dan 270 visuals en posts gemaakt (Instagram, Twitter/X, Facebook)</li>
+      `,
+    "stage.company.title": "HET BEDRIJF — IP DÉVELOPPEMENT",
+    "stage.company.text": `
+      <p>IP Développement is het bedrijf waar ik stage heb gelopen.</p>
+      <ul class="stage-facts">
+        <li><b>Sector</b>: Verkoop van IT-netwerkapparatuur</li>
+        <li><b>Locatie</b>: 1 vestiging in Nantes (Treillières), 1 in Béziers</li>
+        <li><b>Aantal werknemers</b>: 2</li>
+        <li><b>Project waaraan we werkten</b>:</li>
+      </ul>
+      `,
+    "stage.work.title": "WAT IK DEED",
+    "stage.work.text": `
+      <p>Tijdens mijn stage werkte ik aan de backend (het gele deel in het schema). Concreet heb ik de API-aanroepen van de leveranciers genormaliseerd zodat ze compatibel zijn met onze API, en de API-aanroepen naar de leveranciers gebouwd om informatie op te halen over de producten die we via hen verkopen.</p>
+      <p class="stage-techs"><b>Gebruikte technologieën</b>: <span class="tag">Postman</span> <span class="tag">Bruno</span> <span class="tag">PHP</span> <span class="tag">CURL</span></p>
+      `,
+    "stage.photo.hint": "Voeg hier een foto toe",
+    "experience.internship.date": "[Stageperiode]",
+    "experience.internship.title": "Stagiair backendontwikkelaar — IP Développement",
+    "experience.internship.list": `
+        <li>API-aanroepen van leveranciers genormaliseerd voor compatibiliteit met onze API</li>
+        <li>API-aanroepen naar leveranciers gebouwd om informatie over de verkochte producten op te halen</li>
+        <li>Technologieën: Postman, Bruno, PHP, CURL</li>
+      `,
+    "experience.internship.link": "Bekijk de stage in detail →",
+    "projects.hero.title": "PROJECTEN",
+    "projects.section.title": "IT-PROJECTEN",
+    "projects.btn.party": "VAARDIGHEDEN",
+    "projects.btn.close": "TERUG",
+    "projects.empty.hint": "Klik op een project<br>in de box →",
+    "projects.count.suffix": "PROJECTEN",
+    "projects.link.pending": "LINK VOLGT",
+    "projects.link.view": "BEKIJK PROJECT",
+    "projects.data.label": "PROJECTDETAILS",
+    "projects.filter.all": "ALLES",
+    "certs.section.title": "MIJN CERTIFICATEN",
+    "certs.empty.hint": "Klik op een certificaat<br>in de box →",
+    "certs.count.suffix": "CERTIFICATEN",
+    "certs.data.label": "DETAILS",
+    "certs.link.pending": "LINK VOLGT",
+    "certs.link.view": "BEKIJK CERTIFICAAT",
+    "cv.section.title": "CURRICULUM VITAE",
+    "cv.intro": "Mijn volledige achtergrond, vaardigheden en contactgegevens vind je in mijn cv.",
+    "cv.download.button": "CV DOWNLOADEN",
+    "cv.item.formation.label": "OPLEIDING",
+    "cv.item.formation.value": "BTS SIO SLAM — Nantes",
+    "cv.item.skills.label": "VAARDIGHEDEN",
+    "cv.item.skills.value": "Python, C#, Web, Unity…",
+    "cv.item.languages.label": "TALEN",
+    "cv.item.languages.value": "Engels, Duits, Bretons",
+    "cv.item.passions.label": "PASSIES",
+    "cv.item.passions.value": "Voetbal, muziek, grafisch ontwerp",
+    "contact.section.title": "CONTACT",
+    "contact.label.email": "E-MAIL",
+    "contact.label.location": "LOCATIE",
+    "contact.value.location": "Nort-sur-Erdre, Frankrijk",
+  },
 };
 
 // Ajoute ici tout code de langue supplémentaire présent dans TRANSLATIONS
 const LANG_META = [
   { code: "fr", label: "Français" },
   { code: "en", label: "English" },
+  { code: "es", label: "Español" },
+  { code: "de", label: "Deutsch" },
+  { code: "pt", label: "Português" },
+  { code: "it", label: "Italiano" },
+  { code: "nl", label: "Nederlands" },
 ];
 
 
@@ -700,13 +1484,45 @@ function applyTranslations(){
   decorateLinks();
 }
 
+// Drapeaux en pixel-art (grille 12 x 8) : [x, y, largeur, hauteur, couleur]
+const FLAGS = {
+  fr: [[0,0,4,8,'#2b4c9b'],[4,0,4,8,'#f6f3e6'],[8,0,4,8,'#d64545']],
+  en: [[0,0,12,8,'#2b4c9b'],[0,0,2,1,'#f6f3e6'],[2,1,2,1,'#f6f3e6'],[10,0,2,1,'#f6f3e6'],[8,1,2,1,'#f6f3e6'],[0,7,2,1,'#f6f3e6'],[2,6,2,1,'#f6f3e6'],[10,7,2,1,'#f6f3e6'],[8,6,2,1,'#f6f3e6'],[4,0,4,8,'#f6f3e6'],[0,2,12,4,'#f6f3e6'],[5,0,2,8,'#d64545'],[0,3,12,2,'#d64545']],
+  es: [[0,0,12,8,'#c8372d'],[0,2,12,4,'#f0c23c'],[2,3,2,2,'#c8372d']],
+  de: [[0,0,12,3,'#222222'],[0,3,12,2,'#d64545'],[0,5,12,3,'#f0c23c']],
+  pt: [[0,0,5,8,'#2f7d46'],[5,0,7,8,'#d64545'],[3,2,4,4,'#f0c23c'],[4,3,2,2,'#f6f3e6']],
+  it: [[0,0,4,8,'#3d9a56'],[4,0,4,8,'#f6f3e6'],[8,0,4,8,'#d64545']],
+  nl: [[0,0,12,3,'#b83a3a'],[0,3,12,2,'#f6f3e6'],[0,5,12,3,'#2b4c9b']],
+};
+
+function flagSVG(code){
+  const rects = (FLAGS[code] || []).map(([x, y, w, h, c]) =>
+    `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${c}"/>`).join('');
+  return `<svg viewBox="0 0 12 8" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges" aria-hidden="true">${rects}</svg>`;
+}
+
+// Le menu est construit à partir de LANG_META : rien à modifier dans les fichiers HTML
+function buildLangMenu(){
+  const menu = document.getElementById('lang-menu');
+  if (!menu) return;
+  menu.innerHTML = '<li class="lang-menu-title" aria-hidden="true">LANGUAGE</li>' +
+    LANG_META.map(l => `
+      <li><button type="button" data-lang="${l.code}" lang="${l.code}">
+        <span class="flag">${flagSVG(l.code)}</span>
+        <span class="lang-name">${l.label}</span>
+        <span class="lang-code" aria-hidden="true">${l.code.toUpperCase()}</span>
+      </button></li>`).join('');
+}
+
 function updateLangSwitcherUI(){
   const lang = getLang();
   document.querySelectorAll('#lang-current').forEach(el => {
     el.textContent = lang.toUpperCase();
   });
   document.querySelectorAll('.lang-menu button').forEach(b => {
-    b.classList.toggle('active', b.getAttribute('data-lang') === lang);
+    const on = b.getAttribute('data-lang') === lang;
+    b.classList.toggle('active', on);
+    b.setAttribute('aria-pressed', String(on));
   });
 }
 
@@ -729,6 +1545,11 @@ function closeLangMenu(){
 function setLang(lang){
   if (!TRANSLATIONS[lang]) return;
   setLangStorage(lang);
+  // Met à jour ?lang= dans l'adresse, sinon un rechargement reviendrait à l'ancienne langue
+  try {
+    const url = new URL(location.href);
+    if (url.searchParams.has('lang')) { url.searchParams.set('lang', lang); history.replaceState(null, '', url); }
+  } catch (e) {}
   applyTranslations();
   renderSkills();
   renderProjects();
@@ -740,23 +1561,43 @@ function initLangSwitcher(){
   const btn = document.getElementById('lang-btn');
   const menu = document.getElementById('lang-menu');
   if (!btn || !menu) return;
+  buildLangMenu();
+  updateLangSwitcherUI();
+  const options = () => Array.from(menu.querySelectorAll('button[data-lang]'));
 
   btn.addEventListener('click', (e) => {
     e.stopPropagation();
-    if (menu.hasAttribute('hidden')) openLangMenu();
-    else closeLangMenu();
+    if (menu.hasAttribute('hidden')) {
+      const gameMenu = document.getElementById('ingame-menu');
+      if (gameMenu) gameMenu.setAttribute('hidden', '');
+      document.getElementById('menu-toggle')?.setAttribute('aria-expanded', 'false');
+      openLangMenu();
+      (menu.querySelector('button.active') || options()[0])?.focus();
+    } else closeLangMenu();
+  });
+
+  // Flèches haut/bas, comme dans le menu principal
+  menu.addEventListener('keydown', (e) => {
+    if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+    e.preventDefault();
+    const list = options();
+    const step = e.key === 'ArrowDown' ? 1 : -1;
+    list[(list.indexOf(document.activeElement) + step + list.length) % list.length].focus();
   });
 
   menu.querySelectorAll('button[data-lang]').forEach(b => {
     b.addEventListener('click', (e) => {
       e.stopPropagation();
       setLang(b.getAttribute('data-lang'));
+      btn.focus();
     });
   });
 
   document.addEventListener('click', () => closeLangMenu());
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') closeLangMenu();
+    if (e.key !== 'Escape' || menu.hasAttribute('hidden')) return;
+    closeLangMenu();
+    btn.focus();
   });
 }
 
@@ -769,15 +1610,18 @@ function restartHomeIntro(){
    MOTEUR — pas besoin d'y toucher
    ========================================================= */
 
+let typeTimer = null;
+
 function typeIntro(elId, text, speed = 22){
   const el = document.getElementById(elId);
   if (!el) return;
+  clearTimeout(typeTimer);
   let i = 0;
   (function step(){
     if (i <= text.length){
       el.textContent = text.slice(0, i);
       i++;
-      setTimeout(step, speed);
+      typeTimer = setTimeout(step, speed);
     }
   })();
 }
@@ -974,6 +1818,7 @@ function initMenuToggle(){
 
   btn.addEventListener('click', (e) => {
     e.stopPropagation();
+    closeLangMenu();
     if (menu.hasAttribute('hidden')) open();
     else close();
   });
