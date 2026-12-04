@@ -1,6 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=DotGothic16&display=swap');
 
 :root{
+  --font-title:'Press Start 2P', 'DotGothic16', monospace;
+  --font-body:'VT323', 'DotGothic16', monospace;
   --night:#1b1e3a;
   --night-2:#232a4d;
   --route:#4ba67a;
@@ -24,11 +26,11 @@ body{
   margin:0;
   background:var(--night);
   color:var(--white);
-  font-family:'VT323', monospace;
+  font-family:var(--font-body);
   font-size:20px;
   line-height:1.5;
 }
-h1,h2,h3,.pixel{font-family:'Press Start 2P', monospace;}
+h1,h2,h3,.pixel{font-family:var(--font-title);}
 a{color:inherit;}
 img{max-width:100%;display:block;}
 
@@ -60,7 +62,7 @@ img{max-width:100%;display:block;}
 .status-bar{
   background:#0e1026;
   color:var(--gold);
-  font-family:'Press Start 2P', monospace;
+  font-family:var(--font-title);
   font-size:9px;
   padding:8px 14px;
   display:flex;
@@ -89,7 +91,7 @@ img{max-width:100%;display:block;}
   background:var(--night);
   color:var(--gold);
   border:2px solid var(--gold);
-  font-family:'Press Start 2P', monospace;
+  font-family:var(--font-title);
   font-size:9px;
   padding:6px 8px;
   cursor:pointer;
@@ -102,7 +104,10 @@ img{max-width:100%;display:block;}
   position:absolute;
   top:calc(100% + 8px);
   right:0;
-  width:230px;
+  width:min(340px, calc(100vw - 48px));
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:4px;
   list-style:none;
   margin:0;
   padding:0 6px 6px;
@@ -118,11 +123,12 @@ img{max-width:100%;display:block;}
   box-shadow:inset 0 0 0 2px var(--gold), 5px 5px 0 rgba(0,0,0,.5);
 }
 .lang-menu[hidden]{display:none;}
-.lang-menu li{margin:0 0 4px;}
-.lang-menu li:last-child{margin-bottom:0;}
+.lang-menu li{margin:0;min-width:0;}
+.lang-menu button{height:100%;}
 /* bandeau « ciel + herbe », rappel de l'en-tête des pages */
 .lang-menu .lang-menu-title{
-  margin:0 -6px 6px;
+  grid-column:1 / -1;
+  margin:0 -6px 2px;
   padding:10px 8px 12px;
   text-align:center;
   font-size:9px;
@@ -141,14 +147,14 @@ img{max-width:100%;display:block;}
   border:2px solid var(--border);
   border-left:8px solid var(--accent);
   color:var(--ink);
-  font-family:'VT323', monospace;
+  font-family:var(--font-body);
   font-size:19px;
   line-height:1.2;
   padding:7px 8px;
   cursor:pointer;
   display:flex;
   align-items:center;
-  gap:10px;
+  gap:7px;
   box-shadow:2px 2px 0 rgba(0,0,0,.25);
   transition:transform .08s ease;
 }
@@ -159,6 +165,11 @@ img{max-width:100%;display:block;}
 .lang-menu button[data-lang="pt"]{--accent:#2f7d46;}
 .lang-menu button[data-lang="it"]{--accent:#4fa21e;}
 .lang-menu button[data-lang="nl"]{--accent:#d64545;}
+.lang-menu button[data-lang="zh"]{--accent:#c8372d;}
+.lang-menu button[data-lang="ja"]{--accent:#d98fa3;}
+.lang-menu button[data-lang="ru"]{--accent:#5a86c9;}
+.lang-menu button[data-lang="hi"]{--accent:#eab64d;}
+.lang-menu button[data-lang="ko"]{--accent:#3a6ea5;}
 .lang-menu button:hover,
 .lang-menu button:focus-visible{
   background:repeating-linear-gradient(135deg, var(--rose) 0 6px, #e3a3b5 6px 12px);
@@ -175,9 +186,8 @@ img{max-width:100%;display:block;}
   display:flex;
 }
 .lang-menu .flag svg{width:100%;height:auto;display:block;}
-.lang-menu .lang-name{flex:1;}
-.lang-menu .lang-code{font-family:'Press Start 2P', monospace;font-size:8px;}
-.lang-menu button.active .lang-code::before{content:"▶ ";}
+.lang-menu .lang-name{flex:1;min-width:0;overflow-wrap:anywhere;}
+.lang-menu button.active .lang-name::before{content:"▶ ";}
 @media (prefers-reduced-motion: reduce){.lang-menu button{transition:none;}}
 
 /* ---------- nav (in-game pause menu) ---------- */
@@ -191,7 +201,7 @@ img{max-width:100%;display:block;}
   background:var(--night);
   color:var(--gold);
   border:2px solid var(--gold);
-  font-family:'Press Start 2P', monospace;
+  font-family:var(--font-title);
   font-size:9px;
   padding:6px 8px;
   cursor:pointer;
@@ -224,7 +234,7 @@ img{max-width:100%;display:block;}
   border:none;
   color:#3e3d3b;
   text-decoration:none;
-  font-family:'Press Start 2P', monospace;
+  font-family:var(--font-title);
   font-size:11px;
   padding:10px 10px 10px 22px;
   cursor:pointer;
@@ -318,7 +328,7 @@ img{max-width:100%;display:block;}
   position:relative;box-shadow:4px 4px 0 rgba(0,0,0,.35);
 }
 .dialog-box .who{
-  font-family:'Press Start 2P', monospace;font-size:11px;
+  font-family:var(--font-title);font-size:11px;
   color:var(--rose-dark);margin-bottom:8px;display:block;
 }
 .dialog-arrow{
@@ -345,7 +355,7 @@ section.alt{background:var(--night);}
 .page-nav{
   display:flex;justify-content:space-between;gap:12px;
   max-width:920px;margin:0 auto;padding:0 26px 40px;
-  font-family:'Press Start 2P', monospace;font-size:10px;
+  font-family:var(--font-title);font-size:10px;
 }
 .page-nav a{
   background:var(--cream);color:var(--ink);text-decoration:none;
@@ -384,7 +394,7 @@ section.alt{background:var(--night);}
 }
 .quick-card:hover{transform:translateY(-3px);}
 .quick-card .icon{font-size:26px;margin-bottom:8px;}
-.quick-card b{font-family:'Press Start 2P',monospace;font-size:11px;display:block;margin-bottom:6px;}
+.quick-card b{font-family:var(--font-title);font-size:11px;display:block;margin-bottom:6px;}
 .quick-card span{font-size:17px;opacity:.85;}
 
 /* ---------- about page ---------- */
@@ -393,7 +403,7 @@ section.alt{background:var(--night);}
 .badge{
   background:var(--cream);color:var(--ink);border:3px solid var(--border);
   border-radius:0;display:inline-flex;align-items:center;
-  justify-content:center;font-family:'Press Start 2P', monospace;font-size:9px;
+  justify-content:center;font-family:var(--font-title);font-size:9px;
   text-align:center;line-height:1.2;box-shadow:2px 2px 0 rgba(0,0,0,.4);
   padding:12px 14px;white-space:nowrap;
 }
@@ -403,12 +413,12 @@ section.alt{background:var(--night);}
 .pokedex-screen{background:#dfeee0;border:4px solid var(--border);border-radius:0;padding:18px;color:var(--ink);}
 .stat-row{margin-bottom:14px;}
 .stat-row:last-child{margin-bottom:0;}
-.stat-label{display:flex;justify-content:space-between;font-family:'Press Start 2P', monospace;font-size:10px;margin-bottom:5px;}
+.stat-label{display:flex;justify-content:space-between;font-family:var(--font-title);font-size:10px;margin-bottom:5px;}
 .hp-bar{height:10px;background:#c9c9b8;border:2px solid var(--ink);border-radius:0;overflow:hidden;}
 .hp-fill{height:100%;background:var(--hp-green);transition:width 1s ease;}
 .lang-list{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;}
 .lang-card{background:var(--cream);color:var(--ink);border:3px solid var(--border);border-radius:0;padding:10px 12px;font-size:19px;}
-.lang-card b{font-family:'Press Start 2P', monospace;font-size:10px;display:block;margin-bottom:4px;}
+.lang-card b{font-family:var(--font-title);font-size:10px;display:block;margin-bottom:4px;}
 
 /* ---------- education / route sign ---------- */
 .route-path{position:relative;padding-left:26px;border-left:4px dashed var(--route);}
@@ -419,7 +429,7 @@ section.alt{background:var(--night);}
   background:var(--gold);border:3px solid var(--ink);border-radius:0;
 }
 .route-sign{background:var(--cream);color:var(--ink);border:4px solid var(--border);border-radius:0;padding:16px 18px;}
-.route-sign .date{font-family:'Press Start 2P', monospace;font-size:10px;color:var(--rose-dark);display:block;margin-bottom:6px;}
+.route-sign .date{font-family:var(--font-title);font-size:10px;color:var(--rose-dark);display:block;margin-bottom:6px;}
 .route-sign h3{margin:0 0 10px;font-size:14px;color:var(--ink);}
 .route-sign ul{margin:0;padding-left:20px;}
 .route-sign li{margin-bottom:4px;}
@@ -434,7 +444,7 @@ section.alt{background:var(--night);}
   border-radius:0;display:flex;align-items:center;justify-content:center;font-size:24px;
 }
 .exp-text h3{margin:0 0 4px;font-size:14px;}
-.exp-text .date{font-family:'Press Start 2P',monospace;font-size:9px;color:var(--rose-dark);}
+.exp-text .date{font-family:var(--font-title);font-size:9px;color:var(--rose-dark);}
 
 /* ---------- stage (internship) ---------- */
 .stage-block{
@@ -483,11 +493,11 @@ section.alt{background:var(--night);}
 .stage-facts{list-style:none;margin:0;padding:0;}
 .stage-facts li{padding:6px 0;border-top:2px dashed var(--cream-2);}
 .stage-facts li:first-child{border-top:none;}
-.stage-facts b, .stage-techs b{font-family:'Press Start 2P',monospace;font-size:10px;color:var(--rose-dark);font-weight:normal;}
+.stage-facts b, .stage-techs b{font-family:var(--font-title);font-size:10px;color:var(--rose-dark);font-weight:normal;}
 .stage-techs{margin-top:16px !important;}
 .stage-techs .tag{margin-right:4px;}
 .exp-more{margin:10px 0 0;}
-.exp-more a{font-family:'Press Start 2P',monospace;font-size:9px;color:var(--rose-dark);}
+.exp-more a{font-family:var(--font-title);font-size:9px;color:var(--rose-dark);}
 
 /* ---------- projects / PC box ---------- */
 .pc-frame{
@@ -505,14 +515,14 @@ section.alt{background:var(--night);}
 }
 .pc-topbar{
   display:flex;justify-content:space-between;align-items:center;background:var(--night);
-  color:var(--white);font-family:'Press Start 2P',monospace;font-size:10px;padding:10px;
+  color:var(--white);font-family:var(--font-title);font-size:10px;padding:10px;
   border-radius:0;flex-wrap:wrap;gap:8px;
   box-shadow:inset 0 2px 0 rgba(255,255,255,.08);
 }
 .pc-topbar-title{padding:0 6px;}
 .pc-btn{
   display:inline-block;
-  font-family:'Press Start 2P', monospace;
+  font-family:var(--font-title);
   font-size:9px;
   padding:8px 10px;
   text-decoration:none;
@@ -528,7 +538,7 @@ section.alt{background:var(--night);}
 .pc-navigator{
   display:flex;align-items:center;justify-content:center;gap:14px;
   background:var(--night);color:var(--gold);
-  font-family:'Press Start 2P',monospace;font-size:10px;
+  font-family:var(--font-title);font-size:10px;
   padding:8px;border-top:2px solid #000;
 }
 .pc-navigator span#box-count{
@@ -554,7 +564,7 @@ section.alt{background:var(--night);}
   border-top:2px solid #5c3a20;
 }
 .pc-filter-btn{
-  font-family:'Press Start 2P', monospace;
+  font-family:var(--font-title);
   font-size:8px;
   padding:6px 8px;
   background:var(--cream);
@@ -595,23 +605,23 @@ section.alt{background:var(--night);}
 }
 .pc-preview .proj-number{
   align-self:flex-start;
-  font-family:'Press Start 2P',monospace;font-size:9px;
+  font-family:var(--font-title);font-size:9px;
   color:var(--rose-dark);opacity:.85;margin-bottom:6px;
 }
 .pc-preview .proj-icon{width:56px;height:56px;margin-bottom:8px;}
-.pc-preview .proj-name{font-family:'Press Start 2P',monospace;font-size:10px;line-height:1.4;}
+.pc-preview .proj-name{font-family:var(--font-title);font-size:10px;line-height:1.4;}
 
 .pc-details{
   background:#c7c7d4;border:3px solid var(--border);border-radius:0;padding:14px;
   color:var(--ink);min-height:150px;display:flex;flex-direction:column;flex:1;
 }
-.pc-details h4{font-family:'Press Start 2P',monospace;font-size:10px;margin:0 0 10px;color:var(--rose-dark);}
+.pc-details h4{font-family:var(--font-title);font-size:10px;margin:0 0 10px;color:var(--rose-dark);}
 .pc-details .proj-desc{font-size:18px;flex:1;}
 .pc-details .proj-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0;}
-.tag{background:var(--night);color:var(--gold);font-family:'Press Start 2P',monospace;font-size:8px;padding:4px 6px;border-radius:0;}
+.tag{background:var(--night);color:var(--gold);font-family:var(--font-title);font-size:8px;padding:4px 6px;border-radius:0;}
 .pc-details .proj-link{
   display:inline-block;margin-top:auto;background:var(--rose-dark);color:var(--white);
-  text-decoration:none;font-family:'Press Start 2P',monospace;font-size:9px;padding:8px 10px;
+  text-decoration:none;font-family:var(--font-title);font-size:9px;padding:8px 10px;
   border-radius:0;text-align:center;border:2px solid var(--ink);
 }
 .pc-details .empty{margin:auto;text-align:center;font-size:18px;opacity:.8;}
@@ -652,11 +662,11 @@ section.alt{background:var(--night);}
   display:flex;align-items:center;gap:10px;
 }
 .item-row .icon{font-size:20px;}
-.item-row b{font-family:'Press Start 2P',monospace;font-size:9px;display:block;}
+.item-row b{font-family:var(--font-title);font-size:9px;display:block;}
 .item-row span{font-size:16px;opacity:.8;}
 .cta-button{
   display:inline-block;background:var(--gold);color:var(--ink);text-decoration:none;
-  font-family:'Press Start 2P',monospace;font-size:12px;padding:14px 20px;border-radius:0;
+  font-family:var(--font-title);font-size:12px;padding:14px 20px;border-radius:0;
   border:3px solid var(--ink);box-shadow:3px 3px 0 rgba(0,0,0,.4);transition:transform .08s ease;
 }
 .cta-button:hover{transform:translateY(-2px);}
@@ -670,7 +680,7 @@ section.alt{background:var(--night);}
 }
 .save-slot:last-child{margin-bottom:0;}
 .save-slot .dot{width:10px;height:10px;background:var(--hp-green);border-radius:0;flex:0 0 auto;}
-.save-slot .label{font-family:'Press Start 2P',monospace;font-size:10px;display:block;margin-bottom:3px;}
+.save-slot .label{font-family:var(--font-title);font-size:10px;display:block;margin-bottom:3px;}
 .save-slot .value{font-size:19px;}
 
 footer.site-footer{background:#0e1026;color:#8f8ab0;text-align:center;padding:20px;font-size:16px;}
@@ -698,4 +708,123 @@ footer.site-footer{background:#0e1026;color:#8f8ab0;text-align:center;padding:20
 .page-nav a{min-width:0;overflow-wrap:anywhere;}
 @media (max-width:480px){
   .page-nav a{flex-basis:100%;}
+}
+
+/* ---------- polices et tailles pour les autres alphabets ---------- */
+:lang(zh){--font-title:'Press Start 2P', 'Noto Sans SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei', sans-serif;--font-body:'VT323', 'Noto Sans SC','PingFang SC','Microsoft YaHei','WenQuanYi Zen Hei', sans-serif;}
+:lang(ja){--font-title:'Press Start 2P', 'DotGothic16','Noto Sans JP','Hiragino Sans','Meiryo', sans-serif;--font-body:'VT323', 'DotGothic16','Noto Sans JP','Hiragino Sans','Meiryo', sans-serif;}
+:lang(ko){--font-title:'Press Start 2P', 'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic', sans-serif;--font-body:'VT323', 'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic', sans-serif;}
+:lang(hi){--font-title:'Press Start 2P', 'Noto Sans Devanagari','Kohinoor Devanagari','Nirmala UI', sans-serif;--font-body:'VT323', 'Noto Sans Devanagari','Kohinoor Devanagari','Nirmala UI', sans-serif;}
+body:lang(zh),body:lang(ja),body:lang(ko),body:lang(hi),.lang-menu button:lang(zh),.lang-menu button:lang(ja),.lang-menu button:lang(ko),.lang-menu button:lang(hi){font-family:var(--font-body);}
+h1:lang(zh),h2:lang(zh),h3:lang(zh),h1:lang(ja),h2:lang(ja),h3:lang(ja),h1:lang(ko),h2:lang(ko),h3:lang(ko),h1:lang(hi),h2:lang(hi),h3:lang(hi){font-family:var(--font-title);}
+html:lang(zh) .status-bar,
+html:lang(zh) .menu-toggle,
+html:lang(zh) .lang-btn,
+html:lang(zh) .ingame-menu a,
+html:lang(zh) .ingame-menu button,
+html:lang(zh) .page-nav,
+html:lang(zh) .quick-card b,
+html:lang(zh) .badge,
+html:lang(zh) .pc-topbar,
+html:lang(zh) .pc-btn,
+html:lang(zh) .pc-navigator,
+html:lang(zh) .pc-filter-btn,
+html:lang(zh) .tag,
+html:lang(zh) .stat-label,
+html:lang(zh) .lang-card b,
+html:lang(zh) .item-row b,
+html:lang(zh) .save-slot .label,
+html:lang(zh) .route-sign .date,
+html:lang(zh) .exp-text .date,
+html:lang(zh) .exp-more a,
+html:lang(zh) .pc-details h4,
+html:lang(zh) .pc-details .proj-link,
+html:lang(zh) .pc-preview .proj-name,
+html:lang(zh) .stage-facts b,
+html:lang(zh) .stage-techs b,
+html:lang(zh) .dialog-box .who,
+html:lang(ja) .status-bar,
+html:lang(ja) .menu-toggle,
+html:lang(ja) .lang-btn,
+html:lang(ja) .ingame-menu a,
+html:lang(ja) .ingame-menu button,
+html:lang(ja) .page-nav,
+html:lang(ja) .quick-card b,
+html:lang(ja) .badge,
+html:lang(ja) .pc-topbar,
+html:lang(ja) .pc-btn,
+html:lang(ja) .pc-navigator,
+html:lang(ja) .pc-filter-btn,
+html:lang(ja) .tag,
+html:lang(ja) .stat-label,
+html:lang(ja) .lang-card b,
+html:lang(ja) .item-row b,
+html:lang(ja) .save-slot .label,
+html:lang(ja) .route-sign .date,
+html:lang(ja) .exp-text .date,
+html:lang(ja) .exp-more a,
+html:lang(ja) .pc-details h4,
+html:lang(ja) .pc-details .proj-link,
+html:lang(ja) .pc-preview .proj-name,
+html:lang(ja) .stage-facts b,
+html:lang(ja) .stage-techs b,
+html:lang(ja) .dialog-box .who,
+html:lang(ko) .status-bar,
+html:lang(ko) .menu-toggle,
+html:lang(ko) .lang-btn,
+html:lang(ko) .ingame-menu a,
+html:lang(ko) .ingame-menu button,
+html:lang(ko) .page-nav,
+html:lang(ko) .quick-card b,
+html:lang(ko) .badge,
+html:lang(ko) .pc-topbar,
+html:lang(ko) .pc-btn,
+html:lang(ko) .pc-navigator,
+html:lang(ko) .pc-filter-btn,
+html:lang(ko) .tag,
+html:lang(ko) .stat-label,
+html:lang(ko) .lang-card b,
+html:lang(ko) .item-row b,
+html:lang(ko) .save-slot .label,
+html:lang(ko) .route-sign .date,
+html:lang(ko) .exp-text .date,
+html:lang(ko) .exp-more a,
+html:lang(ko) .pc-details h4,
+html:lang(ko) .pc-details .proj-link,
+html:lang(ko) .pc-preview .proj-name,
+html:lang(ko) .stage-facts b,
+html:lang(ko) .stage-techs b,
+html:lang(ko) .dialog-box .who,
+html:lang(hi) .status-bar,
+html:lang(hi) .menu-toggle,
+html:lang(hi) .lang-btn,
+html:lang(hi) .ingame-menu a,
+html:lang(hi) .ingame-menu button,
+html:lang(hi) .page-nav,
+html:lang(hi) .quick-card b,
+html:lang(hi) .badge,
+html:lang(hi) .pc-topbar,
+html:lang(hi) .pc-btn,
+html:lang(hi) .pc-navigator,
+html:lang(hi) .pc-filter-btn,
+html:lang(hi) .tag,
+html:lang(hi) .stat-label,
+html:lang(hi) .lang-card b,
+html:lang(hi) .item-row b,
+html:lang(hi) .save-slot .label,
+html:lang(hi) .route-sign .date,
+html:lang(hi) .exp-text .date,
+html:lang(hi) .exp-more a,
+html:lang(hi) .pc-details h4,
+html:lang(hi) .pc-details .proj-link,
+html:lang(hi) .pc-preview .proj-name,
+html:lang(hi) .stage-facts b,
+html:lang(hi) .stage-techs b,
+html:lang(hi) .dialog-box .who{font-size:12px;}
+
+/* petits écrans : drapeau au-dessus du nom pour ne couper aucun mot */
+@media (max-width:480px){
+  .lang-menu button{flex-direction:column;justify-content:center;text-align:center;gap:3px;padding:5px 2px;font-size:17px;}
+  .lang-menu .lang-name{flex:0 0 auto;}
+  .lang-menu button.active .lang-name::before{content:none;}
 }
