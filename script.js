@@ -83,8 +83,8 @@ const CERTIFICATIONS = [
     en: { name: "Certification 1", desc: "[Describe the certification here: issuing body, date obtained, skills validated.]", tags: ["To fill in"] },
   },
   {
-    link: "#",
-    fr: { name: "Certification 2", desc: "[Décris ici la certification : organisme, date d'obtention, compétences validées.]", tags: ["À compléter"] },
+    link: "https://canva.link/ae6avkee0s8nx7b",
+    fr: { name: "Mon Projet Professionnel", desc: "Voici la présentation de mon projet professionnel avec les certifications passées en 1ere année de BTS SIO SLAM", tags: ["À compléter"] },
     en: { name: "Certification 2", desc: "[Describe the certification here: issuing body, date obtained, skills validated.]", tags: ["To fill in"] },
   },
 ];
