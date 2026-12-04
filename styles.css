@@ -1,5 +1,8 @@
-@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=DotGothic16&display=swap');
+/* Polices : chargées par <link> dans chaque page (Press Start 2P + VT323) */
 
+/* =========================================================
+   1. JETONS DE DESIGN
+   ========================================================= */
 :root {
   /* base */
   --night: #1b1e3a;
@@ -40,8 +43,13 @@
   /* relief des panneaux : liseré clair en haut à gauche, ombre en bas à droite */
   --bevel: inset 3px 3px 0 rgba(255, 255, 255, .5), inset -3px -3px 0 rgba(44, 36, 56, .14);
   --drop: 4px 4px 0 rgba(0, 0, 0, .4);
+
+  /* polices (remplacées pour le chinois, le japonais, le coréen et l'hindi : voir en bas) */
+  --font-title: 'Press Start 2P', monospace;
+  --font-body: 'VT323', monospace;
 }
 
+/* valeurs par défaut (accueil), recalculées pour chaque page ci-dessous */
 body {
   --accent: var(--c-home);
   --accent-ink: #5c4a2a;
@@ -205,6 +213,9 @@ body[data-page="contact"] {
   --c: var(--c-contact);
 }
 
+/* =========================================================
+   2. BASE
+   ========================================================= */
 * {
   box-sizing: border-box;
 }
@@ -246,7 +257,7 @@ img {
   outline-offset: 2px;
 }
 
-/* ---------- screen frame ---------- */
+/* ---------- cadre de l'écran ---------- */
 .gba-frame {
   max-width: 1100px;
   margin: 16px auto;
@@ -264,7 +275,7 @@ img {
   position: fixed;
   inset: 0;
   background: repeating-linear-gradient(to bottom,
-      rgba(0, 0, 0, 0.12) 0px, rgba(0, 0, 0, 0.12) 1px, transparent 2px, transparent 3px);
+      rgba(0, 0, 0, .12) 0, rgba(0, 0, 0, .12) 1px, transparent 2px, transparent 3px);
   mix-blend-mode: multiply;
   z-index: 999;
   opacity: .35;
@@ -278,9 +289,10 @@ img {
   box-shadow: inset 0 0 140px rgba(5, 6, 20, .6);
 }
 
-/* ---------- top status bar (GBA cartridge label) ---------- */
+/* ---------- barre d'état ---------- */
 .status-bar {
-  background: var(--frame);
+  position: relative;
+  background-color: var(--frame);
   background-image: repeating-linear-gradient(90deg, rgba(255, 255, 255, .04) 0 2px, transparent 2px 6px);
   border-bottom: 4px solid var(--accent);
   color: var(--gold);
@@ -299,9 +311,8 @@ img {
   display: inline-block;
   width: 7px;
   height: 7px;
-  background: var(--hp-red);
-  border-radius: 0;
-  box-shadow: 0 0 6px var(--hp-red);
+  background: #e06050;
+  box-shadow: 0 0 6px #e06050;
   margin-right: 6px;
   animation: blink2 2.4s infinite;
 }
@@ -340,13 +351,12 @@ img {
   align-items: center;
 }
 
-
-/* ---------- language switcher ---------- */
 .lang-switch {
   position: relative;
 }
 
-.lang-btn, .menu-toggle{
+.lang-btn,
+.menu-toggle {
   background: var(--night);
   color: var(--gold);
   border: 2px solid var(--gold);
@@ -365,11 +375,14 @@ img {
   color: var(--night);
 }
 
+/* menu des langues : 2 colonnes, drapeau + nom */
 .lang-menu {
   position: absolute;
   top: calc(100% + 8px);
   right: 0;
   width: min(340px, calc(100vw - 48px));
+  max-height: calc(100vh - 90px);
+  overflow-y: auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 4px;
@@ -377,13 +390,8 @@ img {
   margin: 0;
   padding: 0 6px 6px;
   z-index: 300;
-  /* texture : trame en damier sur fond crème, comme les boîtes du site */
   background-color: var(--cream);
-  background-image:
-    linear-gradient(45deg, var(--cream-2) 25%, transparent 25%, transparent 75%, var(--cream-2) 75%),
-    linear-gradient(45deg, var(--cream-2) 25%, transparent 25%, transparent 75%, var(--cream-2) 75%);
-  background-size: 8px 8px;
-  background-position: 0 0, 4px 4px;
+  background-image: var(--grain-paper);
   border: 4px solid var(--border);
   box-shadow: inset 0 0 0 2px var(--gold), 5px 5px 0 rgba(0, 0, 0, .5);
 }
@@ -397,27 +405,13 @@ img {
   min-width: 0;
 }
 
-.lang-menu button {
-  width: 100%;
-  text-align: left;
-  background: none;
-  border: none;
-  color: var(--ink);
-  font-family: 'VT323', monospace;
-  font-size: 18px;
-  padding: 8px 10px;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-/* bandeau « ciel + herbe », rappel de l'en-tête des pages */
 .lang-menu .lang-menu-title {
+  /* bandeau ciel + herbe, rappel de l'en-tête des pages */
   grid-column: 1 / -1;
   margin: 0 -6px 2px;
   padding: 10px 8px 12px;
   text-align: center;
+  font-family: var(--font-title);
   font-size: 9px;
   color: var(--white);
   text-shadow: 2px 2px 0 var(--ink);
@@ -428,12 +422,12 @@ img {
 }
 
 .lang-menu button {
-  --accent: var(--route);
+  --lang-c: var(--route);
   width: 100%;
   text-align: left;
   background: var(--white);
   border: 2px solid var(--border);
-  border-left: 8px solid var(--accent);
+  border-left: 8px solid var(--lang-c);
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 19px;
@@ -448,51 +442,51 @@ img {
 }
 
 .lang-menu button[data-lang="fr"] {
-  --accent: #2b4c9b;
+  --lang-c: #2b4c9b;
 }
 
 .lang-menu button[data-lang="en"] {
-  --accent: #7a4fa0;
+  --lang-c: #7a4fa0;
 }
 
 .lang-menu button[data-lang="es"] {
-  --accent: #e08a3c;
+  --lang-c: #e08a3c;
 }
 
 .lang-menu button[data-lang="de"] {
-  --accent: #3a3a3a;
+  --lang-c: #3a3a3a;
 }
 
 .lang-menu button[data-lang="pt"] {
-  --accent: #2f7d46;
+  --lang-c: #2f7d46;
 }
 
 .lang-menu button[data-lang="it"] {
-  --accent: #4fa21e;
+  --lang-c: #4fa21e;
 }
 
 .lang-menu button[data-lang="nl"] {
-  --accent: #d64545;
+  --lang-c: #d64545;
 }
 
 .lang-menu button[data-lang="zh"] {
-  --accent: #c8372d;
+  --lang-c: #c8372d;
 }
 
 .lang-menu button[data-lang="ja"] {
-  --accent: #d98fa3;
+  --lang-c: #d98fa3;
 }
 
 .lang-menu button[data-lang="ru"] {
-  --accent: #5a86c9;
+  --lang-c: #5a86c9;
 }
 
 .lang-menu button[data-lang="hi"] {
-  --accent: #eab64d;
+  --lang-c: #eab64d;
 }
 
 .lang-menu button[data-lang="ko"] {
-  --accent: #3a6ea5;
+  --lang-c: #3a6ea5;
 }
 
 .lang-menu button:hover,
@@ -533,52 +527,19 @@ img {
   content: "▶ ";
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .lang-menu button {
-    transition: none;
-  }
-}
-
-/* ---------- nav (in-game pause menu) ---------- */
-.status-left {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-.status-left .brand {
-  display: flex;
-  align-items: center;
-}
-
-.menu-toggle {
-  background: var(--night);
-  color: var(--gold);
-  border: 2px solid var(--gold);
-  font-family: var(--font-title);
-  font-size: 9px;
-  padding: 6px 8px;
-  cursor: pointer;
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-
-.menu-toggle:hover {
-  background: var(--gold);
-  color: var(--night);
-}
-
+/* ---------- menu principal ---------- */
 .ingame-menu {
   position: absolute;
-  top: 44px;
+  top: 50px;
   right: 14px;
   z-index: 120;
-  background: #ffffff;
+  background-color: var(--white);
   background-image: var(--grain-paper);
   color: #3e3d3b;
   border: 3px solid #3e3d3b;
   min-width: 210px;
+  max-height: calc(100vh - 90px);
+  overflow-y: auto;
   box-shadow: inset 0 0 0 3px var(--white), inset 0 0 0 5px #bdb8a6, var(--drop);
 }
 
@@ -605,9 +566,9 @@ img {
   border: none;
   color: #3e3d3b;
   text-decoration: none;
-  font-family: var(--font-title);
+  font-family: 'Press Start 2P', monospace;
   font-size: 11px;
-  padding: 10px 10px 10px 22px;
+  padding: 10px 34px 10px 22px;
   cursor: pointer;
   position: relative;
 }
@@ -621,6 +582,7 @@ img {
   transform: translateY(-50%);
   opacity: 0;
 }
+
 .ingame-menu a::after {
   /* pastille = couleur de la page */
   content: "";
@@ -635,12 +597,13 @@ img {
 }
 
 .ingame-menu a:hover,
-.ingame-menu a:focus,
+.ingame-menu a:focus-visible,
 .ingame-menu a.active,
 .ingame-menu button:hover,
-.ingame-menu button:focus {
+.ingame-menu button:focus-visible {
   outline: none;
 }
+
 .ingame-menu a:hover,
 .ingame-menu a:focus-visible,
 .ingame-menu a.active {
@@ -648,26 +611,28 @@ img {
 }
 
 .ingame-menu a:hover::before,
-.ingame-menu a:focus::before,
+.ingame-menu a:focus-visible::before,
 .ingame-menu a.active::before,
 .ingame-menu button:hover::before,
-.ingame-menu button:focus::before {
+.ingame-menu button:focus-visible::before {
   content: "▶";
   opacity: 1;
   color: #3e3d3b;
 }
 
 .ingame-menu .menu-close-item {
-  border-top: 1px solid #c9c9c9;
+  border-top: 2px dashed #bdb8a6;
   margin-top: 4px;
   padding-top: 4px;
 }
 
 .ingame-menu .menu-close-item button {
-  color: var(--rose-dark);
+  color: var(--rose-deep);
 }
 
-/* ---------- page hero strip (small, per-page) ---------- */
+/* =========================================================
+   3. BANDEAU DE PAGE (ciel, collines, herbe fleurie)
+   ========================================================= */
 .page-hero {
   position: relative;
   isolation: isolate;
@@ -683,6 +648,7 @@ img {
 .page-hero.tall {
   min-height: 380px;
 }
+
 .page-hero::before {
   /* collines à l'horizon */
   content: "";
@@ -769,26 +735,20 @@ body[data-page="contact"] .page-hero::after {
   width: 100%;
   height: 100%;
   display: block;
-  opacity: .92;
+  opacity: .95;
 }
 
 .hero-inner {
   position: relative;
   z-index: 2;
   width: 100%;
-  padding: 22px 30px 22px;
+  padding: 22px 30px;
 }
 
 .page-hero.tall .hero-inner {
   padding: 34px 30px 30px;
 }
 
-.trainer-sprite {
-  width: 64px;
-  height: 64px;
-  margin-bottom: 14px;
-  image-rendering: pixelated;
-}
 .hero-sprite {
   width: 64px;
   height: 64px;
@@ -818,11 +778,11 @@ body[data-page="contact"] .page-hero::after {
 
 @media (max-width:640px) {
   .hero-title {
-    font-size: 15px;
+    font-size: 14px;
   }
 
   .page-hero.tall .hero-title {
-    font-size: 18px;
+    font-size: 17px;
   }
 
   .hero-scenery-wrap {
@@ -831,11 +791,10 @@ body[data-page="contact"] .page-hero::after {
 }
 
 .dialog-box {
-  background: var(--cream);
+  background-color: var(--cream);
   background-image: var(--grain-paper);
   color: var(--ink);
   border: 4px solid var(--border);
-  border-radius: 0;
   padding: 16px 20px;
   max-width: 640px;
   font-size: 22px;
@@ -844,9 +803,9 @@ body[data-page="contact"] .page-hero::after {
 }
 
 .dialog-box .who {
-  font-family: var(--font-title);
+  font-family: 'Press Start 2P', monospace;
   font-size: 11px;
-  color: var(--rose-dark);
+  color: var(--accent-ink);
   margin-bottom: 8px;
   display: block;
 }
@@ -886,7 +845,9 @@ body[data-page="contact"] .page-hero::after {
   }
 }
 
-/* ---------- section shell ---------- */
+/* =========================================================
+   4. SECTIONS
+   ========================================================= */
 main {
   flex: 1;
 }
@@ -927,11 +888,12 @@ section.alt {
 
 .section-title {
   font-size: 15px;
-  color: var(--gold);
+  color: var(--accent);
   margin: 0 0 26px;
   display: flex;
   align-items: center;
   gap: 10px;
+  text-shadow: 2px 2px 0 rgba(0, 0, 0, .35);
 }
 
 .section-title::before {
@@ -945,28 +907,28 @@ section.alt {
   flex: none;
 }
 
-/* ---------- page navigation footer (in-page prev/next) ---------- */
+/* ---------- boutons précédent / suivant ---------- */
 .page-nav {
   display: flex;
   justify-content: space-between;
   gap: 12px;
+  width: 100%;
   max-width: 920px;
   margin: 0 auto;
   padding: 0 26px 40px;
-  font-family: var(--font-title);
+  font-family: 'Press Start 2P', monospace;
   font-size: 10px;
 }
 
 .page-nav a {
-  background: var(--cream);
+  background-color: var(--cream);
   background-image: var(--grain-paper);
   color: var(--ink);
   text-decoration: none;
   border: 3px solid var(--border);
   border-bottom: 7px solid var(--c, var(--accent));
-  border-radius: 0;
   padding: 12px 14px;
-  box-shadow: 3px 3px 0 rgba(0, 0, 0, .4);
+  box-shadow: var(--bevel), var(--drop);
   flex: 1;
   transition: transform .08s ease;
 }
@@ -976,11 +938,10 @@ section.alt {
 }
 
 .page-nav a:hover {
-  background: var(--rose);
-  color: var(--white);
+  transform: translateY(-2px);
 }
 
-/* ---------- trainer card (home) ---------- */
+/* ---------- accueil : carte d'identité + raccourcis ---------- */
 .profile-card {
   position: relative;
   background-color: var(--cream);
@@ -1078,9 +1039,9 @@ section.alt {
 
 .quick-links {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 14px;
-  margin-top: 26px;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 16px;
+  margin-top: 28px;
 }
 
 .quick-card {
@@ -1112,18 +1073,18 @@ section.alt {
 }
 
 .quick-card b {
-  font-family: var(--font-title);
+  font-family: 'Press Start 2P', monospace;
   font-size: 11px;
   display: block;
   margin-bottom: 6px;
 }
 
-.quick-card span {
-  font-size: 17px;
+.quick-card>span {
+  font-size: 18px;
   opacity: .85;
 }
 
-/* ---------- about page ---------- */
+/* ---------- profil ---------- */
 .about-grid {
   display: grid;
   grid-template-columns: 1fr;
@@ -1133,7 +1094,7 @@ section.alt {
 .badge-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 12px;
   margin-top: 18px;
 }
 
@@ -1240,8 +1201,8 @@ section.alt {
 .lang-list {
   margin-top: 22px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 12px;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
 }
 
 .lang-card {
@@ -1274,11 +1235,10 @@ section.alt {
   margin-bottom: 4px;
 }
 
-/* ---------- education / route sign ---------- */
+/* ---------- formation : sentier ---------- */
 .route-path {
   position: relative;
-  padding-left: 26px;
-  border-left: 4px dashed var(--route);
+  padding-left: 40px;
 }
 
 .route-path::before {
@@ -1306,13 +1266,13 @@ section.alt {
 .route-stop::before {
   content: "";
   position: absolute;
-  left: -33px;
-  top: 4px;
+  left: -36px;
+  top: 8px;
   width: 14px;
   height: 14px;
-  background: var(--gold);
+  background: var(--accent);
   border: 3px solid var(--ink);
-  border-radius: 0;
+  box-shadow: 0 0 0 3px #fff;
 }
 
 .route-sign {
@@ -1326,9 +1286,9 @@ section.alt {
 }
 
 .route-sign .date {
-  font-family: var(--font-title);
+  font-family: 'Press Start 2P', monospace;
   font-size: 10px;
-  color: var(--rose-dark);
+  color: var(--accent-ink);
   display: block;
   margin-bottom: 6px;
 }
@@ -1348,7 +1308,7 @@ section.alt {
   margin-bottom: 4px;
 }
 
-/* ---------- experience ---------- */
+/* ---------- expérience ---------- */
 .exp-card {
   --c: var(--c-stage);
   background-color: var(--cream);
@@ -1380,17 +1340,17 @@ section.alt .exp-card {
 }
 
 .exp-text h3 {
-  margin: 0 0 4px;
+  margin: 0 0 6px;
   font-size: 14px;
 }
 
 .exp-text .date {
-  font-family: var(--font-title);
+  font-family: 'Press Start 2P', monospace;
   font-size: 9px;
-  color: var(--rose-dark);
+  color: var(--accent-ink);
 }
 
-/* ---------- stage (internship) ---------- */
+/* ---------- stage ---------- */
 .stage-block {
   display: grid;
   grid-template-columns: 260px 1fr;
@@ -1479,7 +1439,7 @@ section.alt .exp-card {
 
 .stage-facts li {
   padding: 6px 0;
-  border-top: 2px dashed var(--cream-2);
+  border-top: 3px dotted var(--cream-2);
 }
 
 .stage-facts li:first-child {
@@ -1507,12 +1467,12 @@ section.alt .exp-card {
 }
 
 .exp-more a {
-  font-family: var(--font-title);
+  font-family: 'Press Start 2P', monospace;
   font-size: 9px;
-  color: var(--rose-dark);
+  color: var(--accent-ink);
 }
 
-/* ---------- projects / PC box ---------- */
+/* ---------- projets et certifications : le casier ---------- */
 .vault-frame {
   background-color: #8a6a3f;
   background-image: url(textures/wood.png);
@@ -1845,7 +1805,8 @@ section.alt .exp-card {
   height: 100%;
   image-rendering: pixelated;
 }
-/* ---------- CV / bag ---------- */
+
+/* ---------- CV ---------- */
 .cv-panel {
   background-color: var(--cream);
   background-image: var(--grain-paper);
@@ -1945,7 +1906,7 @@ section.alt .exp-card {
   box-shadow: none;
 }
 
-/* ---------- contact / save ---------- */
+/* ---------- contact ---------- */
 .contact-panel {
   background-color: var(--night);
   background-image: var(--grain-night);
@@ -2026,7 +1987,7 @@ footer.site-footer {
   font-size: 17px;
 }
 
-/* ---------- pixel icons (replace emoji everywhere) ---------- */
+/* ---------- icônes pixel ---------- */
 .pixel-icon {
   display: inline-flex;
   align-items: center;
@@ -2069,7 +2030,9 @@ footer.site-footer {
   }
 }
 
-/* ---------- mots longs (allemand, néerlandais…) et petits écrans ---------- */
+/* =========================================================
+   5. MOTS LONGS (allemand, néerlandais…) ET PETITS ÉCRANS
+   ========================================================= */
 .about-grid {
   grid-template-columns: minmax(0, 1fr);
 }
@@ -2086,11 +2049,6 @@ footer.site-footer {
   overflow-wrap: anywhere;
 }
 
-.save-slot>span:last-child {
-  min-width: 0;
-  overflow-wrap: anywhere;
-}
-
 .page-nav {
   flex-wrap: wrap;
 }
@@ -2100,13 +2058,62 @@ footer.site-footer {
   overflow-wrap: anywhere;
 }
 
+.stat-label span:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+@media (max-width:640px) {
+
+  /* la barre d'état passe sur deux lignes : le menu des langues prend toute la largeur */
+  .lang-switch {
+    position: static;
+  }
+
+  .lang-menu {
+    left: 8px;
+    right: 8px;
+    width: auto;
+    top: calc(100% + 4px);
+  }
+
+  .ingame-menu {
+    right: 8px;
+  }
+}
+
 @media (max-width:480px) {
   .page-nav a {
     flex-basis: 100%;
   }
+
+  .lang-menu button {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    gap: 3px;
+    padding: 5px 2px;
+    font-size: 17px;
+  }
+
+  .lang-menu .lang-name {
+    flex: 0 0 auto;
+  }
+
+  .lang-menu button.active .lang-name::before {
+    content: none;
+  }
 }
 
-/* ---------- polices et tailles pour les autres alphabets ---------- */
+@media (prefers-reduced-motion:reduce) {
+  .lang-menu button {
+    transition: none;
+  }
+}
+
+/* =========================================================
+   6. AUTRES ALPHABETS : polices de repli et tailles
+   ========================================================= */
 :lang(zh) {
   --font-title: 'Press Start 2P', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'WenQuanYi Zen Hei', sans-serif;
   --font-body: 'VT323', 'Noto Sans SC', 'PingFang SC', 'Microsoft YaHei', 'WenQuanYi Zen Hei', sans-serif;
@@ -2127,155 +2134,21 @@ footer.site-footer {
   --font-body: 'VT323', 'Noto Sans Devanagari', 'Kohinoor Devanagari', 'Nirmala UI', sans-serif;
 }
 
-body:lang(zh),
-body:lang(ja),
-body:lang(ko),
-body:lang(hi),
-.lang-menu button:lang(zh),
-.lang-menu button:lang(ja),
-.lang-menu button:lang(ko),
-.lang-menu button:lang(hi) {
+body:is(:lang(zh), :lang(ja), :lang(ko), :lang(hi)),
+.lang-menu button:is(:lang(zh), :lang(ja), :lang(ko), :lang(hi)) {
   font-family: var(--font-body);
 }
 
-h1:lang(zh),
-h2:lang(zh),
-h3:lang(zh),
-h1:lang(ja),
-h2:lang(ja),
-h3:lang(ja),
-h1:lang(ko),
-h2:lang(ko),
-h3:lang(ko),
-h1:lang(hi),
-h2:lang(hi),
-h3:lang(hi) {
+:is(h1, h2, h3):is(:lang(zh), :lang(ja), :lang(ko), :lang(hi)) {
   font-family: var(--font-title);
 }
 
-html:lang(zh) .status-bar,
-html:lang(zh) .menu-toggle,
-html:lang(zh) .lang-btn,
-html:lang(zh) .ingame-menu a,
-html:lang(zh) .ingame-menu button,
-html:lang(zh) .page-nav,
-html:lang(zh) .quick-card b,
-html:lang(zh) .badge,
-html:lang(zh) .pc-topbar,
-html:lang(zh) .pc-btn,
-html:lang(zh) .pc-navigator,
-html:lang(zh) .pc-filter-btn,
-html:lang(zh) .tag,
-html:lang(zh) .stat-label,
-html:lang(zh) .lang-card b,
-html:lang(zh) .item-row b,
-html:lang(zh) .save-slot .label,
-html:lang(zh) .route-sign .date,
-html:lang(zh) .exp-text .date,
-html:lang(zh) .exp-more a,
-html:lang(zh) .pc-details h4,
-html:lang(zh) .pc-details .proj-link,
-html:lang(zh) .pc-preview .proj-name,
-html:lang(zh) .stage-facts b,
-html:lang(zh) .stage-techs b,
-html:lang(zh) .dialog-box .who,
-html:lang(ja) .status-bar,
-html:lang(ja) .menu-toggle,
-html:lang(ja) .lang-btn,
-html:lang(ja) .ingame-menu a,
-html:lang(ja) .ingame-menu button,
-html:lang(ja) .page-nav,
-html:lang(ja) .quick-card b,
-html:lang(ja) .badge,
-html:lang(ja) .pc-topbar,
-html:lang(ja) .pc-btn,
-html:lang(ja) .pc-navigator,
-html:lang(ja) .pc-filter-btn,
-html:lang(ja) .tag,
-html:lang(ja) .stat-label,
-html:lang(ja) .lang-card b,
-html:lang(ja) .item-row b,
-html:lang(ja) .save-slot .label,
-html:lang(ja) .route-sign .date,
-html:lang(ja) .exp-text .date,
-html:lang(ja) .exp-more a,
-html:lang(ja) .pc-details h4,
-html:lang(ja) .pc-details .proj-link,
-html:lang(ja) .pc-preview .proj-name,
-html:lang(ja) .stage-facts b,
-html:lang(ja) .stage-techs b,
-html:lang(ja) .dialog-box .who,
-html:lang(ko) .status-bar,
-html:lang(ko) .menu-toggle,
-html:lang(ko) .lang-btn,
-html:lang(ko) .ingame-menu a,
-html:lang(ko) .ingame-menu button,
-html:lang(ko) .page-nav,
-html:lang(ko) .quick-card b,
-html:lang(ko) .badge,
-html:lang(ko) .pc-topbar,
-html:lang(ko) .pc-btn,
-html:lang(ko) .pc-navigator,
-html:lang(ko) .pc-filter-btn,
-html:lang(ko) .tag,
-html:lang(ko) .stat-label,
-html:lang(ko) .lang-card b,
-html:lang(ko) .item-row b,
-html:lang(ko) .save-slot .label,
-html:lang(ko) .route-sign .date,
-html:lang(ko) .exp-text .date,
-html:lang(ko) .exp-more a,
-html:lang(ko) .pc-details h4,
-html:lang(ko) .pc-details .proj-link,
-html:lang(ko) .pc-preview .proj-name,
-html:lang(ko) .stage-facts b,
-html:lang(ko) .stage-techs b,
-html:lang(ko) .dialog-box .who,
-html:lang(hi) .status-bar,
-html:lang(hi) .menu-toggle,
-html:lang(hi) .lang-btn,
-html:lang(hi) .ingame-menu a,
-html:lang(hi) .ingame-menu button,
-html:lang(hi) .page-nav,
-html:lang(hi) .quick-card b,
-html:lang(hi) .badge,
-html:lang(hi) .pc-topbar,
-html:lang(hi) .pc-btn,
-html:lang(hi) .pc-navigator,
-html:lang(hi) .pc-filter-btn,
-html:lang(hi) .tag,
-html:lang(hi) .stat-label,
-html:lang(hi) .lang-card b,
-html:lang(hi) .item-row b,
-html:lang(hi) .save-slot .label,
-html:lang(hi) .route-sign .date,
-html:lang(hi) .exp-text .date,
-html:lang(hi) .exp-more a,
-html:lang(hi) .pc-details h4,
-html:lang(hi) .pc-details .proj-link,
-html:lang(hi) .pc-preview .proj-name,
-html:lang(hi) .stage-facts b,
-html:lang(hi) .stage-techs b,
-html:lang(hi) .dialog-box .who {
+/* tout ce qui est en police pixel passe sur la police de repli : on grossit un peu pour la lisibilité */
+html:is(:lang(zh), :lang(ja), :lang(ko), :lang(hi)) :is(.status-bar, .menu-toggle, .lang-btn, .ingame-menu a, .ingame-menu button, .page-nav, .quick-card b, .badge,
+  .vault-topbar, .vault-btn, .vault-navigator, .vault-filter-btn, .tag, .stat-label, .lang-card b, .item-row b,
+  .contact-item .label, .route-sign .date, .exp-text .date, .exp-more a, .vault-details h4,
+  .vault-details .proj-link, .vault-preview .proj-name, .vault-preview .proj-number, .stage-facts b, .stage-techs b,
+  .dialog-box .who, .cta-button) {
+  font-family: var(--font-title);
   font-size: 12px;
-}
-
-/* petits écrans : drapeau au-dessus du nom pour ne couper aucun mot */
-@media (max-width:480px) {
-  .lang-menu button {
-    flex-direction: column;
-    justify-content: center;
-    text-align: center;
-    gap: 3px;
-    padding: 5px 2px;
-    font-size: 17px;
-  }
-
-  .lang-menu .lang-name {
-    flex: 0 0 auto;
-  }
-
-  .lang-menu button.active .lang-name::before {
-    content: none;
-  }
 }

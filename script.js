@@ -209,7 +209,7 @@ const PROJECTS = [
 const CERTIFICATIONS = [
   {
     link: "https://tryhackme.com/p/debruyne.lucas",
-    fr: { name: "TryHackMe", desc: "85 Salles complétées et 12534 points à l'heure actuelle, voici mon profil !", tags: ["Cybersecurité"] },
+    fr: { name: "TryHackMe", desc: "85 Salles complétées et 12534 points à l'heure actuelle, voici mon profil !", tags: ["Cybersécurité"] },
     en: { name: "TryHackMe", desc: "85 rooms completed and 12,534 points so far: here is my profile!", tags: ["Cybersecurity"] },
     es: { name: "TryHackMe", desc: "85 salas completadas y 12 534 puntos hasta ahora: ¡este es mi perfil!", tags: ["Ciberseguridad"] },
     de: { name: "TryHackMe", desc: "Bisher 85 Räume abgeschlossen und 12.534 Punkte: hier ist mein Profil!", tags: ["Cybersicherheit"] },
@@ -248,7 +248,7 @@ const TRANSLATIONS = {
   fr: {
     "nav.home": "ACCUEIL",
     "nav.profile": "PROFIL",
-    "nav.pokedex": "COMPÉTENCES",
+    "nav.skills": "COMPÉTENCES",
     "nav.education": "FORMATION",
     "nav.experience": "EXPÉRIENCE",
     "nav.projects": "PROJETS",
@@ -259,7 +259,7 @@ const TRANSLATIONS = {
 
     "status.home": "ACCUEIL",
     "status.profile": "PROFIL",
-    "status.pokedex": "COMPÉTENCES",
+    "status.skills": "COMPÉTENCES",
     "status.education": "FORMATION",
     "status.experience": "EXPÉRIENCE",
     "status.projects": "PROJETS",
@@ -270,8 +270,8 @@ const TRANSLATIONS = {
 
     "home.dialog.who": "LUCAS :",
     "home.intro": "Étudiant en BTS SIO SLAM, à la recherche d'une alternance en développement informatique dès septembre 2027.",
-    "home.trainercard.title": "APERÇU",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Recherche alternance dès septembre 2027",
+    "home.overview.title": "APERÇU",
+    "home.overview.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Recherche alternance dès septembre 2027",
     "home.badge.python": "Python",
     "home.badge.web": "Web",
     "home.badge.unity": "Unity",
@@ -279,8 +279,8 @@ const TRANSLATIONS = {
     "home.badge.football": "Football",
     "home.quick.profile.label": "PROFIL",
     "home.quick.profile.desc": "Qui je suis, en bref",
-    "home.quick.pokedex.label": "COMPÉTENCES",
-    "home.quick.pokedex.desc": "Compétences & langues",
+    "home.quick.skills.label": "COMPÉTENCES",
+    "home.quick.skills.desc": "Compétences & langues",
     "home.quick.education.label": "FORMATION",
     "home.quick.education.desc": "Mon parcours scolaire",
     "home.quick.projects.label": "PROJETS",
@@ -361,10 +361,9 @@ const TRANSLATIONS = {
 
     "projects.hero.title": "PROJETS",
     "projects.section.title": "PROJETS INFORMATIQUES",
-    "projects.btn.party": "COMPÉTENCES",
+    "projects.btn.skills": "COMPÉTENCES",
     "projects.btn.close": "RETOUR",
     "projects.empty.hint": "Clique sur un projet<br>dans la boîte →",
-    "projects.note": "Note pour Lucas : cette liste est pré-remplie à partir de ton CV. Ouvre script.js et modifie le tableau PROJECTS tout en haut du fichier pour ajouter tes vrais liens (GitHub, démo…), changer les descriptions ou ajouter de nouveaux projets — toutes les pages du site se mettent à jour automatiquement.",
     "projects.count.suffix": "PROJETS",
     "projects.link.pending": "LIEN À VENIR",
     "projects.link.view": "VOIR LE PROJET",
@@ -395,13 +394,12 @@ const TRANSLATIONS = {
     "contact.label.email": "E-MAIL",
     "contact.label.location": "LOCALISATION",
     "contact.value.location": "Nort-sur-Erdre, France",
-    "contact.note": "Note pour Lucas : ton numéro de téléphone et ton adresse complète (présents sur ton CV) ne sont pas affichés ici. Comme c'est un usage personnel, ajoute-les directement dans ce fichier si tu veux qu'ils apparaissent, ou remplace par tes liens GitHub / LinkedIn.",
   },
 
   en: {
     "nav.home": "HOME",
     "nav.profile": "PROFILE",
-    "nav.pokedex": "POKéDEX",
+    "nav.skills": "SKILLS",
     "nav.education": "EDUCATION",
     "nav.experience": "EXPERIENCE",
     "nav.projects": "PROJECTS",
@@ -412,19 +410,19 @@ const TRANSLATIONS = {
 
     "status.home": "HOME",
     "status.profile": "PROFILE",
-    "status.pokedex": "POKÉDEX",
+    "status.skills": "SKILLS",
     "status.education": "EDUCATION",
     "status.experience": "EXPERIENCE",
     "status.projects": "PROJECTS",
     "status.cv": "CV",
     "status.contact": "CONTACT",
 
-    "footer.tagline": "Lucas Debruyne's portfolio — Pokémon Emerald theme",
+    "footer.tagline": "Lucas Debruyne — Portfolio",
 
     "home.dialog.who": "LUCAS:",
     "home.intro": "First-year BTS SIO SLAM student, looking for a work-study placement in software development starting September 2027.",
-    "home.trainercard.title": "OVERVIEW",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Looking for a work-study placement from September 2027",
+    "home.overview.title": "OVERVIEW",
+    "home.overview.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Looking for a work-study placement from September 2027",
     "home.badge.python": "Python",
     "home.badge.web": "Web",
     "home.badge.unity": "Unity",
@@ -432,8 +430,8 @@ const TRANSLATIONS = {
     "home.badge.football": "Football",
     "home.quick.profile.label": "PROFILE",
     "home.quick.profile.desc": "Who I am, in short",
-    "home.quick.pokedex.label": "POKÉDEX",
-    "home.quick.pokedex.desc": "Skills & languages",
+    "home.quick.skills.label": "SKILLS",
+    "home.quick.skills.desc": "Skills & languages",
     "home.quick.education.label": "EDUCATION",
     "home.quick.education.desc": "My academic background",
     "home.quick.projects.label": "PROJECTS",
@@ -514,10 +512,9 @@ const TRANSLATIONS = {
 
     "projects.hero.title": "PROJECTS",
     "projects.section.title": "IT PROJECTS",
-    "projects.btn.party": "SKILLS",
+    "projects.btn.skills": "SKILLS",
     "projects.btn.close": "BACK",
     "projects.empty.hint": "Click a project<br>in the box →",
-    "projects.note": "Note for Lucas: this list is pre-filled from your CV. Open script.js and edit the PROJECTS array near the top of the file to add your real links (GitHub, demo…), change the descriptions, or add new projects — every page updates automatically.",
     "projects.count.suffix": "PROJECTS",
     "projects.link.pending": "LINK COMING SOON",
     "projects.link.view": "VIEW PROJECT",
@@ -548,13 +545,12 @@ const TRANSLATIONS = {
     "contact.label.email": "EMAIL",
     "contact.label.location": "LOCATION",
     "contact.value.location": "Nort-sur-Erdre, France",
-    "contact.note": "Note for Lucas: your phone number and full address (from your CV) aren't shown here. Since this is for personal use, add them directly in this file if you want them to appear, or swap them for your GitHub / LinkedIn links.",
   },
 
   es: {
     "nav.home": "INICIO",
     "nav.profile": "PERFIL",
-    "nav.pokedex": "HABILIDADES",
+    "nav.skills": "HABILIDADES",
     "nav.education": "FORMACIÓN",
     "nav.experience": "EXPERIENCIA",
     "nav.internship": "PRÁCTICAS",
@@ -566,7 +562,7 @@ const TRANSLATIONS = {
     "nav.close": "CERRAR",
     "status.home": "INICIO",
     "status.profile": "PERFIL",
-    "status.pokedex": "HABILIDADES",
+    "status.skills": "HABILIDADES",
     "status.education": "FORMACIÓN",
     "status.experience": "EXPERIENCIA",
     "status.internship": "PRÁCTICAS",
@@ -574,25 +570,25 @@ const TRANSLATIONS = {
     "status.certifications": "CERTIFICADOS",
     "status.cv": "CV",
     "status.contact": "CONTACTO",
-    "footer.tagline": "Portafolio de Lucas Debruyne — tema Pokémon Esmeralda",
+    "footer.tagline": "Lucas Debruyne — Portfolio",
     "home.dialog.who": "LUCAS:",
     "home.intro": "Estudiante de BTS SIO SLAM, busco una formación en alternancia en desarrollo informático a partir de septiembre de 2027.",
-    "home.trainercard.title": "RESUMEN",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Busco alternancia desde septiembre de 2027",
+    "home.overview.title": "RESUMEN",
+    "home.overview.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Busco alternancia desde septiembre de 2027",
     "home.badge.python": "Python",
     "home.badge.web": "Web",
     "home.badge.unity": "Unity",
     "home.badge.music": "Música",
     "home.badge.football": "Fútbol",
     "home.quick.profile.label": "PERFIL",
-    "home.quick.pokedex.label": "HABILIDADES",
+    "home.quick.skills.label": "HABILIDADES",
     "home.quick.education.label": "FORMACIÓN",
     "home.quick.projects.label": "PROYECTOS",
     "home.quick.cv.label": "CV",
     "home.quick.contact.label": "CONTACTO",
     "home.quick.certs.label": "CERTIFICADOS",
     "home.quick.profile.desc": "Quién soy, en breve",
-    "home.quick.pokedex.desc": "Habilidades e idiomas",
+    "home.quick.skills.desc": "Habilidades e idiomas",
     "home.quick.education.desc": "Mi trayectoria académica",
     "home.quick.projects.desc": "Mis trabajos técnicos",
     "home.quick.certs.desc": "Todos mis certificados",
@@ -660,7 +656,7 @@ const TRANSLATIONS = {
     "experience.internship.link": "Ver el detalle de las prácticas →",
     "projects.hero.title": "PROYECTOS",
     "projects.section.title": "PROYECTOS INFORMÁTICOS",
-    "projects.btn.party": "HABILIDADES",
+    "projects.btn.skills": "HABILIDADES",
     "projects.btn.close": "VOLVER",
     "projects.empty.hint": "Haz clic en un proyecto<br>de la caja →",
     "projects.count.suffix": "PROYECTOS",
@@ -694,7 +690,7 @@ const TRANSLATIONS = {
   de: {
     "nav.home": "START",
     "nav.profile": "PROFIL",
-    "nav.pokedex": "KÖNNEN",
+    "nav.skills": "KÖNNEN",
     "nav.education": "BILDUNG",
     "nav.experience": "ERFAHRUNG",
     "nav.internship": "PRAKTIKUM",
@@ -706,7 +702,7 @@ const TRANSLATIONS = {
     "nav.close": "SCHLIESSEN",
     "status.home": "START",
     "status.profile": "PROFIL",
-    "status.pokedex": "KÖNNEN",
+    "status.skills": "KÖNNEN",
     "status.education": "BILDUNG",
     "status.experience": "ERFAHRUNG",
     "status.internship": "PRAKTIKUM",
@@ -714,25 +710,25 @@ const TRANSLATIONS = {
     "status.certifications": "ZERTIFIKATE",
     "status.cv": "CV",
     "status.contact": "KONTAKT",
-    "footer.tagline": "Portfolio von Lucas Debruyne — Pokémon-Smaragd-Design",
+    "footer.tagline": "Lucas Debruyne — Portfolio",
     "home.dialog.who": "LUCAS:",
     "home.intro": "BTS-SIO-SLAM-Student auf der Suche nach einer dualen Ausbildungsstelle in der Softwareentwicklung ab September 2027.",
-    "home.trainercard.title": "ÜBERBLICK",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Suche duale Stelle ab September 2027",
+    "home.overview.title": "ÜBERBLICK",
+    "home.overview.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Suche duale Stelle ab September 2027",
     "home.badge.python": "Python",
     "home.badge.web": "Web",
     "home.badge.unity": "Unity",
     "home.badge.music": "Musik",
     "home.badge.football": "Fußball",
     "home.quick.profile.label": "PROFIL",
-    "home.quick.pokedex.label": "KÖNNEN",
+    "home.quick.skills.label": "KÖNNEN",
     "home.quick.education.label": "BILDUNG",
     "home.quick.projects.label": "PROJEKTE",
     "home.quick.cv.label": "CV",
     "home.quick.contact.label": "KONTAKT",
     "home.quick.certs.label": "ZERTIFIKATE",
     "home.quick.profile.desc": "Wer ich bin, kurz gesagt",
-    "home.quick.pokedex.desc": "Fähigkeiten & Sprachen",
+    "home.quick.skills.desc": "Fähigkeiten & Sprachen",
     "home.quick.education.desc": "Mein Bildungsweg",
     "home.quick.projects.desc": "Meine technischen Arbeiten",
     "home.quick.certs.desc": "Alle meine Zertifikate",
@@ -800,7 +796,7 @@ const TRANSLATIONS = {
     "experience.internship.link": "Details zum Praktikum →",
     "projects.hero.title": "PROJEKTE",
     "projects.section.title": "IT-PROJEKTE",
-    "projects.btn.party": "KÖNNEN",
+    "projects.btn.skills": "KÖNNEN",
     "projects.btn.close": "ZURÜCK",
     "projects.empty.hint": "Klicke auf ein Projekt<br>in der Box →",
     "projects.count.suffix": "PROJEKTE",
@@ -834,7 +830,7 @@ const TRANSLATIONS = {
   pt: {
     "nav.home": "INÍCIO",
     "nav.profile": "PERFIL",
-    "nav.pokedex": "HABILIDADES",
+    "nav.skills": "HABILIDADES",
     "nav.education": "FORMAÇÃO",
     "nav.experience": "EXPERIÊNCIA",
     "nav.internship": "ESTÁGIO",
@@ -846,7 +842,7 @@ const TRANSLATIONS = {
     "nav.close": "FECHAR",
     "status.home": "INÍCIO",
     "status.profile": "PERFIL",
-    "status.pokedex": "HABILIDADES",
+    "status.skills": "HABILIDADES",
     "status.education": "FORMAÇÃO",
     "status.experience": "EXPERIÊNCIA",
     "status.internship": "ESTÁGIO",
@@ -854,25 +850,25 @@ const TRANSLATIONS = {
     "status.certifications": "CERTIFICADOS",
     "status.cv": "CV",
     "status.contact": "CONTATO",
-    "footer.tagline": "Portfólio de Lucas Debruyne — tema Pokémon Esmeralda",
+    "footer.tagline": "Lucas Debruyne — Portfolio",
     "home.dialog.who": "LUCAS:",
     "home.intro": "Estudante de BTS SIO SLAM, em busca de uma vaga de aprendiz (estudo e trabalho) em desenvolvimento de software a partir de setembro de 2027.",
-    "home.trainercard.title": "RESUMO",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Busco vaga de aprendiz a partir de setembro de 2027",
+    "home.overview.title": "RESUMO",
+    "home.overview.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Busco vaga de aprendiz a partir de setembro de 2027",
     "home.badge.python": "Python",
     "home.badge.web": "Web",
     "home.badge.unity": "Unity",
     "home.badge.music": "Música",
     "home.badge.football": "Futebol",
     "home.quick.profile.label": "PERFIL",
-    "home.quick.pokedex.label": "HABILIDADES",
+    "home.quick.skills.label": "HABILIDADES",
     "home.quick.education.label": "FORMAÇÃO",
     "home.quick.projects.label": "PROJETOS",
     "home.quick.cv.label": "CV",
     "home.quick.contact.label": "CONTATO",
     "home.quick.certs.label": "CERTIFICADOS",
     "home.quick.profile.desc": "Quem sou, em resumo",
-    "home.quick.pokedex.desc": "Habilidades e idiomas",
+    "home.quick.skills.desc": "Habilidades e idiomas",
     "home.quick.education.desc": "Minha trajetória escolar",
     "home.quick.projects.desc": "Meus trabalhos técnicos",
     "home.quick.certs.desc": "Todos os meus certificados",
@@ -940,7 +936,7 @@ const TRANSLATIONS = {
     "experience.internship.link": "Ver detalhes do estágio →",
     "projects.hero.title": "PROJETOS",
     "projects.section.title": "PROJETOS DE TI",
-    "projects.btn.party": "HABILIDADES",
+    "projects.btn.skills": "HABILIDADES",
     "projects.btn.close": "VOLTAR",
     "projects.empty.hint": "Clique num projeto<br>na caixa →",
     "projects.count.suffix": "PROJETOS",
@@ -974,7 +970,7 @@ const TRANSLATIONS = {
   it: {
     "nav.home": "HOME",
     "nav.profile": "PROFILO",
-    "nav.pokedex": "COMPETENZE",
+    "nav.skills": "COMPETENZE",
     "nav.education": "FORMAZIONE",
     "nav.experience": "ESPERIENZA",
     "nav.internship": "STAGE",
@@ -986,7 +982,7 @@ const TRANSLATIONS = {
     "nav.close": "CHIUDI",
     "status.home": "HOME",
     "status.profile": "PROFILO",
-    "status.pokedex": "COMPETENZE",
+    "status.skills": "COMPETENZE",
     "status.education": "FORMAZIONE",
     "status.experience": "ESPERIENZA",
     "status.internship": "STAGE",
@@ -994,25 +990,25 @@ const TRANSLATIONS = {
     "status.certifications": "ATTESTATI",
     "status.cv": "CV",
     "status.contact": "CONTATTI",
-    "footer.tagline": "Portfolio di Lucas Debruyne — tema Pokémon Smeraldo",
+    "footer.tagline": "Lucas Debruyne — Portfolio",
     "home.dialog.who": "LUCAS:",
     "home.intro": "Studente di BTS SIO SLAM, cerco un percorso in alternanza scuola-lavoro nello sviluppo software da settembre 2027.",
-    "home.trainercard.title": "PANORAMICA",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Cerco un’alternanza da settembre 2027",
+    "home.overview.title": "PANORAMICA",
+    "home.overview.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Cerco un’alternanza da settembre 2027",
     "home.badge.python": "Python",
     "home.badge.web": "Web",
     "home.badge.unity": "Unity",
     "home.badge.music": "Musica",
     "home.badge.football": "Calcio",
     "home.quick.profile.label": "PROFILO",
-    "home.quick.pokedex.label": "COMPETENZE",
+    "home.quick.skills.label": "COMPETENZE",
     "home.quick.education.label": "FORMAZIONE",
     "home.quick.projects.label": "PROGETTI",
     "home.quick.cv.label": "CV",
     "home.quick.contact.label": "CONTATTI",
     "home.quick.certs.label": "ATTESTATI",
     "home.quick.profile.desc": "Chi sono, in breve",
-    "home.quick.pokedex.desc": "Competenze e lingue",
+    "home.quick.skills.desc": "Competenze e lingue",
     "home.quick.education.desc": "Il mio percorso di studi",
     "home.quick.projects.desc": "I miei lavori tecnici",
     "home.quick.certs.desc": "Tutti i miei attestati",
@@ -1080,7 +1076,7 @@ const TRANSLATIONS = {
     "experience.internship.link": "Vedi i dettagli dello stage →",
     "projects.hero.title": "PROGETTI",
     "projects.section.title": "PROGETTI INFORMATICI",
-    "projects.btn.party": "COMPETENZE",
+    "projects.btn.skills": "COMPETENZE",
     "projects.btn.close": "INDIETRO",
     "projects.empty.hint": "Clicca su un progetto<br>nel box →",
     "projects.count.suffix": "PROGETTI",
@@ -1114,7 +1110,7 @@ const TRANSLATIONS = {
   nl: {
     "nav.home": "HOME",
     "nav.profile": "PROFIEL",
-    "nav.pokedex": "VAARDIGHEDEN",
+    "nav.skills": "VAARDIGHEDEN",
     "nav.education": "OPLEIDING",
     "nav.experience": "ERVARING",
     "nav.internship": "STAGE",
@@ -1126,7 +1122,7 @@ const TRANSLATIONS = {
     "nav.close": "SLUITEN",
     "status.home": "HOME",
     "status.profile": "PROFIEL",
-    "status.pokedex": "VAARDIGHEDEN",
+    "status.skills": "VAARDIGHEDEN",
     "status.education": "OPLEIDING",
     "status.experience": "ERVARING",
     "status.internship": "STAGE",
@@ -1134,25 +1130,25 @@ const TRANSLATIONS = {
     "status.certifications": "CERTIFICATEN",
     "status.cv": "CV",
     "status.contact": "CONTACT",
-    "footer.tagline": "Portfolio van Lucas Debruyne — Pokémon Emerald-thema",
+    "footer.tagline": "Lucas Debruyne — Portfolio",
     "home.dialog.who": "LUCAS:",
     "home.intro": "Student BTS SIO SLAM, op zoek naar een duale leerwerkplek in softwareontwikkeling vanaf september 2027.",
-    "home.trainercard.title": "OVERZICHT",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Zoekt een leerwerkplek vanaf september 2027",
+    "home.overview.title": "OVERZICHT",
+    "home.overview.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Zoekt een leerwerkplek vanaf september 2027",
     "home.badge.python": "Python",
     "home.badge.web": "Web",
     "home.badge.unity": "Unity",
     "home.badge.music": "Muziek",
     "home.badge.football": "Voetbal",
     "home.quick.profile.label": "PROFIEL",
-    "home.quick.pokedex.label": "VAARDIGHEDEN",
+    "home.quick.skills.label": "VAARDIGHEDEN",
     "home.quick.education.label": "OPLEIDING",
     "home.quick.projects.label": "PROJECTEN",
     "home.quick.cv.label": "CV",
     "home.quick.contact.label": "CONTACT",
     "home.quick.certs.label": "CERTIFICATEN",
     "home.quick.profile.desc": "Wie ik ben, in het kort",
-    "home.quick.pokedex.desc": "Vaardigheden & talen",
+    "home.quick.skills.desc": "Vaardigheden & talen",
     "home.quick.education.desc": "Mijn schoolloopbaan",
     "home.quick.projects.desc": "Mijn technische werk",
     "home.quick.certs.desc": "Al mijn certificaten",
@@ -1220,7 +1216,7 @@ const TRANSLATIONS = {
     "experience.internship.link": "Bekijk de stage in detail →",
     "projects.hero.title": "PROJECTEN",
     "projects.section.title": "IT-PROJECTEN",
-    "projects.btn.party": "VAARDIGHEDEN",
+    "projects.btn.skills": "VAARDIGHEDEN",
     "projects.btn.close": "TERUG",
     "projects.empty.hint": "Klik op een project<br>in de box →",
     "projects.count.suffix": "PROJECTEN",
@@ -1254,7 +1250,7 @@ const TRANSLATIONS = {
   zh: {
     "nav.home": "首页",
     "nav.profile": "简介",
-    "nav.pokedex": "技能",
+    "nav.skills": "技能",
     "nav.education": "教育",
     "nav.experience": "经历",
     "nav.internship": "实习",
@@ -1266,7 +1262,7 @@ const TRANSLATIONS = {
     "nav.close": "关闭",
     "status.home": "首页",
     "status.profile": "简介",
-    "status.pokedex": "技能",
+    "status.skills": "技能",
     "status.education": "教育",
     "status.experience": "经历",
     "status.internship": "实习",
@@ -1274,25 +1270,25 @@ const TRANSLATIONS = {
     "status.certifications": "证书",
     "status.cv": "简历",
     "status.contact": "联系",
-    "footer.tagline": "Lucas Debruyne 的作品集 — 宝可梦绿宝石主题",
+    "footer.tagline": "Lucas Debruyne — Portfolio",
     "home.dialog.who": "LUCAS：",
     "home.intro": "BTS SIO SLAM 学生，寻找 2027 年 9 月起的软件开发工学交替岗位。",
-    "home.trainercard.title": "概览",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>寻找 2027 年 9 月起的工学交替岗位",
+    "home.overview.title": "概览",
+    "home.overview.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>寻找 2027 年 9 月起的工学交替岗位",
     "home.badge.python": "Python",
     "home.badge.web": "网页",
     "home.badge.unity": "Unity",
     "home.badge.music": "音乐",
     "home.badge.football": "足球",
     "home.quick.profile.label": "简介",
-    "home.quick.pokedex.label": "技能",
+    "home.quick.skills.label": "技能",
     "home.quick.education.label": "教育",
     "home.quick.projects.label": "项目",
     "home.quick.cv.label": "简历",
     "home.quick.contact.label": "联系",
     "home.quick.certs.label": "证书",
     "home.quick.profile.desc": "简单介绍我自己",
-    "home.quick.pokedex.desc": "技能与语言",
+    "home.quick.skills.desc": "技能与语言",
     "home.quick.education.desc": "我的学习经历",
     "home.quick.projects.desc": "我的技术作品",
     "home.quick.certs.desc": "我的全部证书",
@@ -1360,7 +1356,7 @@ const TRANSLATIONS = {
     "experience.internship.link": "查看实习详情 →",
     "projects.hero.title": "项目",
     "projects.section.title": "IT 项目",
-    "projects.btn.party": "技能",
+    "projects.btn.skills": "技能",
     "projects.btn.close": "返回",
     "projects.empty.hint": "点击盒子里的<br>项目 →",
     "projects.count.suffix": "个项目",
@@ -1394,7 +1390,7 @@ const TRANSLATIONS = {
   ja: {
     "nav.home": "ホーム",
     "nav.profile": "プロフィール",
-    "nav.pokedex": "スキル",
+    "nav.skills": "スキル",
     "nav.education": "学歴",
     "nav.experience": "経験",
     "nav.internship": "インターン",
@@ -1406,7 +1402,7 @@ const TRANSLATIONS = {
     "nav.close": "閉じる",
     "status.home": "ホーム",
     "status.profile": "プロフィール",
-    "status.pokedex": "スキル",
+    "status.skills": "スキル",
     "status.education": "学歴",
     "status.experience": "経験",
     "status.internship": "インターン",
@@ -1414,25 +1410,25 @@ const TRANSLATIONS = {
     "status.certifications": "資格",
     "status.cv": "履歴書",
     "status.contact": "連絡先",
-    "footer.tagline": "Lucas Debruyneのポートフォリオ — ポケモン エメラルド風",
+    "footer.tagline": "Lucas Debruyne — Portfolio",
     "home.dialog.who": "LUCAS：",
     "home.intro": "BTS SIO SLAMの学生です。2027年9月からのソフトウェア開発の見習い契約（学業と就業の両立）先を探しています。",
-    "home.trainercard.title": "概要",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>2027年9月からの見習い先を募集中",
+    "home.overview.title": "概要",
+    "home.overview.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>2027年9月からの見習い先を募集中",
     "home.badge.python": "Python",
     "home.badge.web": "Web",
     "home.badge.unity": "Unity",
     "home.badge.music": "音楽",
     "home.badge.football": "サッカー",
     "home.quick.profile.label": "プロフィール",
-    "home.quick.pokedex.label": "スキル",
+    "home.quick.skills.label": "スキル",
     "home.quick.education.label": "学歴",
     "home.quick.projects.label": "制作物",
     "home.quick.cv.label": "履歴書",
     "home.quick.contact.label": "連絡先",
     "home.quick.certs.label": "資格",
     "home.quick.profile.desc": "自己紹介",
-    "home.quick.pokedex.desc": "スキルと語学",
+    "home.quick.skills.desc": "スキルと語学",
     "home.quick.education.desc": "これまでの学歴",
     "home.quick.projects.desc": "技術的な制作物",
     "home.quick.certs.desc": "取得した資格一覧",
@@ -1500,7 +1496,7 @@ const TRANSLATIONS = {
     "experience.internship.link": "インターンの詳細を見る →",
     "projects.hero.title": "制作物",
     "projects.section.title": "IT制作物",
-    "projects.btn.party": "スキル",
+    "projects.btn.skills": "スキル",
     "projects.btn.close": "戻る",
     "projects.empty.hint": "ボックスの制作物を<br>クリック →",
     "projects.count.suffix": "件の制作物",
@@ -1534,7 +1530,7 @@ const TRANSLATIONS = {
   ru: {
     "nav.home": "ГЛАВНАЯ",
     "nav.profile": "ПРОФИЛЬ",
-    "nav.pokedex": "НАВЫКИ",
+    "nav.skills": "НАВЫКИ",
     "nav.education": "УЧЁБА",
     "nav.experience": "ОПЫТ",
     "nav.internship": "СТАЖИРОВКА",
@@ -1546,7 +1542,7 @@ const TRANSLATIONS = {
     "nav.close": "ЗАКРЫТЬ",
     "status.home": "ГЛАВНАЯ",
     "status.profile": "ПРОФИЛЬ",
-    "status.pokedex": "НАВЫКИ",
+    "status.skills": "НАВЫКИ",
     "status.education": "УЧЁБА",
     "status.experience": "ОПЫТ",
     "status.internship": "СТАЖИРОВКА",
@@ -1554,25 +1550,25 @@ const TRANSLATIONS = {
     "status.certifications": "СЕРТИФИКАТЫ",
     "status.cv": "РЕЗЮМЕ",
     "status.contact": "КОНТАКТЫ",
-    "footer.tagline": "Портфолио Lucas Debruyne — тема Pokémon Emerald",
+    "footer.tagline": "Lucas Debruyne — Portfolio",
     "home.dialog.who": "LUCAS:",
     "home.intro": "Студент BTS SIO SLAM, ищу место по программе совмещения учёбы и работы в разработке ПО с сентября 2027 года.",
-    "home.trainercard.title": "ОБЗОР",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Ищу практику с учёбой с сентября 2027",
+    "home.overview.title": "ОБЗОР",
+    "home.overview.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Ищу практику с учёбой с сентября 2027",
     "home.badge.python": "Python",
     "home.badge.web": "Веб",
     "home.badge.unity": "Unity",
     "home.badge.music": "Музыка",
     "home.badge.football": "Футбол",
     "home.quick.profile.label": "ПРОФИЛЬ",
-    "home.quick.pokedex.label": "НАВЫКИ",
+    "home.quick.skills.label": "НАВЫКИ",
     "home.quick.education.label": "УЧЁБА",
     "home.quick.projects.label": "ПРОЕКТЫ",
     "home.quick.cv.label": "РЕЗЮМЕ",
     "home.quick.contact.label": "КОНТАКТЫ",
     "home.quick.certs.label": "СЕРТИФИКАТЫ",
     "home.quick.profile.desc": "Коротко обо мне",
-    "home.quick.pokedex.desc": "Навыки и языки",
+    "home.quick.skills.desc": "Навыки и языки",
     "home.quick.education.desc": "Моё образование",
     "home.quick.projects.desc": "Мои технические работы",
     "home.quick.certs.desc": "Все мои сертификаты",
@@ -1640,7 +1636,7 @@ const TRANSLATIONS = {
     "experience.internship.link": "Подробнее о стажировке →",
     "projects.hero.title": "ПРОЕКТЫ",
     "projects.section.title": "ИТ-ПРОЕКТЫ",
-    "projects.btn.party": "НАВЫКИ",
+    "projects.btn.skills": "НАВЫКИ",
     "projects.btn.close": "НАЗАД",
     "projects.empty.hint": "Нажмите на проект<br>в боксе →",
     "projects.count.suffix": "ПРОЕКТОВ",
@@ -1674,7 +1670,7 @@ const TRANSLATIONS = {
   hi: {
     "nav.home": "होम",
     "nav.profile": "प्रोफ़ाइल",
-    "nav.pokedex": "कौशल",
+    "nav.skills": "कौशल",
     "nav.education": "शिक्षा",
     "nav.experience": "अनुभव",
     "nav.internship": "इंटर्नशिप",
@@ -1686,7 +1682,7 @@ const TRANSLATIONS = {
     "nav.close": "बंद करें",
     "status.home": "होम",
     "status.profile": "प्रोफ़ाइल",
-    "status.pokedex": "कौशल",
+    "status.skills": "कौशल",
     "status.education": "शिक्षा",
     "status.experience": "अनुभव",
     "status.internship": "इंटर्नशिप",
@@ -1694,25 +1690,25 @@ const TRANSLATIONS = {
     "status.certifications": "प्रमाणपत्र",
     "status.cv": "सीवी",
     "status.contact": "संपर्क",
-    "footer.tagline": "Lucas Debruyne का पोर्टफ़ोलियो — Pokémon Emerald थीम",
+    "footer.tagline": "Lucas Debruyne — Portfolio",
     "home.dialog.who": "LUCAS:",
     "home.intro": "BTS SIO SLAM का छात्र हूँ और सितंबर 2027 से सॉफ़्टवेयर विकास में पढ़ाई के साथ काम (अप्रेंटिसशिप) का अवसर खोज रहा हूँ।",
-    "home.trainercard.title": "झलक",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>सितंबर 2027 से अप्रेंटिसशिप की तलाश",
+    "home.overview.title": "झलक",
+    "home.overview.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>सितंबर 2027 से अप्रेंटिसशिप की तलाश",
     "home.badge.python": "Python",
     "home.badge.web": "वेब",
     "home.badge.unity": "Unity",
     "home.badge.music": "संगीत",
     "home.badge.football": "फ़ुटबॉल",
     "home.quick.profile.label": "प्रोफ़ाइल",
-    "home.quick.pokedex.label": "कौशल",
+    "home.quick.skills.label": "कौशल",
     "home.quick.education.label": "शिक्षा",
     "home.quick.projects.label": "प्रोजेक्ट",
     "home.quick.cv.label": "सीवी",
     "home.quick.contact.label": "संपर्क",
     "home.quick.certs.label": "प्रमाणपत्र",
     "home.quick.profile.desc": "संक्षेप में मेरा परिचय",
-    "home.quick.pokedex.desc": "कौशल और भाषाएँ",
+    "home.quick.skills.desc": "कौशल और भाषाएँ",
     "home.quick.education.desc": "मेरी पढ़ाई",
     "home.quick.projects.desc": "मेरे तकनीकी काम",
     "home.quick.certs.desc": "मेरे सभी प्रमाणपत्र",
@@ -1780,7 +1776,7 @@ const TRANSLATIONS = {
     "experience.internship.link": "इंटर्नशिप का विवरण देखें →",
     "projects.hero.title": "प्रोजेक्ट",
     "projects.section.title": "आईटी प्रोजेक्ट",
-    "projects.btn.party": "कौशल",
+    "projects.btn.skills": "कौशल",
     "projects.btn.close": "वापस",
     "projects.empty.hint": "बॉक्स में किसी<br>प्रोजेक्ट पर क्लिक करें →",
     "projects.count.suffix": "प्रोजेक्ट",
@@ -1814,7 +1810,7 @@ const TRANSLATIONS = {
   ko: {
     "nav.home": "홈",
     "nav.profile": "프로필",
-    "nav.pokedex": "기술",
+    "nav.skills": "기술",
     "nav.education": "학력",
     "nav.experience": "경험",
     "nav.internship": "인턴십",
@@ -1826,7 +1822,7 @@ const TRANSLATIONS = {
     "nav.close": "닫기",
     "status.home": "홈",
     "status.profile": "프로필",
-    "status.pokedex": "기술",
+    "status.skills": "기술",
     "status.education": "학력",
     "status.experience": "경험",
     "status.internship": "인턴십",
@@ -1834,25 +1830,25 @@ const TRANSLATIONS = {
     "status.certifications": "자격증",
     "status.cv": "이력서",
     "status.contact": "연락처",
-    "footer.tagline": "Lucas Debruyne의 포트폴리오 — 포켓몬 에메랄드 테마",
+    "footer.tagline": "Lucas Debruyne — Portfolio",
     "home.dialog.who": "LUCAS:",
     "home.intro": "BTS SIO SLAM 학생으로, 2027년 9월부터 소프트웨어 개발 분야의 일·학습 병행 자리를 찾고 있습니다.",
-    "home.trainercard.title": "개요",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>2027년 9월부터 일·학습 병행처 구직",
+    "home.overview.title": "개요",
+    "home.overview.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>2027년 9월부터 일·학습 병행처 구직",
     "home.badge.python": "Python",
     "home.badge.web": "웹",
     "home.badge.unity": "Unity",
     "home.badge.music": "음악",
     "home.badge.football": "축구",
     "home.quick.profile.label": "프로필",
-    "home.quick.pokedex.label": "기술",
+    "home.quick.skills.label": "기술",
     "home.quick.education.label": "학력",
     "home.quick.projects.label": "프로젝트",
     "home.quick.cv.label": "이력서",
     "home.quick.contact.label": "연락처",
     "home.quick.certs.label": "자격증",
     "home.quick.profile.desc": "간단한 자기소개",
-    "home.quick.pokedex.desc": "기술과 언어",
+    "home.quick.skills.desc": "기술과 언어",
     "home.quick.education.desc": "나의 학업 과정",
     "home.quick.projects.desc": "나의 기술 작업",
     "home.quick.certs.desc": "나의 모든 자격증",
@@ -1920,7 +1916,7 @@ const TRANSLATIONS = {
     "experience.internship.link": "인턴십 자세히 보기 →",
     "projects.hero.title": "프로젝트",
     "projects.section.title": "IT 프로젝트",
-    "projects.btn.party": "기술",
+    "projects.btn.skills": "기술",
     "projects.btn.close": "뒤로",
     "projects.empty.hint": "박스에서 프로젝트를<br>클릭하세요 →",
     "projects.count.suffix": "개 프로젝트",
@@ -2410,11 +2406,21 @@ function typeIntro(elId, text, speed = 22){
   })();
 }
 
-function hpColor(level, max){
-  const ratio = level / max;
-  if (ratio > 0.6) return 'var(--hp-green)';
-  if (ratio > 0.3) return 'var(--hp-yellow)';
-  return 'var(--hp-red)';
+// Couleurs des pages (voir styles.css), réutilisées pour les jauges et les étiquettes
+const SKILL_COLORS = [
+  'var(--c-education)', 'var(--c-skills)', 'var(--c-experience)', 'var(--c-projects)', 'var(--c-profile)',
+  'var(--c-stage)', 'var(--c-certs)', 'var(--c-cv)', 'var(--c-contact)',
+];
+
+// Une même étiquette garde la même couleur partout sur le site
+function tagColor(tag){
+  let h = 0;
+  for (const ch of tag) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  return SKILL_COLORS[h % SKILL_COLORS.length];
+}
+
+function tagHTML(tag){
+  return `<span class="tag tag-c" style="--c:${tagColor(tag)}">${tag}</span>`;
 }
 
 function renderSkills(){
@@ -2422,12 +2428,13 @@ function renderSkills(){
   const skillsList = document.getElementById('skills-list');
   if (skillsList){
     skillsList.innerHTML = '';
-    SKILLS.forEach(s => {
+    SKILLS.forEach((s, i) => {
       const row = document.createElement('div');
       row.className = 'stat-row';
+      row.style.setProperty('--c', SKILL_COLORS[i % SKILL_COLORS.length]);
       row.innerHTML = `
         <div class="stat-label"><span>${s.name}</span><span>${s.level}/5</span></div>
-        <div class="hp-bar"><div class="hp-fill" style="width:${(s.level/5*100)}%;background:${hpColor(s.level,5)}"></div></div>
+        <div class="meter" role="img" aria-label="${s.name} : ${s.level}/5"><div class="meter-fill" style="--w:${s.level / 5 * 100}%"></div></div>
       `;
       skillsList.appendChild(row);
     });
@@ -2443,6 +2450,7 @@ function renderSkills(){
     });
   }
 }
+
 // Pictogramme pixel original pour chaque projet (la teinte change d'un projet à l'autre)
 function projectIconSVG(hue){
   const body = `hsl(${hue}, 55%, 60%)`;
@@ -2460,25 +2468,8 @@ function projectIconSVG(hue){
     <rect x="9" y="7" width="1" height="1" fill="#20202a"/>
   </svg>`;
 }
-// Original, simple pixel-critter icon (not based on any existing character design)
-function critterSVG(hue){
-  const body = `hsl(${hue}, 55%, 60%)`;
-  const dark = `hsl(${hue}, 55%, 35%)`;
-  return `
-  <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
-    <rect x="4" y="10" width="2" height="2" fill="${dark}"/>
-    <rect x="10" y="10" width="2" height="2" fill="${dark}"/>
-    <rect x="5" y="4" width="6" height="7" fill="${body}"/>
-    <rect x="4" y="5" width="1" height="4" fill="${body}"/>
-    <rect x="11" y="5" width="1" height="4" fill="${body}"/>
-    <rect x="4" y="2" width="2" height="3" fill="${dark}"/>
-    <rect x="10" y="2" width="2" height="3" fill="${dark}"/>
-    <rect x="6" y="7" width="1" height="1" fill="#20202a"/>
-    <rect x="9" y="7" width="1" height="1" fill="#20202a"/>
-  </svg>`;
-}
 
-// Médaille pixel pour les certifications (même principe que critterSVG)
+// Médaille pixel pour les certifications (même principe que projectIconSVG)
 function badgeSVG(hue){
   const body = `hsl(${hue}, 55%, 60%)`;
   const dark = `hsl(${hue}, 55%, 35%)`;
@@ -2506,11 +2497,11 @@ function renderProjects(){
   const isCerts = document.body.dataset.collection === 'certifications';
   const ITEMS = isCerts ? CERTIFICATIONS : PROJECTS;
   const K = isCerts ? 'certs' : 'projects';
-  const iconSVG = isCerts ? badgeSVG : critterSVG;
+  const iconSVG = isCerts ? badgeSVG : projectIconSVG;
   const boxGrid = document.getElementById('box-grid');
-  const previewEl = document.getElementById('pc-preview');
-  const detailsEl = document.getElementById('pc-details');
-  const filtersEl = document.getElementById('pc-filters');
+  const previewEl = document.getElementById('vault-preview');
+  const detailsEl = document.getElementById('vault-details');
+  const filtersEl = document.getElementById('vault-filters');
   if (!boxGrid || !previewEl || !detailsEl) return;
 
   boxGrid.innerHTML = '';
@@ -2529,16 +2520,18 @@ function renderProjects(){
     filtersEl.innerHTML = '';
     const allBtn = document.createElement('button');
     allBtn.type = 'button';
-    allBtn.className = 'pc-filter-btn' + (activeTagFilter === 'all' ? ' active' : '');
+    allBtn.className = 'vault-filter-btn' + (activeTagFilter === 'all' ? ' active' : '');
     allBtn.textContent = t('projects.filter.all');
+    allBtn.setAttribute('aria-pressed', activeTagFilter === 'all');
     allBtn.addEventListener('click', () => { activeTagFilter = 'all'; renderProjects(); });
     filtersEl.appendChild(allBtn);
 
     allTags.forEach(tag => {
       const btn = document.createElement('button');
       btn.type = 'button';
-      btn.className = 'pc-filter-btn' + (activeTagFilter === tag ? ' active' : '');
+      btn.className = 'vault-filter-btn' + (activeTagFilter === tag ? ' active' : '');
       btn.textContent = tag;
+      btn.setAttribute('aria-pressed', activeTagFilter === tag);
       btn.addEventListener('click', () => { activeTagFilter = tag; renderProjects(); });
       filtersEl.appendChild(btn);
     });
@@ -2558,11 +2551,16 @@ function renderProjects(){
       <div class="proj-icon">${iconSVG(hue)}</div>
       <div class="proj-name">${loc.name}</div>
     `;
+    const external = p.link.startsWith('http') || p.link.endsWith('.pdf');
+    // Tant qu'il n'y a pas de lien, on affiche une pastille grisée plutôt qu'un lien qui ne mène nulle part
+    const linkHTML = p.link === '#'
+      ? `<span class="proj-link is-pending" aria-disabled="true">${t(K + '.link.pending')}</span>`
+      : `<a class="proj-link" href="${p.link}"${external ? ' target="_blank" rel="noopener"' : ''}>${t(K + '.link.view')}</a>`;
     detailsEl.innerHTML = `
       <h4>${t(K + '.data.label')}</h4>
       <div class="proj-desc">${loc.desc}</div>
-      <div class="proj-tags">${loc.tags.map(tag => `<span class="tag">${tag}</span>`).join('')}</div>
-      <a class="proj-link" href="${p.link}"${(p.link.startsWith('http') || p.link.endsWith('.pdf')) ? ' target="_blank" rel="noopener"' : ''}>${p.link === '#' ? t(K + '.link.pending') : t(K + '.link.view')}</a>
+      <div class="proj-tags">${loc.tags.map(tagHTML).join('')}</div>
+      ${linkHTML}
     `;
     decorateLinks();
   }
@@ -2572,10 +2570,12 @@ function renderProjects(){
     if (!visibleIndices.includes(i)) return;
     const hue = Math.round((360 / ITEMS.length) * i);
     const loc = p[lang] || p.fr;
-    const slot = document.createElement('div');
+    const slot = document.createElement('button'); // un vrai bouton : accessible au clavier
+    slot.type = 'button';
     slot.className = 'box-slot';
     slot.innerHTML = iconSVG(hue);
     slot.title = loc.name;
+    slot.setAttribute('aria-label', loc.name);
     slot.addEventListener('click', () => {
       activeProjectIndex = i;
       document.querySelectorAll('.box-slot').forEach(s => s.classList.remove('active'));
