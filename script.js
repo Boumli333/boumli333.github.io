@@ -208,8 +208,8 @@ const PROJECTS = [
 // Remplace les deux exemples ci-dessous par tes vraies certifications.
 const CERTIFICATIONS = [
   {
-    link: "https://tryhackme.com/p/debruyne.lucas",
-    fr: { name: "TryHackMe", desc: "85 Salles complétées et 12534 points à l'heure actuelle, voici mon profil !", tags: ["Cybersécurité"] },
+    link: "tryhackme.html",
+    fr: { name: "TryHackMe", desc: "85 Salles complétées et 12534 points à l'heure actuelle, voici mon profil !", tags: ["Cybersecurité"] },
     en: { name: "TryHackMe", desc: "85 rooms completed and 12,534 points so far: here is my profile!", tags: ["Cybersecurity"] },
     es: { name: "TryHackMe", desc: "85 salas completadas y 12 534 puntos hasta ahora: ¡este es mi perfil!", tags: ["Ciberseguridad"] },
     de: { name: "TryHackMe", desc: "Bisher 85 Räume abgeschlossen und 12.534 Punkte: hier ist mein Profil!", tags: ["Cybersicherheit"] },
