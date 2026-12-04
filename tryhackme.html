@@ -9,16 +9,48 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="styles.css">
 <style>
-.thm-chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 0;}
-section .thm-chips:first-of-type{margin-bottom:14px;}
-.thm-chip{background:var(--night);color:var(--white);padding:3px 8px;font-size:17px;overflow-wrap:anywhere;}
+/* échelle de texte de la page : titres 12-13px (police pixel), texte 18px, détails 16px */
+#thm-root{--thm-title:12px;--thm-text:18px;--thm-small:16px;}
+#thm-root:lang(zh),#thm-root:lang(ja),#thm-root:lang(ko),#thm-root:lang(hi){--thm-title:16px;}
+#thm-root p{font-size:var(--thm-text);margin:0 0 16px;}
+.thm-chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 0;}
+#thm-root .section-inner > .thm-chips{margin:0 0 18px;}
+.thm-chip{background:var(--night);color:var(--white);padding:4px 10px;font-size:var(--thm-small);line-height:1.35;overflow-wrap:anywhere;}
 .thm-badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px;}
-.thm-badge{text-align:center;overflow-wrap:anywhere;}
-.thm-badge svg{width:48px;height:48px;display:block;margin:0 auto 6px;}
-.thm-card{margin-bottom:14px;overflow-wrap:anywhere;}
-.thm-card summary{font-family:var(--font-title);font-size:11px;line-height:1.7;cursor:pointer;}
-.thm-card h3{font-size:11px;line-height:1.7;margin:0;}
-.thm-block{font-size:12px;line-height:1.7;color:var(--gold);margin:24px 0 14px;overflow-wrap:anywhere;}
+.thm-badge{display:flex;flex-direction:column;align-items:center;text-align:center;font-size:var(--thm-text);line-height:1.2;overflow-wrap:break-word;hyphens:auto;min-width:0;}
+.thm-badge svg{width:48px;height:48px;margin-bottom:8px;}
+#thm-root .thm-card{margin-bottom:14px;overflow-wrap:break-word;font-size:var(--thm-text);line-height:1.35;}
+.thm-card summary{font-family:var(--font-title);font-size:var(--thm-title);line-height:1.7;cursor:pointer;}
+.thm-card summary + div{margin-top:8px;}
+#thm-root .thm-card h3{font-size:var(--thm-title);line-height:1.7;margin:0;}
+.thm-card h3 + div:not(.thm-chips):not(.thm-proof){margin-top:8px;}
+#thm-root .thm-block{font-size:var(--thm-title);line-height:1.7;color:var(--gold);margin:28px 0 14px;overflow-wrap:break-word;}
+#thm-root .thm-rooms{list-style:none;margin:14px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(230px,100%),1fr));gap:10px;}
+#thm-root .thm-rooms li{background:var(--white);border:2px solid var(--border);padding:10px 12px;margin:0;display:flex;flex-direction:column;justify-content:space-between;gap:8px;min-width:0;}
+.thm-name{font-size:var(--thm-text);line-height:1.25;overflow-wrap:anywhere;}
+.thm-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:var(--thm-small);}
+.thm-level{padding:1px 7px;border:2px solid var(--ink);background:var(--cream-2);}
+.thm-level.lv-e{background:var(--hp-green);}
+.thm-level.lv-m{background:var(--hp-yellow);}
+.thm-level.lv-h{background:#f0a090;}
+.thm-level.lv-x{background:var(--night);color:var(--white);}
+.thm-proof{margin-top:14px;padding-top:12px;border-top:2px dashed var(--border);font-size:var(--thm-text);line-height:1.35;}
+.thm-proof a{display:table;text-decoration:none;margin-bottom:6px;line-height:1.6;}
+#thm-root .badge{font-size:var(--thm-title);}
+#thm-root .cta-button{line-height:1.6;max-width:100%;}
+/* hiérarchie : section > bloc > thème / compétence > nom de salle > détails */
+#thm-root .section-title{font-size:28px;line-height:1.5;}
+#thm-root .thm-block{font-family:var(--font-body);font-size:26px;line-height:1.2;}
+#thm-root .thm-card summary,#thm-root .thm-card h3{font-family:var(--font-body);font-size:23px;font-weight:bold;line-height:1.2;}
+#thm-root .thm-name{font-size:18px;}
+#thm-root .thm-meta,#thm-root .thm-chip{font-size:16px;}
+@media (max-width:640px){
+  #thm-root .section-title{font-size:21px;gap:8px;}
+  #thm-root .thm-block{font-size:20px;}
+  #thm-root .thm-card summary,#thm-root .thm-card h3{font-size:19px;}
+  #thm-root .thm-name{font-size:16px;}
+  #thm-root .thm-meta,#thm-root .thm-chip{font-size:14px;}
+}
 </style>
 </head>
 <body>
@@ -73,6 +105,7 @@ section .thm-chips:first-of-type{margin-bottom:14px;}
   <footer class="site-footer" data-i18n="footer.tagline">Lucas Debruyne — Portfolio</footer>
 </div>
 <script src="script.js"></script>
+<script src="tryhackme-noms.js"></script>
 <script src="tryhackme.js"></script>
 </body>
 </html>

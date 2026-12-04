@@ -26,7 +26,7 @@ const THM_TEXT = {
 fr:{ui:["MON PROFIL","BADGES","SALLES COMPLÉTÉES","COMPÉTENCES DU BTS SIO","Aucune salle reliée pour le moment.","VOIR LE PROFIL","SALLES","POINTS","Les titres suivis de « … » sont abrégés."],
 blocks:["Bloc n° 1 — Support et mise à disposition de services informatiques","Bloc n° 2 — Conception et développement d’applications (SLAM)","Bloc n° 3 — Cybersécurité des services informatiques (SLAM)"],
 skills:["Gérer le patrimoine informatique","Répondre aux incidents et aux demandes d’assistance et d’évolution","Développer la présence en ligne de l’organisation","Travailler en mode projet","Mettre à disposition des utilisateurs un service informatique","Organiser son développement professionnel","Concevoir et développer une solution applicative","Assurer la maintenance corrective ou évolutive d’une solution applicative","Gérer les données","Protéger les données à caractère personnel","Préserver l’identité numérique de l’organisation","Sécuriser les équipements et les usages des utilisateurs","Garantir la disponibilité, l’intégrité et la confidentialité des services informatiques et des données de l’organisation face à des cyberattaques","Assurer la cybersécurité d’une solution applicative et de son développement"],
-themes:["Réseaux|Bases et fonctionnement des réseaux informatiques.","Protocoles du web|Comprendre les échanges DNS et HTTP.","Sécurité web|Failles courantes des sites web et moyens de s’en protéger.","SOC et alertes|Métier d’analyste : examiner et qualifier des alertes de sécurité.","Surveillance et investigation|Exploiter journaux et traces pour détecter une activité suspecte.","Systèmes et matériel|Prise en main des ordinateurs, des systèmes et du terminal.","Données et chiffrement|Représentation, encodage et protection des données.","Programmation|Bases du développement avec Python.","Sécurité de l’IA|Menaces visant les systèmes et agents d’intelligence artificielle.","Orientation et méthode|Découverte des métiers, de la plateforme et des techniques de recherche.","Advent of Cyber|Événement de fin d’année proposant des défis de cybersécurité.","Machines à défis|Exercices pratiques de test d’intrusion dans un environnement d’entraînement.","Vulnérabilités et correctifs|Étude de failles connues et de l’importance des mises à jour.","Outils de sécurité|Découverte d’outils utilisés lors des audits.","Logiciels malveillants|Histoire et analyse des programmes malveillants.","Infrastructures et objets|Sécurité des annuaires, réseaux sans fil, systèmes industriels et objets."]},
+themes:["Réseaux|Bases et fonctionnement des réseaux informatiques.","Protocoles du web|Comprendre les échanges DNS et HTTP.","Sécurité web|Failles courantes des sites web et moyens de s’en protéger.","SOC et alertes|Métier d’analyste : examiner et qualifier des alertes de sécurité.","Surveillance et investigation|Exploiter journaux et traces pour détecter une activité suspecte.","Systèmes et matériel|Prise en main des ordinateurs, des systèmes et du terminal.","Données et chiffrement|Représentation, encodage et protection des données.","Programmation|Bases du développement avec Python.","Sécurité de l’IA|Menaces visant les systèmes et agents d’intelligence artificielle.","Orientation et méthode|Découverte des métiers, de la plateforme et des techniques de recherche.","Avent cyber|Événement de fin d’année proposant des défis de cybersécurité.","Machines à défis|Exercices pratiques de test d’intrusion dans un environnement d’entraînement.","Vulnérabilités et correctifs|Étude de failles connues et de l’importance des mises à jour.","Outils de sécurité|Découverte d’outils utilisés lors des audits.","Logiciels malveillants|Histoire et analyse des programmes malveillants.","Infrastructures et objets|Sécurité des annuaires, réseaux sans fil, systèmes industriels et objets."]},
 en:{ui:["MY PROFILE","BADGES","COMPLETED ROOMS","BTS SIO COMPETENCIES","No room linked yet.","VIEW PROFILE","ROOMS","POINTS","Titles ending in “…” are shortened."],
 blocks:["Block 1 — IT service support and delivery","Block 2 — Application design and development (SLAM)","Block 3 — Cybersecurity of IT services (SLAM)"],
 skills:["Manage IT assets","Respond to incidents and to support and change requests","Develop the organisation’s online presence","Work in project mode","Make an IT service available to users","Organise one’s professional development","Design and develop an application solution","Provide corrective or evolutionary maintenance of an application","Manage data","Protect personal data","Preserve the organisation’s digital identity","Secure users’ equipment and practices","Guarantee the availability, integrity and confidentiality of the organisation’s IT services and data against cyberattacks","Ensure the cybersecurity of an application and its development"],
@@ -34,48 +34,199 @@ themes:["Networking|How computer networks work.","Web protocols|Understanding DN
 es:{ui:["MI PERFIL","INSIGNIAS","SALAS COMPLETADAS","COMPETENCIAS DEL BTS SIO","Ninguna sala vinculada por ahora.","VER PERFIL","SALAS","PUNTOS","Los títulos con «…» están abreviados."],
 blocks:["Bloque 1 — Soporte y puesta a disposición de servicios informáticos","Bloque 2 — Diseño y desarrollo de aplicaciones (SLAM)","Bloque 3 — Ciberseguridad de los servicios informáticos (SLAM)"],
 skills:["Gestionar el patrimonio informático","Responder a incidentes y a peticiones de asistencia y evolución","Desarrollar la presencia en línea de la organización","Trabajar por proyectos","Poner un servicio informático a disposición de los usuarios","Organizar su desarrollo profesional","Diseñar y desarrollar una solución de software","Asegurar el mantenimiento correctivo o evolutivo de una aplicación","Gestionar los datos","Proteger los datos personales","Preservar la identidad digital de la organización","Proteger los equipos y los usos de los usuarios","Garantizar la disponibilidad, integridad y confidencialidad de los servicios y datos de la organización frente a ciberataques","Asegurar la ciberseguridad de una aplicación y de su desarrollo"],
-themes:["Redes|Funcionamiento de las redes informáticas.","Protocolos web|Comprender los intercambios DNS y HTTP.","Seguridad web|Fallos habituales de los sitios web y cómo protegerse.","SOC y alertas|El trabajo de analista: revisar y clasificar alertas de seguridad.","Vigilancia e investigación|Usar registros y rastros para detectar actividad sospechosa.","Sistemas y hardware|Manejo de ordenadores, sistemas y terminal.","Datos y cifrado|Representación, codificación y protección de datos.","Programación|Bases del desarrollo con Python.","Seguridad de la IA|Amenazas contra sistemas y agentes de IA.","Orientación y método|Descubrir profesiones, la plataforma y técnicas de búsqueda.","Advent of Cyber|Evento de fin de año con retos de ciberseguridad.","Máquinas de retos|Práctica de pruebas de intrusión en un entorno de entrenamiento.","Vulnerabilidades y parches|Estudio de fallos conocidos y de la importancia de actualizar.","Herramientas de seguridad|Introducción a herramientas usadas en auditorías.","Software malicioso|Historia y análisis del malware.","Infraestructuras y dispositivos|Seguridad de directorios, redes inalámbricas, sistemas industriales y objetos."]},
+themes:["Redes|Funcionamiento de las redes informáticas.","Protocolos web|Comprender los intercambios DNS y HTTP.","Seguridad web|Fallos habituales de los sitios web y cómo protegerse.","SOC y alertas|El trabajo de analista: revisar y clasificar alertas de seguridad.","Vigilancia e investigación|Usar registros y rastros para detectar actividad sospechosa.","Sistemas y hardware|Manejo de ordenadores, sistemas y terminal.","Datos y cifrado|Representación, codificación y protección de datos.","Programación|Bases del desarrollo con Python.","Seguridad de la IA|Amenazas contra sistemas y agentes de IA.","Orientación y método|Descubrir profesiones, la plataforma y técnicas de búsqueda.","Adviento cibernético|Evento de fin de año con retos de ciberseguridad.","Máquinas de retos|Práctica de pruebas de intrusión en un entorno de entrenamiento.","Vulnerabilidades y parches|Estudio de fallos conocidos y de la importancia de actualizar.","Herramientas de seguridad|Introducción a herramientas usadas en auditorías.","Software malicioso|Historia y análisis del malware.","Infraestructuras y dispositivos|Seguridad de directorios, redes inalámbricas, sistemas industriales y objetos."]},
 de:{ui:["MEIN PROFIL","ABZEICHEN","ABGESCHLOSSENE RÄUME","BTS-SIO-KOMPETENZEN","Noch kein Raum zugeordnet.","PROFIL ANSEHEN","RÄUME","PUNKTE","Titel mit „…“ sind gekürzt."],
 blocks:["Block 1 — Support und Bereitstellung von IT-Diensten","Block 2 — Entwurf und Entwicklung von Anwendungen (SLAM)","Block 3 — Cybersicherheit von IT-Diensten (SLAM)"],
 skills:["Den IT-Bestand verwalten","Auf Störungen, Support- und Änderungsanfragen reagieren","Den Online-Auftritt der Organisation ausbauen","Projektorientiert arbeiten","Benutzern einen IT-Dienst bereitstellen","Die eigene berufliche Entwicklung planen","Eine Anwendungslösung entwerfen und entwickeln","Anwendungen korrigierend und weiterentwickelnd warten","Daten verwalten","Personenbezogene Daten schützen","Die digitale Identität der Organisation wahren","Geräte und Nutzung durch die Anwender absichern","Verfügbarkeit, Integrität und Vertraulichkeit der IT-Dienste und Daten gegen Cyberangriffe gewährleisten","Die Cybersicherheit einer Anwendung und ihrer Entwicklung sicherstellen"],
-themes:["Netzwerke|Funktionsweise von Computernetzwerken.","Webprotokolle|DNS- und HTTP-Kommunikation verstehen.","Websicherheit|Häufige Schwachstellen von Websites und Schutzmaßnahmen.","SOC und Alarme|Analystenarbeit: Sicherheitsalarme prüfen und einstufen.","Überwachung und Analyse|Verdächtige Aktivitäten anhand von Logs und Spuren erkennen.","Systeme und Hardware|Umgang mit Rechnern, Betriebssystemen und Terminal.","Daten und Verschlüsselung|Daten darstellen, kodieren und schützen.","Programmierung|Grundlagen der Entwicklung mit Python.","KI-Sicherheit|Bedrohungen für KI-Systeme und -Agenten.","Orientierung und Methodik|Berufe, Plattform und Recherchetechniken kennenlernen.","Advent of Cyber|Jahresendaktion mit Cybersicherheits-Aufgaben.","Challenge-Maschinen|Praktische Penetrationstests in einer Übungsumgebung.","Schwachstellen und Patches|Bekannte Lücken und die Bedeutung von Updates.","Sicherheitswerkzeuge|Einführung in Werkzeuge für Audits.","Schadsoftware|Geschichte und Analyse von Malware.","Infrastruktur und Geräte|Sicherheit von Verzeichnisdiensten, Funknetzen, Industrieanlagen und Geräten."]},
+themes:["Netzwerke|Funktionsweise von Computernetzwerken.","Webprotokolle|DNS- und HTTP-Kommunikation verstehen.","Websicherheit|Häufige Schwachstellen von Websites und Schutzmaßnahmen.","SOC und Alarme|Analystenarbeit: Sicherheitsalarme prüfen und einstufen.","Überwachung und Analyse|Verdächtige Aktivitäten anhand von Logs und Spuren erkennen.","Systeme und Hardware|Umgang mit Rechnern, Betriebssystemen und Terminal.","Daten und Verschlüsselung|Daten darstellen, kodieren und schützen.","Programmierung|Grundlagen der Entwicklung mit Python.","KI-Sicherheit|Bedrohungen für KI-Systeme und -Agenten.","Orientierung und Methodik|Berufe, Plattform und Recherchetechniken kennenlernen.","Cyber-Advent|Jahresendaktion mit Cybersicherheits-Aufgaben.","Challenge-Maschinen|Praktische Penetrationstests in einer Übungsumgebung.","Schwachstellen und Patches|Bekannte Lücken und die Bedeutung von Updates.","Sicherheitswerkzeuge|Einführung in Werkzeuge für Audits.","Schadsoftware|Geschichte und Analyse von Malware.","Infrastruktur und Geräte|Sicherheit von Verzeichnisdiensten, Funknetzen, Industrieanlagen und Geräten."]},
 pt:{ui:["MEU PERFIL","EMBLEMAS","SALAS CONCLUÍDAS","COMPETÊNCIAS DO BTS SIO","Nenhuma sala vinculada por enquanto.","VER PERFIL","SALAS","PONTOS","Títulos com “…” estão abreviados."],
 blocks:["Bloco 1 — Suporte e disponibilização de serviços de TI","Bloco 2 — Projeto e desenvolvimento de aplicações (SLAM)","Bloco 3 — Cibersegurança dos serviços de TI (SLAM)"],
 skills:["Gerenciar o patrimônio de TI","Responder a incidentes e a pedidos de suporte e evolução","Desenvolver a presença on-line da organização","Trabalhar por projetos","Disponibilizar um serviço de TI aos usuários","Organizar o próprio desenvolvimento profissional","Projetar e desenvolver uma solução de software","Garantir a manutenção corretiva ou evolutiva de uma aplicação","Gerenciar dados","Proteger dados pessoais","Preservar a identidade digital da organização","Proteger os equipamentos e o uso pelos usuários","Garantir a disponibilidade, integridade e confidencialidade dos serviços e dados da organização contra ciberataques","Garantir a cibersegurança de uma aplicação e do seu desenvolvimento"],
-themes:["Redes|Como funcionam as redes de computadores.","Protocolos web|Entender as trocas DNS e HTTP.","Segurança web|Falhas comuns em sites e como se proteger.","SOC e alertas|O trabalho de analista: examinar e classificar alertas de segurança.","Monitoramento e investigação|Usar logs e rastros para detectar atividades suspeitas.","Sistemas e hardware|Uso de computadores, sistemas e terminal.","Dados e criptografia|Representação, codificação e proteção de dados.","Programação|Fundamentos de desenvolvimento com Python.","Segurança de IA|Ameaças a sistemas e agentes de IA.","Carreira e método|Conhecer profissões, a plataforma e técnicas de pesquisa.","Advent of Cyber|Evento de fim de ano com desafios de cibersegurança.","Máquinas de desafio|Prática de testes de invasão em ambiente de treino.","Vulnerabilidades e correções|Estudo de falhas conhecidas e da importância das atualizações.","Ferramentas de segurança|Introdução a ferramentas usadas em auditorias.","Malware|História e análise de programas maliciosos.","Infraestrutura e dispositivos|Segurança de diretórios, redes sem fio, sistemas industriais e dispositivos."]},
+themes:["Redes|Como funcionam as redes de computadores.","Protocolos web|Entender as trocas DNS e HTTP.","Segurança web|Falhas comuns em sites e como se proteger.","SOC e alertas|O trabalho de analista: examinar e classificar alertas de segurança.","Monitoramento e investigação|Usar logs e rastros para detectar atividades suspeitas.","Sistemas e hardware|Uso de computadores, sistemas e terminal.","Dados e criptografia|Representação, codificação e proteção de dados.","Programação|Fundamentos de desenvolvimento com Python.","Segurança de IA|Ameaças a sistemas e agentes de IA.","Carreira e método|Conhecer profissões, a plataforma e técnicas de pesquisa.","Advento cibernético|Evento de fim de ano com desafios de cibersegurança.","Máquinas de desafio|Prática de testes de invasão em ambiente de treino.","Vulnerabilidades e correções|Estudo de falhas conhecidas e da importância das atualizações.","Ferramentas de segurança|Introdução a ferramentas usadas em auditorias.","Malware|História e análise de programas maliciosos.","Infraestrutura e dispositivos|Segurança de diretórios, redes sem fio, sistemas industriais e dispositivos."]},
 it:{ui:["IL MIO PROFILO","DISTINTIVI","STANZE COMPLETATE","COMPETENZE DEL BTS SIO","Nessuna stanza collegata per ora.","VEDI PROFILO","STANZE","PUNTI","I titoli con «…» sono abbreviati."],
 blocks:["Blocco 1 — Supporto ed erogazione di servizi informatici","Blocco 2 — Progettazione e sviluppo di applicazioni (SLAM)","Blocco 3 — Cybersicurezza dei servizi informatici (SLAM)"],
 skills:["Gestire il patrimonio informatico","Rispondere a incidenti e a richieste di assistenza ed evoluzione","Sviluppare la presenza online dell’organizzazione","Lavorare per progetti","Mettere un servizio informatico a disposizione degli utenti","Organizzare il proprio sviluppo professionale","Progettare e sviluppare una soluzione applicativa","Assicurare la manutenzione correttiva o evolutiva di un’applicazione","Gestire i dati","Proteggere i dati personali","Preservare l’identità digitale dell’organizzazione","Proteggere i dispositivi e gli usi degli utenti","Garantire disponibilità, integrità e riservatezza dei servizi e dei dati dell’organizzazione contro i cyberattacchi","Assicurare la cybersicurezza di un’applicazione e del suo sviluppo"],
-themes:["Reti|Il funzionamento delle reti informatiche.","Protocolli web|Capire gli scambi DNS e HTTP.","Sicurezza web|Falle comuni dei siti e come difendersi.","SOC e allarmi|Il lavoro dell’analista: esaminare e classificare gli allarmi.","Monitoraggio e indagine|Usare log e tracce per rilevare attività sospette.","Sistemi e hardware|Uso di computer, sistemi operativi e terminale.","Dati e cifratura|Rappresentare, codificare e proteggere i dati.","Programmazione|Basi dello sviluppo con Python.","Sicurezza dell’IA|Minacce ai sistemi e agli agenti di IA.","Orientamento e metodo|Scoprire professioni, piattaforma e tecniche di ricerca.","Advent of Cyber|Evento di fine anno con sfide di cybersicurezza.","Macchine sfida|Pratica di penetration test in un ambiente di addestramento.","Vulnerabilità e patch|Studio di falle note e importanza degli aggiornamenti.","Strumenti di sicurezza|Introduzione agli strumenti usati negli audit.","Malware|Storia e analisi dei software malevoli.","Infrastrutture e dispositivi|Sicurezza di directory, reti wireless, sistemi industriali e oggetti."]},
+themes:["Reti|Il funzionamento delle reti informatiche.","Protocolli web|Capire gli scambi DNS e HTTP.","Sicurezza web|Falle comuni dei siti e come difendersi.","SOC e allarmi|Il lavoro dell’analista: esaminare e classificare gli allarmi.","Monitoraggio e indagine|Usare log e tracce per rilevare attività sospette.","Sistemi e hardware|Uso di computer, sistemi operativi e terminale.","Dati e cifratura|Rappresentare, codificare e proteggere i dati.","Programmazione|Basi dello sviluppo con Python.","Sicurezza dell’IA|Minacce ai sistemi e agli agenti di IA.","Orientamento e metodo|Scoprire professioni, piattaforma e tecniche di ricerca.","Avvento cyber|Evento di fine anno con sfide di cybersicurezza.","Macchine sfida|Pratica di penetration test in un ambiente di addestramento.","Vulnerabilità e patch|Studio di falle note e importanza degli aggiornamenti.","Strumenti di sicurezza|Introduzione agli strumenti usati negli audit.","Malware|Storia e analisi dei software malevoli.","Infrastrutture e dispositivi|Sicurezza di directory, reti wireless, sistemi industriali e oggetti."]},
 nl:{ui:["MIJN PROFIEL","BADGES","VOLTOOIDE ROOMS","BTS SIO-COMPETENTIES","Nog geen room gekoppeld.","BEKIJK PROFIEL","ROOMS","PUNTEN","Titels met ‘…’ zijn ingekort."],
 blocks:["Blok 1 — Ondersteuning en levering van IT-diensten","Blok 2 — Ontwerp en ontwikkeling van applicaties (SLAM)","Blok 3 — Cybersecurity van IT-diensten (SLAM)"],
 skills:["Het IT-park beheren","Reageren op incidenten en verzoeken om hulp en aanpassingen","De online aanwezigheid van de organisatie ontwikkelen","Projectmatig werken","Een IT-dienst beschikbaar stellen aan gebruikers","De eigen professionele ontwikkeling organiseren","Een applicatie ontwerpen en ontwikkelen","Correctief en adaptief onderhoud van een applicatie verzorgen","Gegevens beheren","Persoonsgegevens beschermen","De digitale identiteit van de organisatie bewaken","Apparatuur en gebruik door gebruikers beveiligen","Beschikbaarheid, integriteit en vertrouwelijkheid van IT-diensten en gegevens waarborgen tegen cyberaanvallen","De cybersecurity van een applicatie en de ontwikkeling ervan waarborgen"],
-themes:["Netwerken|Hoe computernetwerken werken.","Webprotocollen|DNS- en HTTP-verkeer begrijpen.","Webbeveiliging|Veelvoorkomende lekken in websites en bescherming ertegen.","SOC en meldingen|Het werk van de analist: beveiligingsmeldingen beoordelen.","Monitoring en onderzoek|Verdachte activiteit opsporen met logs en sporen.","Systemen en hardware|Omgaan met computers, besturingssystemen en de terminal.","Data en versleuteling|Gegevens weergeven, coderen en beschermen.","Programmeren|Basis van ontwikkelen met Python.","AI-beveiliging|Dreigingen voor AI-systemen en -agents.","Loopbaan en methode|Beroepen, het platform en zoektechnieken ontdekken.","Advent of Cyber|Eindejaarsevenement met cybersecurityuitdagingen.","Challengemachines|Praktische penetratietests in een oefenomgeving.","Kwetsbaarheden en patches|Bekende lekken en het belang van updates.","Beveiligingstools|Kennismaking met tools voor audits.","Malware|Geschiedenis en analyse van schadelijke software.","Infrastructuur en apparaten|Beveiliging van directory’s, draadloze netwerken, industriële systemen en apparaten."]},
+themes:["Netwerken|Hoe computernetwerken werken.","Webprotocollen|DNS- en HTTP-verkeer begrijpen.","Webbeveiliging|Veelvoorkomende lekken in websites en bescherming ertegen.","SOC en meldingen|Het werk van de analist: beveiligingsmeldingen beoordelen.","Monitoring en onderzoek|Verdachte activiteit opsporen met logs en sporen.","Systemen en hardware|Omgaan met computers, besturingssystemen en de terminal.","Data en versleuteling|Gegevens weergeven, coderen en beschermen.","Programmeren|Basis van ontwikkelen met Python.","AI-beveiliging|Dreigingen voor AI-systemen en -agents.","Loopbaan en methode|Beroepen, het platform en zoektechnieken ontdekken.","Cyberadvent|Eindejaarsevenement met cybersecurityuitdagingen.","Challengemachines|Praktische penetratietests in een oefenomgeving.","Kwetsbaarheden en patches|Bekende lekken en het belang van updates.","Beveiligingstools|Kennismaking met tools voor audits.","Malware|Geschiedenis en analyse van schadelijke software.","Infrastructuur en apparaten|Beveiliging van directory’s, draadloze netwerken, industriële systemen en apparaten."]},
 zh:{ui:["我的主页","徽章","已完成的房间","BTS SIO 能力要求","暂无关联房间。","查看主页","个房间","积分","带“…”的标题为缩写。"],
 blocks:["模块 1 — IT 服务支持与交付","模块 2 — 应用设计与开发（SLAM）","模块 3 — IT 服务网络安全（SLAM）"],
 skills:["管理 IT 资产","响应故障、支持与变更请求","发展组织的线上形象","以项目方式工作","向用户提供 IT 服务","规划自身职业发展","设计并开发应用解决方案","对应用进行纠错性或演进性维护","管理数据","保护个人数据","维护组织的数字身份","保障用户设备与使用安全","保障组织 IT 服务与数据在网络攻击下的可用性、完整性和机密性","确保应用及其开发过程的网络安全"],
-themes:["网络|计算机网络的工作原理。","Web 协议|理解 DNS 与 HTTP 通信。","Web 安全|网站常见漏洞及防护方法。","SOC 与告警|分析员工作：查看并分级安全告警。","监控与调查|利用日志和痕迹发现可疑活动。","系统与硬件|熟悉计算机、操作系统和终端。","数据与加密|数据的表示、编码与保护。","编程|Python 开发基础。","AI 安全|针对 AI 系统与智能体的威胁。","职业与方法|了解职业方向、平台和搜索技巧。","Advent of Cyber|年末网络安全挑战活动。","挑战靶机|在训练环境中实践渗透测试。","漏洞与补丁|研究已知漏洞与更新的重要性。","安全工具|了解审计中使用的工具。","恶意软件|恶意程序的历史与分析。","基础设施与设备|目录服务、无线网络、工业系统和设备的安全。"]},
+themes:["网络|计算机网络的工作原理。","Web 协议|理解 DNS 与 HTTP 通信。","Web 安全|网站常见漏洞及防护方法。","SOC 与告警|分析员工作：查看并分级安全告警。","监控与调查|利用日志和痕迹发现可疑活动。","系统与硬件|熟悉计算机、操作系统和终端。","数据与加密|数据的表示、编码与保护。","编程|Python 开发基础。","AI 安全|针对 AI 系统与智能体的威胁。","职业与方法|了解职业方向、平台和搜索技巧。","网络安全降临节|年末网络安全挑战活动。","挑战靶机|在训练环境中实践渗透测试。","漏洞与补丁|研究已知漏洞与更新的重要性。","安全工具|了解审计中使用的工具。","恶意软件|恶意程序的历史与分析。","基础设施与设备|目录服务、无线网络、工业系统和设备的安全。"]},
 ja:{ui:["プロフィール","バッジ","クリアしたルーム","BTS SIOの能力項目","関連するルームはまだありません。","プロフィールを見る","ルーム","ポイント","「…」付きのタイトルは省略形です。"],
 blocks:["ブロック1 — ITサービスの支援と提供","ブロック2 — アプリケーションの設計と開発（SLAM）","ブロック3 — ITサービスのサイバーセキュリティ（SLAM）"],
 skills:["IT資産を管理する","障害、支援依頼、改善要望に対応する","組織のオンラインでの存在感を高める","プロジェクト形式で働く","利用者にITサービスを提供する","自身のキャリア開発を計画する","アプリケーションを設計・開発する","アプリケーションの修正保守と機能拡張を行う","データを管理する","個人データを保護する","組織のデジタルアイデンティティを守る","利用者の機器と利用を安全にする","サイバー攻撃に対し、ITサービスとデータの可用性・完全性・機密性を保証する","アプリケーションとその開発のサイバーセキュリティを確保する"],
-themes:["ネットワーク|コンピュータネットワークの仕組み。","Webプロトコル|DNSとHTTPの通信を理解する。","Webセキュリティ|Webサイトの代表的な脆弱性と対策。","SOCとアラート|アナリストの仕事：警告の確認と分類。","監視と調査|ログや痕跡から不審な活動を見つける。","システムとハードウェア|コンピュータ、OS、端末操作に慣れる。","データと暗号|データの表現、符号化、保護。","プログラミング|Pythonによる開発の基礎。","AIセキュリティ|AIシステムやエージェントへの脅威。","進路と学び方|職種、プラットフォーム、検索技術を知る。","Advent of Cyber|年末のサイバーセキュリティ課題イベント。","チャレンジマシン|練習環境での侵入テスト実習。","脆弱性と修正|既知の欠陥と更新の重要性を学ぶ。","セキュリティツール|監査で使うツールの入門。","マルウェア|悪意あるソフトの歴史と解析。","インフラと機器|ディレクトリ、無線、産業システム、機器の安全。"]},
+themes:["ネットワーク|コンピュータネットワークの仕組み。","Webプロトコル|DNSとHTTPの通信を理解する。","Webセキュリティ|Webサイトの代表的な脆弱性と対策。","SOCとアラート|アナリストの仕事：警告の確認と分類。","監視と調査|ログや痕跡から不審な活動を見つける。","システムとハードウェア|コンピュータ、OS、端末操作に慣れる。","データと暗号|データの表現、符号化、保護。","プログラミング|Pythonによる開発の基礎。","AIセキュリティ|AIシステムやエージェントへの脅威。","進路と学び方|職種、プラットフォーム、検索技術を知る。","サイバー・アドベント|年末のサイバーセキュリティ課題イベント。","チャレンジマシン|練習環境での侵入テスト実習。","脆弱性と修正|既知の欠陥と更新の重要性を学ぶ。","セキュリティツール|監査で使うツールの入門。","マルウェア|悪意あるソフトの歴史と解析。","インフラと機器|ディレクトリ、無線、産業システム、機器の安全。"]},
 ru:{ui:["МОЙ ПРОФИЛЬ","ЗНАЧКИ","ПРОЙДЕННЫЕ КОМНАТЫ","КОМПЕТЕНЦИИ BTS SIO","Пока нет связанных комнат.","ОТКРЫТЬ ПРОФИЛЬ","КОМНАТ","ОЧКОВ","Названия с «…» сокращены."],
 blocks:["Блок 1 — Поддержка и предоставление ИТ-услуг","Блок 2 — Проектирование и разработка приложений (SLAM)","Блок 3 — Кибербезопасность ИТ-услуг (SLAM)"],
 skills:["Управлять ИТ-активами","Реагировать на инциденты и запросы помощи и изменений","Развивать присутствие организации в сети","Работать в проектном режиме","Предоставлять пользователям ИТ-услугу","Планировать профессиональное развитие","Проектировать и разрабатывать приложения","Обеспечивать исправление и развитие приложения","Управлять данными","Защищать персональные данные","Оберегать цифровую идентичность организации","Защищать оборудование и работу пользователей","Гарантировать доступность, целостность и конфиденциальность услуг и данных организации при кибератаках","Обеспечивать кибербезопасность приложения и его разработки"],
-themes:["Сети|Как работают компьютерные сети.","Веб-протоколы|Понимание обмена по DNS и HTTP.","Веб-безопасность|Типичные уязвимости сайтов и защита от них.","SOC и оповещения|Работа аналитика: разбор и оценка сигналов безопасности.","Мониторинг и расследование|Поиск подозрительной активности по журналам и следам.","Системы и оборудование|Освоение компьютеров, ОС и терминала.","Данные и шифрование|Представление, кодирование и защита данных.","Программирование|Основы разработки на Python.","Безопасность ИИ|Угрозы системам и агентам ИИ.","Карьера и метод|Знакомство с профессиями, платформой и поиском информации.","Advent of Cyber|Предновогоднее событие с задачами по кибербезопасности.","Учебные машины|Практика тестирования на проникновение в учебной среде.","Уязвимости и исправления|Изучение известных уязвимостей и важности обновлений.","Инструменты безопасности|Знакомство с инструментами аудита.","Вредоносное ПО|История и анализ вредоносных программ.","Инфраструктура и устройства|Безопасность каталогов, беспроводных сетей, промышленных систем и устройств."]},
+themes:["Сети|Как работают компьютерные сети.","Веб-протоколы|Понимание обмена по DNS и HTTP.","Веб-безопасность|Типичные уязвимости сайтов и защита от них.","SOC и оповещения|Работа аналитика: разбор и оценка сигналов безопасности.","Мониторинг и расследование|Поиск подозрительной активности по журналам и следам.","Системы и оборудование|Освоение компьютеров, ОС и терминала.","Данные и шифрование|Представление, кодирование и защита данных.","Программирование|Основы разработки на Python.","Безопасность ИИ|Угрозы системам и агентам ИИ.","Карьера и метод|Знакомство с профессиями, платформой и поиском информации.","Кибер-адвент|Предновогоднее событие с задачами по кибербезопасности.","Учебные машины|Практика тестирования на проникновение в учебной среде.","Уязвимости и исправления|Изучение известных уязвимостей и важности обновлений.","Инструменты безопасности|Знакомство с инструментами аудита.","Вредоносное ПО|История и анализ вредоносных программ.","Инфраструктура и устройства|Безопасность каталогов, беспроводных сетей, промышленных систем и устройств."]},
 hi:{ui:["मेरी प्रोफ़ाइल","बैज","पूरे किए गए रूम","BTS SIO दक्षताएँ","अभी कोई रूम जुड़ा नहीं है।","प्रोफ़ाइल देखें","रूम","अंक","“…” वाले शीर्षक संक्षिप्त हैं।"],
 blocks:["ब्लॉक 1 — आईटी सेवाओं का समर्थन और उपलब्धता","ब्लॉक 2 — एप्लिकेशन डिज़ाइन और विकास (SLAM)","ब्लॉक 3 — आईटी सेवाओं की साइबर सुरक्षा (SLAM)"],
 skills:["आईटी संपत्ति का प्रबंधन","घटनाओं, सहायता और बदलाव के अनुरोधों का उत्तर देना","संगठन की ऑनलाइन उपस्थिति बढ़ाना","प्रोजेक्ट पद्धति में काम करना","उपयोगकर्ताओं को आईटी सेवा उपलब्ध कराना","अपने पेशेवर विकास को व्यवस्थित करना","एप्लिकेशन समाधान डिज़ाइन और विकसित करना","एप्लिकेशन का सुधारात्मक या विकासात्मक रखरखाव","डेटा का प्रबंधन","व्यक्तिगत डेटा की सुरक्षा","संगठन की डिजिटल पहचान की रक्षा","उपयोगकर्ताओं के उपकरण और उपयोग को सुरक्षित करना","साइबर हमलों के विरुद्ध सेवाओं और डेटा की उपलब्धता, अखंडता और गोपनीयता सुनिश्चित करना","एप्लिकेशन और उसके विकास की साइबर सुरक्षा सुनिश्चित करना"],
-themes:["नेटवर्क|कंप्यूटर नेटवर्क कैसे काम करते हैं।","वेब प्रोटोकॉल|DNS और HTTP संचार को समझना।","वेब सुरक्षा|वेबसाइटों की आम खामियाँ और बचाव।","SOC और अलर्ट|विश्लेषक का काम: सुरक्षा अलर्ट जाँचना और वर्गीकृत करना।","निगरानी और जाँच|लॉग और निशानों से संदिग्ध गतिविधि पहचानना।","सिस्टम और हार्डवेयर|कंप्यूटर, ऑपरेटिंग सिस्टम और टर्मिनल से परिचय।","डेटा और एन्क्रिप्शन|डेटा का निरूपण, एन्कोडिंग और सुरक्षा।","प्रोग्रामिंग|Python से विकास की बुनियाद।","AI सुरक्षा|AI सिस्टम और एजेंटों पर खतरे।","करियर और पद्धति|पेशों, प्लेटफ़ॉर्म और खोज तकनीकों से परिचय।","Advent of Cyber|साल के अंत का साइबर सुरक्षा चुनौती आयोजन।","चुनौती मशीनें|प्रशिक्षण वातावरण में पेनेट्रेशन टेस्ट का अभ्यास।","कमज़ोरियाँ और पैच|ज्ञात खामियों और अपडेट के महत्व का अध्ययन।","सुरक्षा उपकरण|ऑडिट में प्रयुक्त उपकरणों का परिचय।","मैलवेयर|दुर्भावनापूर्ण सॉफ़्टवेयर का इतिहास और विश्लेषण।","अवसंरचना और उपकरण|डायरेक्टरी, वायरलेस, औद्योगिक सिस्टम और उपकरणों की सुरक्षा।"]},
+themes:["नेटवर्क|कंप्यूटर नेटवर्क कैसे काम करते हैं।","वेब प्रोटोकॉल|DNS और HTTP संचार को समझना।","वेब सुरक्षा|वेबसाइटों की आम खामियाँ और बचाव।","SOC और अलर्ट|विश्लेषक का काम: सुरक्षा अलर्ट जाँचना और वर्गीकृत करना।","निगरानी और जाँच|लॉग और निशानों से संदिग्ध गतिविधि पहचानना।","सिस्टम और हार्डवेयर|कंप्यूटर, ऑपरेटिंग सिस्टम और टर्मिनल से परिचय।","डेटा और एन्क्रिप्शन|डेटा का निरूपण, एन्कोडिंग और सुरक्षा।","प्रोग्रामिंग|Python से विकास की बुनियाद।","AI सुरक्षा|AI सिस्टम और एजेंटों पर खतरे।","करियर और पद्धति|पेशों, प्लेटफ़ॉर्म और खोज तकनीकों से परिचय।","साइबर एडवेंट|साल के अंत का साइबर सुरक्षा चुनौती आयोजन।","चुनौती मशीनें|प्रशिक्षण वातावरण में पेनेट्रेशन टेस्ट का अभ्यास।","कमज़ोरियाँ और पैच|ज्ञात खामियों और अपडेट के महत्व का अध्ययन।","सुरक्षा उपकरण|ऑडिट में प्रयुक्त उपकरणों का परिचय।","मैलवेयर|दुर्भावनापूर्ण सॉफ़्टवेयर का इतिहास और विश्लेषण।","अवसंरचना और उपकरण|डायरेक्टरी, वायरलेस, औद्योगिक सिस्टम और उपकरणों की सुरक्षा।"]},
 ko:{ui:["내 프로필","배지","완료한 룸","BTS SIO 역량","아직 연결된 룸이 없습니다.","프로필 보기","개 룸","점","‘…’가 붙은 제목은 줄인 것입니다."],
 blocks:["블록 1 — IT 서비스 지원 및 제공","블록 2 — 애플리케이션 설계 및 개발 (SLAM)","블록 3 — IT 서비스 사이버 보안 (SLAM)"],
 skills:["IT 자산 관리","장애, 지원 및 개선 요청 대응","조직의 온라인 존재감 확대","프로젝트 방식으로 업무 수행","사용자에게 IT 서비스 제공","자기 경력 개발 관리","애플리케이션 설계 및 개발","애플리케이션의 수정·개선 유지보수","데이터 관리","개인정보 보호","조직의 디지털 정체성 보호","사용자의 장비와 이용 환경 보안","사이버 공격에 대비해 IT 서비스와 데이터의 가용성·무결성·기밀성 보장","애플리케이션과 개발 과정의 사이버 보안 확보"],
-themes:["네트워크|컴퓨터 네트워크의 작동 원리.","웹 프로토콜|DNS와 HTTP 통신 이해.","웹 보안|웹사이트의 흔한 취약점과 대응.","SOC와 경보|분석가 업무: 보안 경보 검토와 분류.","모니터링과 조사|로그와 흔적으로 의심 활동 탐지.","시스템과 하드웨어|컴퓨터, 운영체제, 터미널 익히기.","데이터와 암호화|데이터 표현, 인코딩, 보호.","프로그래밍|Python 개발 기초.","AI 보안|AI 시스템과 에이전트에 대한 위협.","진로와 학습법|직무, 플랫폼, 검색 기법 알아보기.","Advent of Cyber|연말 사이버 보안 챌린지 행사.","챌린지 머신|훈련 환경에서의 모의 침투 실습.","취약점과 패치|알려진 결함과 업데이트의 중요성.","보안 도구|감사에 쓰이는 도구 입문.","악성코드|악성 소프트웨어의 역사와 분석.","인프라와 기기|디렉터리, 무선망, 산업 시스템, 기기 보안."]},
+themes:["네트워크|컴퓨터 네트워크의 작동 원리.","웹 프로토콜|DNS와 HTTP 통신 이해.","웹 보안|웹사이트의 흔한 취약점과 대응.","SOC와 경보|분석가 업무: 보안 경보 검토와 분류.","모니터링과 조사|로그와 흔적으로 의심 활동 탐지.","시스템과 하드웨어|컴퓨터, 운영체제, 터미널 익히기.","데이터와 암호화|데이터 표현, 인코딩, 보호.","프로그래밍|Python 개발 기초.","AI 보안|AI 시스템과 에이전트에 대한 위협.","진로와 학습법|직무, 플랫폼, 검색 기법 알아보기.","사이버 어드벤트|연말 사이버 보안 챌린지 행사.","챌린지 머신|훈련 환경에서의 모의 침투 실습.","취약점과 패치|알려진 결함과 업데이트의 중요성.","보안 도구|감사에 쓰이는 도구 입문.","악성코드|악성 소프트웨어의 역사와 분석.","인프라와 기기|디렉터리, 무선망, 산업 시스템, 기기 보안."]},
+};
+
+// Réalisations hors TryHackMe : compétence -> numéros de textes (même ordre dans chaque langue)
+// 0-1, 3, 7, 9 = Nao'Hed ; 2, 4-6, 8 = stage
+const THM_PROOFS = {"1.3":[0],"1.4":[2,1],"1.5":[3],"1.6":[4],"2.1":[5],"2.2":[6,7],"2.3":[8],"3.2":[9]};
+const THM_STAGE = [2,4,5,6,8];
+const THM_PROOF_TEXT = {
+ "fr": [
+  "Développement et maintenance des pages web de l’association ; plus de 270 visuels et publications (Instagram, Twitter/X, Facebook).",
+  "Président-fondateur : en charge de pages web et de publications pour l’association.",
+  "Travail sur la partie backend d’un projet de l’entreprise.",
+  "Maintenance des pages web de l’association, consultables en ligne.",
+  "Expérience en entreprise en tant que stagiaire développeur backend.",
+  "Construction d’appels API vers les fournisseurs (PHP, cURL, Postman, Bruno).",
+  "Normalisation des appels API des fournisseurs pour les rendre compatibles avec l’API de l’entreprise.",
+  "Maintenance des pages web de l’association.",
+  "Extraction, auprès des fournisseurs, des informations sur les produits vendus.",
+  "Publications au nom de l’association sur les réseaux sociaux."
+ ],
+ "en": [
+  "Development and maintenance of the association’s web pages; more than 270 visuals and posts (Instagram, Twitter/X, Facebook).",
+  "President and founder: in charge of web pages and posts for the association.",
+  "Work on the backend part of a company project.",
+  "Maintenance of the association’s web pages, available online.",
+  "Company experience as a backend developer intern.",
+  "Building API calls to suppliers (PHP, cURL, Postman, Bruno).",
+  "Normalising suppliers’ API calls to make them compatible with the company’s API.",
+  "Maintenance of the association’s web pages.",
+  "Retrieving information on the products sold from suppliers.",
+  "Posting on social media on behalf of the association."
+ ],
+ "es": [
+  "Desarrollo y mantenimiento de las páginas web de la asociación; más de 270 diseños y publicaciones (Instagram, Twitter/X, Facebook).",
+  "Presidente fundador: a cargo de páginas web y publicaciones de la asociación.",
+  "Trabajo en la parte backend de un proyecto de la empresa.",
+  "Mantenimiento de las páginas web de la asociación, accesibles en línea.",
+  "Experiencia en empresa como desarrollador backend en prácticas.",
+  "Construcción de llamadas API a los proveedores (PHP, cURL, Postman, Bruno).",
+  "Normalización de las llamadas API de los proveedores para hacerlas compatibles con la API de la empresa.",
+  "Mantenimiento de las páginas web de la asociación.",
+  "Obtención de información de los productos vendidos a través de los proveedores.",
+  "Publicaciones en redes sociales en nombre de la asociación."
+ ],
+ "de": [
+  "Entwicklung und Pflege der Webseiten des Vereins; über 270 Grafiken und Beiträge (Instagram, Twitter/X, Facebook).",
+  "Vorsitzender und Gründer: zuständig für Webseiten und Beiträge des Vereins.",
+  "Arbeit am Backend-Teil eines Firmenprojekts.",
+  "Pflege der online verfügbaren Webseiten des Vereins.",
+  "Praxiserfahrung als Praktikant in der Backend-Entwicklung.",
+  "Erstellung von API-Aufrufen an Lieferanten (PHP, cURL, Postman, Bruno).",
+  "Vereinheitlichung der Lieferanten-API-Aufrufe für die Kompatibilität mit der Firmen-API.",
+  "Pflege der Webseiten des Vereins.",
+  "Abruf von Informationen zu den verkauften Produkten bei den Lieferanten.",
+  "Beiträge in sozialen Netzwerken im Namen des Vereins."
+ ],
+ "pt": [
+  "Desenvolvimento e manutenção das páginas web da associação; mais de 270 artes e publicações (Instagram, Twitter/X, Facebook).",
+  "Presidente-fundador: responsável por páginas web e publicações da associação.",
+  "Trabalho na parte backend de um projeto da empresa.",
+  "Manutenção das páginas web da associação, disponíveis on-line.",
+  "Experiência em empresa como estagiário de desenvolvimento backend.",
+  "Construção de chamadas de API aos fornecedores (PHP, cURL, Postman, Bruno).",
+  "Padronização das chamadas de API dos fornecedores para torná-las compatíveis com a API da empresa.",
+  "Manutenção das páginas web da associação.",
+  "Obtenção, junto aos fornecedores, de informações sobre os produtos vendidos.",
+  "Publicações nas redes sociais em nome da associação."
+ ],
+ "it": [
+  "Sviluppo e manutenzione delle pagine web dell’associazione; oltre 270 grafiche e pubblicazioni (Instagram, Twitter/X, Facebook).",
+  "Presidente fondatore: responsabile di pagine web e pubblicazioni dell’associazione.",
+  "Lavoro sulla parte backend di un progetto aziendale.",
+  "Manutenzione delle pagine web dell’associazione, consultabili online.",
+  "Esperienza in azienda come stagista sviluppatore backend.",
+  "Creazione di chiamate API verso i fornitori (PHP, cURL, Postman, Bruno).",
+  "Normalizzazione delle chiamate API dei fornitori per renderle compatibili con l’API aziendale.",
+  "Manutenzione delle pagine web dell’associazione.",
+  "Recupero dai fornitori delle informazioni sui prodotti venduti.",
+  "Pubblicazioni sui social a nome dell’associazione."
+ ],
+ "nl": [
+  "Ontwikkeling en onderhoud van de webpagina’s van de vereniging; meer dan 270 visuals en posts (Instagram, Twitter/X, Facebook).",
+  "Voorzitter en oprichter: verantwoordelijk voor webpagina’s en posts van de vereniging.",
+  "Werk aan de backend van een bedrijfsproject.",
+  "Onderhoud van de online beschikbare webpagina’s van de vereniging.",
+  "Bedrijfservaring als stagiair backendontwikkelaar.",
+  "API-aanroepen naar leveranciers bouwen (PHP, cURL, Postman, Bruno).",
+  "API-aanroepen van leveranciers normaliseren voor compatibiliteit met de API van het bedrijf.",
+  "Onderhoud van de webpagina’s van de vereniging.",
+  "Productinformatie over de verkochte artikelen bij leveranciers ophalen.",
+  "Posts op sociale media namens de vereniging."
+ ],
+ "zh": [
+  "协会网页的开发与维护；超过 270 个视觉素材和帖子（Instagram、Twitter/X、Facebook）。",
+  "会长兼创始人：负责协会的网页和帖子。",
+  "参与公司一个项目的后端部分。",
+  "维护协会可在线访问的网页。",
+  "以后端开发实习生身份获得企业经验。",
+  "编写对供应商的 API 调用（PHP、cURL、Postman、Bruno）。",
+  "标准化供应商 API 调用，使其与公司 API 兼容。",
+  "维护协会网页。",
+  "从供应商处提取所售产品的信息。",
+  "代表协会在社交媒体发布内容。"
+ ],
+ "ja": [
+  "団体のWebページの開発と保守。270点以上のビジュアルと投稿（Instagram、Twitter/X、Facebook）。",
+  "代表・創設者として団体のWebページと投稿を担当。",
+  "会社のプロジェクトのバックエンド部分を担当。",
+  "オンラインで公開している団体のWebページを保守。",
+  "バックエンド開発インターンとしての企業経験。",
+  "仕入先へのAPI呼び出しを構築（PHP、cURL、Postman、Bruno）。",
+  "仕入先のAPI呼び出しを自社APIと互換になるよう正規化。",
+  "団体のWebページの保守。",
+  "販売製品の情報を仕入先から取得。",
+  "団体としてSNSに投稿。"
+ ],
+ "ru": [
+  "Разработка и поддержка веб-страниц ассоциации; более 270 визуалов и публикаций (Instagram, Twitter/X, Facebook).",
+  "Президент и основатель: отвечаю за веб-страницы и публикации ассоциации.",
+  "Работа над бэкендом проекта компании.",
+  "Поддержка веб-страниц ассоциации, доступных в интернете.",
+  "Опыт работы в компании стажёром-бэкенд-разработчиком.",
+  "Создание API-запросов к поставщикам (PHP, cURL, Postman, Bruno).",
+  "Унификация API-запросов поставщиков для совместимости с API компании.",
+  "Поддержка веб-страниц ассоциации.",
+  "Получение от поставщиков информации о продаваемых товарах.",
+  "Публикации в соцсетях от имени ассоциации."
+ ],
+ "hi": [
+  "संस्था के वेब पेजों का विकास और रखरखाव; 270 से अधिक ग्राफ़िक्स और पोस्ट (Instagram, Twitter/X, Facebook)।",
+  "अध्यक्ष व संस्थापक: संस्था के वेब पेज और पोस्ट की ज़िम्मेदारी।",
+  "कंपनी के एक प्रोजेक्ट के बैकएंड भाग पर काम।",
+  "संस्था के ऑनलाइन उपलब्ध वेब पेजों का रखरखाव।",
+  "बैकएंड डेवलपर इंटर्न के रूप में कंपनी का अनुभव।",
+  "आपूर्तिकर्ताओं के लिए API कॉल बनाना (PHP, cURL, Postman, Bruno)।",
+  "आपूर्तिकर्ताओं के API कॉल को कंपनी के API के अनुकूल मानकीकृत करना।",
+  "संस्था के वेब पेजों का रखरखाव।",
+  "आपूर्तिकर्ताओं से बेचे जाने वाले उत्पादों की जानकारी निकालना।",
+  "संस्था की ओर से सोशल मीडिया पर पोस्ट।"
+ ],
+ "ko": [
+  "단체 웹페이지 개발 및 유지보수, 270개 이상의 비주얼과 게시물 (Instagram, Twitter/X, Facebook).",
+  "회장 겸 설립자: 단체의 웹페이지와 게시물 담당.",
+  "회사 프로젝트의 백엔드 부분 작업.",
+  "온라인에 공개된 단체 웹페이지 유지보수.",
+  "백엔드 개발 인턴으로 쌓은 기업 경험.",
+  "공급업체 대상 API 호출 구축 (PHP, cURL, Postman, Bruno).",
+  "공급업체 API 호출을 회사 API와 호환되도록 표준화.",
+  "단체 웹페이지 유지보수.",
+  "공급업체에서 판매 제품 정보 추출.",
+  "단체 이름으로 소셜 미디어 게시."
+ ]
 };
 
 function renderTHM(){
   const T = THM_TEXT[getLang()] || THM_TEXT.fr;
-  const LEVEL = { i:'Info', e:'Easy', m:'Medium', h:'Hard', x:'Insane' };
+  const LV = THM_LEVELS[getLang()] || THM_LEVELS.fr;
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
   const root = document.getElementById('thm-root');
   root.innerHTML = '';
@@ -98,7 +249,8 @@ function renderTHM(){
   THM_BADGES.forEach((name, i) => {
     const card = badges.appendChild(el('div', 'lang-card thm-badge'));
     card.innerHTML = badgeSVG(i * 30);
-    card.appendChild(el('span', '', name));
+    card.appendChild(el('span', '', thmName(name)));
+    card.title = name;
   });
 
   const rooms = section(T.ui[2] + ' (' + total + ')');
@@ -108,7 +260,16 @@ function renderTHM(){
     const card = rooms.appendChild(el('details', 'route-sign thm-card'));
     card.appendChild(el('summary', '', title + ' (' + list.length + ')'));
     card.appendChild(el('div', '', desc));
-    chips(card, list.map(r => { const [n, l, m] = r.split('~'); return n + ' · ' + LEVEL[l] + ' · ' + m + ' min'; }));
+    const grid = card.appendChild(el('ul', 'thm-rooms'));
+    list.forEach(r => {
+      const [n, l, m] = r.split('~');
+      const li = grid.appendChild(el('li'));
+      li.title = n; // titre original, pour retrouver la salle sur TryHackMe
+      li.appendChild(el('span', 'thm-name', thmName(n)));
+      const meta = li.appendChild(el('span', 'thm-meta'));
+      meta.appendChild(el('span', 'thm-level lv-' + l, LV['iemhx'.indexOf(l)]));
+      meta.appendChild(el('span', '', m + ' ' + LV[5]));
+    });
   });
 
   const comps = section(T.ui[3], true);
@@ -119,10 +280,20 @@ function renderTHM(){
       const card = comps.appendChild(el('div', 'route-sign thm-card'));
       card.appendChild(el('h3', '', T.skills[k++]));
       const linked = THM_THEMES.map((t, i) => [t, i]).filter(([t]) => t[0].includes(id));
-      if (!linked.length) card.appendChild(el('div', '', T.ui[4]));
-      else chips(card, linked.map(([t, i]) => T.themes[i].split('|')[0] + ' (' + t[1].length + ')'));
+      const proofs = THM_PROOFS[id] || [];
+      if (!linked.length && !proofs.length) card.appendChild(el('div', '', T.ui[4]));
+      if (linked.length) chips(card, linked.map(([t, i]) => 'TryHackMe : ' + T.themes[i].split('|')[0] + ' (' + t[1].length + ')'));
+      proofs.forEach(n => {
+        const stage = THM_STAGE.includes(n);
+        const line = card.appendChild(el('div', 'thm-proof'));
+        const a = line.appendChild(el('a', 'tag', stage ? t('nav.internship') + ' — IP Développement' : "Nao'Hed"));
+        a.href = stage ? 'stage.html' : 'https://naohed.fr/';
+        if (!stage) { a.target = '_blank'; a.rel = 'noopener'; }
+        line.appendChild(el('span', '', (THM_PROOF_TEXT[getLang()] || THM_PROOF_TEXT.fr)[n]));
+      });
     });
   });
+  decorateLinks();
 }
 onReady(() => {
   renderTHM();
