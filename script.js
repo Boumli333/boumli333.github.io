@@ -38,7 +38,7 @@ const PROFILE_LANGUAGES = {
   ],
   pt: [
     { name: "Inglês", level: "Avançado" },
-    { name: "Alemão", level: "Intermédio" },
+    { name: "Alemão", level: "Intermediário" },
     { name: "Bretão", level: "Iniciante" },
   ],
   it: [
@@ -117,7 +117,7 @@ const PROJECTS = [
     en: { name: "Football Manager", desc: "A football club management game inspired by Football Manager.", tags: ["Python"] },
     es: { name: "Football Manager", desc: "Juego de gestión de un club de fútbol inspirado en Football Manager.", tags: ["Python"] },
     de: { name: "Football Manager", desc: "Fußball-Managerspiel, inspiriert von Football Manager.", tags: ["Python"] },
-    pt: { name: "Football Manager", desc: "Jogo de gestão de um clube de futebol inspirado em Football Manager.", tags: ["Python"] },
+    pt: { name: "Football Manager", desc: "Jogo de gerenciamento de um clube de futebol inspirado em Football Manager.", tags: ["Python"] },
     it: { name: "Football Manager", desc: "Gioco gestionale di una squadra di calcio ispirato a Football Manager.", tags: ["Python"] },
     nl: { name: "Football Manager", desc: "Voetbalmanagementspel geïnspireerd op Football Manager.", tags: ["Python"] },
     zh: { name: "Football Manager", desc: "受 Football Manager 启发的足球俱乐部经营游戏。", tags: ["Python"] },
@@ -132,7 +132,7 @@ const PROJECTS = [
     en: { name: "FUT Card Generator", desc: "A web page that generates your own FIFA Ultimate Team card.", tags: ["HTML", "JS"] },
     es: { name: "Generador de cartas FUT", desc: "Página web para generar tu propia carta de FIFA Ultimate Team.", tags: ["HTML", "JS"] },
     de: { name: "FUT-Kartengenerator", desc: "Webseite zum Erstellen der eigenen FIFA-Ultimate-Team-Karte.", tags: ["HTML", "JS"] },
-    pt: { name: "Gerador de cartas FUT", desc: "Página web para gerar a sua própria carta FIFA Ultimate Team.", tags: ["HTML", "JS"] },
+    pt: { name: "Gerador de cartas FUT", desc: "Página web para gerar sua própria carta FIFA Ultimate Team.", tags: ["HTML", "JS"] },
     it: { name: "Generatore di carte FUT", desc: "Pagina web per creare la propria carta FIFA Ultimate Team.", tags: ["HTML", "JS"] },
     nl: { name: "FUT-kaartgenerator", desc: "Webpagina om je eigen FIFA Ultimate Team-kaart te maken.", tags: ["HTML", "JS"] },
     zh: { name: "FUT 卡片生成器", desc: "可生成个人 FIFA Ultimate Team 卡片的网页。", tags: ["HTML", "JS"] },
@@ -147,7 +147,7 @@ const PROJECTS = [
     en: { name: "Craps Game", desc: "Implementation of the dice game Craps, with bet management.", tags: ["C#"] },
     es: { name: "Juego de Craps", desc: "Implementación del juego de dados Craps con gestión de apuestas.", tags: ["C#"] },
     de: { name: "Craps-Spiel", desc: "Umsetzung des Würfelspiels Craps mit Verwaltung der Einsätze.", tags: ["C#"] },
-    pt: { name: "Jogo de Craps", desc: "Implementação do jogo de dados Craps com gestão de apostas.", tags: ["C#"] },
+    pt: { name: "Jogo de Craps", desc: "Implementação do jogo de dados Craps com gerenciamento de apostas.", tags: ["C#"] },
     it: { name: "Gioco del Craps", desc: "Implementazione del gioco di dadi Craps con gestione delle puntate.", tags: ["C#"] },
     nl: { name: "Craps-spel", desc: "Implementatie van het dobbelspel Craps met inzetbeheer.", tags: ["C#"] },
     zh: { name: "Craps 游戏", desc: "带下注管理的 Craps 骰子游戏实现。", tags: ["C#"] },
@@ -162,7 +162,7 @@ const PROJECTS = [
     en: { name: "Cycling Race Manager", desc: "A website to manage a cycling race (riders, stages, standings).", tags: ["HTML", "PHP", "CSS"] },
     es: { name: "Gestión de carrera ciclista", desc: "Web para gestionar una carrera ciclista (corredores, etapas, clasificaciones).", tags: ["HTML", "PHP", "CSS"] },
     de: { name: "Radrennen-Verwaltung", desc: "Website zur Verwaltung eines Radrennens (Fahrer, Etappen, Wertungen).", tags: ["HTML", "PHP", "CSS"] },
-    pt: { name: "Gestão de corrida de ciclismo", desc: "Site para gerir uma corrida de ciclismo (ciclistas, etapas, classificações).", tags: ["HTML", "PHP", "CSS"] },
+    pt: { name: "Gerenciador de corrida ciclística", desc: "Site para gerenciar uma corrida de ciclismo (ciclistas, etapas, classificações).", tags: ["HTML", "PHP", "CSS"] },
     it: { name: "Gestione corsa ciclistica", desc: "Sito per gestire una corsa ciclistica (corridori, tappe, classifiche).", tags: ["HTML", "PHP", "CSS"] },
     nl: { name: "Beheer wielerwedstrijd", desc: "Website om een wielerwedstrijd te beheren (renners, etappes, klassementen).", tags: ["HTML", "PHP", "CSS"] },
     zh: { name: "自行车赛管理", desc: "管理自行车比赛的网站（车手、赛段、排名）。", tags: ["HTML", "PHP", "CSS"] },
@@ -177,7 +177,7 @@ const PROJECTS = [
     en: { name: "Unity Game", desc: "A small game built in Unity as part of the BTS SIO program.", tags: ["Unity", "C#"] },
     es: { name: "Juego Unity", desc: "Pequeño juego desarrollado en Unity durante el BTS SIO.", tags: ["Unity", "C#"] },
     de: { name: "Unity-Spiel", desc: "Kleines Spiel, im Rahmen des BTS SIO mit Unity entwickelt.", tags: ["Unity", "C#"] },
-    pt: { name: "Jogo Unity", desc: "Pequeno jogo desenvolvido em Unity no âmbito do BTS SIO.", tags: ["Unity", "C#"] },
+    pt: { name: "Jogo Unity", desc: "Pequeno jogo desenvolvido em Unity durante o BTS SIO.", tags: ["Unity", "C#"] },
     it: { name: "Gioco Unity", desc: "Piccolo gioco sviluppato in Unity nell’ambito del BTS SIO.", tags: ["Unity", "C#"] },
     nl: { name: "Unity-game", desc: "Kleine game, in Unity ontwikkeld tijdens de BTS SIO.", tags: ["Unity", "C#"] },
     zh: { name: "Unity 游戏", desc: "BTS SIO 学习期间用 Unity 开发的小游戏。", tags: ["Unity", "C#"] },
@@ -213,7 +213,7 @@ const CERTIFICATIONS = [
     en: { name: "TryHackMe", desc: "85 rooms completed and 12,534 points so far: here is my profile!", tags: ["Cybersecurity"] },
     es: { name: "TryHackMe", desc: "85 salas completadas y 12 534 puntos hasta ahora: ¡este es mi perfil!", tags: ["Ciberseguridad"] },
     de: { name: "TryHackMe", desc: "Bisher 85 Räume abgeschlossen und 12.534 Punkte: hier ist mein Profil!", tags: ["Cybersicherheit"] },
-    pt: { name: "TryHackMe", desc: "85 salas concluídas e 12 534 pontos até agora: este é o meu perfil!", tags: ["Cibersegurança"] },
+    pt: { name: "TryHackMe", desc: "85 salas concluídas e 12.534 pontos até agora: este é o meu perfil!", tags: ["Cibersegurança"] },
     it: { name: "TryHackMe", desc: "85 stanze completate e 12.534 punti finora: ecco il mio profilo!", tags: ["Cybersicurezza"] },
     nl: { name: "TryHackMe", desc: "Tot nu toe 85 rooms voltooid en 12.534 punten: dit is mijn profiel!", tags: ["Cybersecurity"] },
     zh: { name: "TryHackMe", desc: "目前已完成 85 个房间，获得 12534 分：这是我的主页！", tags: ["网络安全"] },
@@ -228,7 +228,7 @@ const CERTIFICATIONS = [
     en: { name: "My Career Plan", desc: "A presentation of my career plan, with the certifications taken during the 1st year of BTS SIO SLAM.", tags: ["To be completed"] },
     es: { name: "Mi proyecto profesional", desc: "Presentación de mi proyecto profesional con las certificaciones obtenidas en el 1er año de BTS SIO SLAM.", tags: ["Por completar"] },
     de: { name: "Mein Berufsprojekt", desc: "Präsentation meines Berufsprojekts mit den Zertifizierungen aus dem 1. Jahr des BTS SIO SLAM.", tags: ["Noch offen"] },
-    pt: { name: "O meu projeto profissional", desc: "Apresentação do meu projeto profissional com as certificações realizadas no 1.º ano do BTS SIO SLAM.", tags: ["A completar"] },
+    pt: { name: "Meu projeto profissional", desc: "Apresentação do meu projeto profissional com as certificações obtidas no 1.º ano do BTS SIO SLAM.", tags: ["A preencher"] },
     it: { name: "Il mio progetto professionale", desc: "Presentazione del mio progetto professionale con le certificazioni sostenute nel 1º anno di BTS SIO SLAM.", tags: ["Da completare"] },
     nl: { name: "Mijn loopbaanplan", desc: "Presentatie van mijn loopbaanplan met de certificeringen uit het 1e jaar van BTS SIO SLAM.", tags: ["Aan te vullen"] },
     zh: { name: "我的职业规划", desc: "介绍我的职业规划以及 BTS SIO SLAM 一年级考取的认证。", tags: ["待补充"] },
@@ -834,7 +834,7 @@ const TRANSLATIONS = {
   pt: {
     "nav.home": "INÍCIO",
     "nav.profile": "PERFIL",
-    "nav.pokedex": "COMPETÊNCIAS",
+    "nav.pokedex": "HABILIDADES",
     "nav.education": "FORMAÇÃO",
     "nav.experience": "EXPERIÊNCIA",
     "nav.internship": "ESTÁGIO",
@@ -846,7 +846,7 @@ const TRANSLATIONS = {
     "nav.close": "FECHAR",
     "status.home": "INÍCIO",
     "status.profile": "PERFIL",
-    "status.pokedex": "COMPETÊNCIAS",
+    "status.pokedex": "HABILIDADES",
     "status.education": "FORMAÇÃO",
     "status.experience": "EXPERIÊNCIA",
     "status.internship": "ESTÁGIO",
@@ -856,55 +856,55 @@ const TRANSLATIONS = {
     "status.contact": "CONTATO",
     "footer.tagline": "Portfólio de Lucas Debruyne — tema Pokémon Esmeralda",
     "home.dialog.who": "LUCAS:",
-    "home.intro": "Estudante de BTS SIO SLAM, à procura de uma formação em alternância em desenvolvimento de software a partir de setembro de 2027.",
+    "home.intro": "Estudante de BTS SIO SLAM, em busca de uma vaga de aprendiz (estudo e trabalho) em desenvolvimento de software a partir de setembro de 2027.",
     "home.trainercard.title": "RESUMO",
-    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Procuro alternância a partir de setembro de 2027",
+    "home.trainercard.body": "BTS SIO SLAM — Lycée Carcouet, Nantes<br>Busco vaga de aprendiz a partir de setembro de 2027",
     "home.badge.python": "Python",
     "home.badge.web": "Web",
     "home.badge.unity": "Unity",
     "home.badge.music": "Música",
     "home.badge.football": "Futebol",
     "home.quick.profile.label": "PERFIL",
-    "home.quick.pokedex.label": "COMPETÊNCIAS",
+    "home.quick.pokedex.label": "HABILIDADES",
     "home.quick.education.label": "FORMAÇÃO",
     "home.quick.projects.label": "PROJETOS",
     "home.quick.cv.label": "CV",
     "home.quick.contact.label": "CONTATO",
     "home.quick.certs.label": "CERTIFICADOS",
     "home.quick.profile.desc": "Quem sou, em resumo",
-    "home.quick.pokedex.desc": "Competências e idiomas",
-    "home.quick.education.desc": "O meu percurso escolar",
-    "home.quick.projects.desc": "Os meus trabalhos técnicos",
+    "home.quick.pokedex.desc": "Habilidades e idiomas",
+    "home.quick.education.desc": "Minha trajetória escolar",
+    "home.quick.projects.desc": "Meus trabalhos técnicos",
     "home.quick.certs.desc": "Todos os meus certificados",
-    "home.quick.cv.desc": "Baixar o PDF",
-    "home.quick.contact.desc": "Os meus contatos",
+    "home.quick.cv.desc": "Baixar PDF",
+    "home.quick.contact.desc": "Meus contatos",
     "about.section.title": "SOBRE MIM",
     "about.dialog.who": "SOBRE MIM:",
-    "about.intro": "Estudante do 1.º ano do BTS SIO, especialidade SLAM (Soluções de Software e Aplicações Empresariais), no Lycée Carcouet, em Nantes. Procuro uma formação em alternância em desenvolvimento de software a partir de setembro de 2027.",
+    "about.intro": "Estudante do 1.º ano do BTS SIO, especialidade SLAM (Soluções de Software e Aplicações Empresariais), no Lycée Carcouet, em Nantes. Busco uma vaga de aprendiz (estudo e trabalho) em desenvolvimento de software a partir de setembro de 2027.",
     "about.badge.foot": "FUTEBOL",
     "about.badge.code": "CÓDIGO",
     "about.badge.music": "MÚSICA",
     "about.badge.design": "DESIGN",
-    "skills.title.tech": "COMPETÊNCIAS TÉCNICAS",
+    "skills.title.tech": "HABILIDADES TÉCNICAS",
     "skills.title.languages": "IDIOMAS",
-    "education.section.title": "PERCURSO — EDUCAÇÃO",
+    "education.section.title": "TRAJETÓRIA — EDUCAÇÃO",
     "education.bts.date": "SET. 2025 — JUNHO 2027",
     "education.bts.title": "BTS SIO SLAM — Lycée Carcouet, Nantes",
     "education.bts.list": `
-        <li>Desenvolvimento de aplicações web e móveis (HTML, CSS, JavaScript, PHP, Python…)</li>
-        <li>Concepção e manutenção de bases de dados (MySQL, SQL Server)</li>
-        <li>Análise das necessidades dos utilizadores e redação de documentos técnicos</li>
-        <li>Aprendizagem do framework web Bootstrap</li>
+        <li>Desenvolvimento de aplicações web e mobile (HTML, CSS, JavaScript, PHP, Python…)</li>
+        <li>Concepção e manutenção de bancos de dados (MySQL, SQL Server)</li>
+        <li>Análise das necessidades dos usuários e redação de documentos técnicos</li>
+        <li>Aprendizado do framework web Bootstrap</li>
         <li>Implementação, teste e implantação de aplicações empresariais</li>
-        <li>Projetos: jogo em Unity, jogo de dados Craps em C#, site de gestão de uma corrida de ciclismo (HTML/PHP/CSS)</li>
+        <li>Projetos: jogo em Unity, jogo de dados Craps em C#, site de gerenciamento de uma corrida de ciclismo (HTML/PHP/CSS)</li>
       `,
     "education.bac.date": "SET. 2022 — JULHO 2025",
-    "education.bac.title": "Bac geral francês — Lycée Caroline Aigle, Nort-sur-Erdre",
+    "education.bac.title": "Ensino médio geral francês (Bac) — Lycée Caroline Aigle, Nort-sur-Erdre",
     "education.bac.list": `
-        <li>Bases sólidas em algoritmia e programação (principalmente Python)</li>
+        <li>Base sólida em algoritmos e programação (principalmente Python)</li>
         <li>Concepção de programas: funções, estruturas de dados, recursividade</li>
-        <li>Compreensão das arquiteturas informáticas (redes, sistemas, bases de dados)</li>
-        <li>Raciocínio matemático, lógica, estatística e modelação</li>
+        <li>Compreensão das arquiteturas de computadores (redes, sistemas, bancos de dados)</li>
+        <li>Raciocínio matemático, lógica, estatística e modelagem</li>
         <li>Projetos: otimizador de trajetos no metrô de Paris (algoritmo de Dijkstra), jogo tipo «Football Manager» em Python, gerador de cartas FIFA Ultimate Team (HTML/JS)</li>
       `,
     "experience.section.title": "VOLUNTARIADO",
@@ -916,36 +916,36 @@ const TRANSLATIONS = {
       `,
     "stage.company.title": "A EMPRESA — IP DÉVELOPPEMENT",
     "stage.company.text": `
-      <p>IP Développement é a empresa onde fiz o meu estágio.</p>
+      <p>IP Développement é a empresa onde fiz meu estágio.</p>
       <ul class="stage-facts">
-        <li><b>Setor</b>: Venda de equipamento informático de rede</li>
-        <li><b>Localização</b>: 1 agência em Nantes (Treillières), 1 agência em Béziers</li>
+        <li><b>Setor</b>: Venda de equipamentos de rede e informática</li>
+        <li><b>Localização</b>: 1 unidade em Nantes (Treillières), 1 unidade em Béziers</li>
         <li><b>Número de funcionários</b>: 2</li>
         <li><b>Projeto em que trabalhamos</b>:</li>
       </ul>
       `,
     "stage.work.title": "O QUE FIZ",
     "stage.work.text": `
-      <p>Durante o estágio, trabalhei na parte Backend (a que está a amarelo no esquema). Concretamente, normalizei as chamadas API dos fornecedores para as tornar compatíveis com a nossa API e construí as chamadas API aos fornecedores para extrair as informações dos produtos que vendemos através deles.</p>
+      <p>Durante o estágio, trabalhei na parte Backend (a parte em amarelo no diagrama). Concretamente, padronizei as chamadas de API dos fornecedores para torná-las compatíveis com a nossa API e construí as chamadas de API aos fornecedores para extrair as informações dos produtos que vendemos através deles.</p>
       <p class="stage-techs"><b>Tecnologias utilizadas</b>: <span class="tag">Postman</span> <span class="tag">Bruno</span> <span class="tag">PHP</span> <span class="tag">CURL</span></p>
       `,
     "stage.photo.hint": "Adicione uma foto aqui",
     "experience.internship.date": "[Datas do estágio]",
     "experience.internship.title": "Estagiário de Desenvolvimento Backend — IP Développement",
     "experience.internship.list": `
-        <li>Normalização das chamadas API dos fornecedores para as tornar compatíveis com a nossa API</li>
-        <li>Construção das chamadas API aos fornecedores para extrair informações dos produtos vendidos</li>
+        <li>Padronização das chamadas de API dos fornecedores para torná-las compatíveis com a nossa API</li>
+        <li>Construção das chamadas de API aos fornecedores para extrair informações dos produtos vendidos</li>
         <li>Tecnologias: Postman, Bruno, PHP, CURL</li>
       `,
     "experience.internship.link": "Ver detalhes do estágio →",
     "projects.hero.title": "PROJETOS",
-    "projects.section.title": "PROJETOS DE INFORMÁTICA",
-    "projects.btn.party": "COMPETÊNCIAS",
+    "projects.section.title": "PROJETOS DE TI",
+    "projects.btn.party": "HABILIDADES",
     "projects.btn.close": "VOLTAR",
     "projects.empty.hint": "Clique num projeto<br>na caixa →",
     "projects.count.suffix": "PROJETOS",
     "projects.link.pending": "LINK EM BREVE",
-    "projects.link.view": "VER O PROJETO",
+    "projects.link.view": "VER PROJETO",
     "projects.data.label": "DETALHES DO PROJETO",
     "projects.filter.all": "TODOS",
     "certs.section.title": "MEUS CERTIFICADOS",
@@ -953,13 +953,13 @@ const TRANSLATIONS = {
     "certs.count.suffix": "CERTIFICADOS",
     "certs.data.label": "DETALHES",
     "certs.link.pending": "LINK EM BREVE",
-    "certs.link.view": "VER O CERTIFICADO",
-    "cv.section.title": "CURRICULUM VITAE",
-    "cv.intro": "Encontre todo o meu percurso, competências e contatos no meu CV.",
-    "cv.download.button": "BAIXAR O CV",
+    "certs.link.view": "VER CERTIFICADO",
+    "cv.section.title": "CURRÍCULO",
+    "cv.intro": "Confira toda a minha trajetória, habilidades e contatos no meu currículo.",
+    "cv.download.button": "BAIXAR CURRÍCULO",
     "cv.item.formation.label": "FORMAÇÃO",
     "cv.item.formation.value": "BTS SIO SLAM — Nantes",
-    "cv.item.skills.label": "COMPETÊNCIAS",
+    "cv.item.skills.label": "HABILIDADES",
     "cv.item.skills.value": "Python, C#, Web, Unity…",
     "cv.item.languages.label": "IDIOMAS",
     "cv.item.languages.value": "Inglês, alemão, bretão",
