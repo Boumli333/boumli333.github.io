@@ -7,9 +7,12 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="home">
 <div class="scanlines"></div>
 <div class="gba-frame">
 
@@ -40,9 +43,9 @@
     <ul>
       <li><a href="index.html"><span data-i18n="nav.home">ACCUEIL</span></a></li>
       <li><a href="about.html"><span data-i18n="nav.profile">PROFIL</span></a></li>
-      <li><a href="skills.html"><span data-i18n="nav.pokedex">COMPÉTENCES</span></a></li>
+      <li><a href="skills.html"><span data-i18n="nav.skills">COMPÉTENCES</span></a></li>
       <li><a href="education.html"><span data-i18n="nav.education">FORMATION</span></a></li>
-      <li><a href="experience.html"><span data-i18n="nav.experience">EXPéRIENCE</span></a></li>
+      <li><a href="experience.html"><span data-i18n="nav.experience">EXPÉRIENCE</span></a></li>
       <li><a href="stage.html"><span data-i18n="nav.internship">STAGE</span></a></li>
       <li><a href="projects.html"><span data-i18n="nav.projects">PROJETS</span></a></li>
       <li><a href="certifications.html"><span data-i18n="nav.certifications">CERTIFICATIONS</span></a></li>
@@ -80,7 +83,7 @@
         <rect x="122" y="76" width="10" height="2" fill="#7a4f2d"/>
         <rect x="122" y="84" width="10" height="2" fill="#7a4f2d"/>
         <rect x="122" y="92" width="10" height="2" fill="#7a4f2d"/>
-        <!-- bâtiment (style "centre" générique, sans logo) -->
+        <!-- bâtiment -->
         <rect x="190" y="58" width="90" height="46" fill="#f2eee2"/>
         <rect x="184" y="40" width="102" height="20" fill="#b5433c"/>
         <rect x="184" y="40" width="102" height="6" fill="#8f2f29"/>
@@ -103,7 +106,7 @@
       </svg>
       </div>
       <div class="hero-inner">
-        <svg class="trainer-sprite" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+        <svg class="hero-sprite" viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
           <rect x="6" y="1" width="4" height="3" fill="#f3c9a0"/>
           <rect x="5" y="0" width="6" height="2" fill="#e0e0e0"/>
           <rect x="5" y="4" width="6" height="5" fill="#3a6ea5"/>
@@ -123,8 +126,8 @@
 
     <section>
       <div class="section-inner">
-        <h2 class="section-title" data-i18n="home.trainercard.title">APERÇU</h2>
-        <div class="trainer-card">
+        <h2 class="section-title" data-i18n="home.overview.title">APERÇU</h2>
+        <div class="profile-card">
           <div class="portrait">
             <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
               <rect x="6" y="1" width="4" height="3" fill="#f3c9a0"/>
@@ -138,7 +141,7 @@
           </div>
           <div>
             <h3>LUCAS DEBRUYNE</h3>
-            <div style="font-size:18px;" data-i18n-html="home.trainercard.body">BTS SIO SLAM — Lycée Carcouet, Nantes<br>Recherche alternance dès septembre 2027</div>
+            <div style="font-size:18px;" data-i18n-html="home.overview.body">BTS SIO SLAM — Lycée Carcouet, Nantes<br>Recherche alternance dès septembre 2027</div>
             <div class="badges">
               <div class="mini-badge pixel-icon icon-md" data-icon="monitor" data-i18n-title="home.badge.python" title="Python"></div>
               <div class="mini-badge pixel-icon icon-md" data-icon="globe" data-i18n-title="home.badge.web" title="Web"></div>
@@ -157,21 +160,21 @@
           </a>
           <a class="quick-card" href="skills.html">
             <div class="icon pixel-icon icon-lg" data-icon="gear"></div>
-            <b data-i18n="home.quick.pokedex.label">COMPÉTENCES</b>
-            <span data-i18n="home.quick.pokedex.desc">Compétences &amp; langues</span>
+            <b data-i18n="home.quick.skills.label">COMPÉTENCES</b>
+            <span data-i18n="home.quick.skills.desc">Compétences &amp; langues</span>
           </a>
           <a class="quick-card" href="education.html">
             <div class="icon pixel-icon icon-lg" data-icon="flag"></div>
             <b data-i18n="home.quick.education.label">FORMATION</b>
-            <span data-i18n="home.quick.education.desc">Formation &amp; itinéraire</span>
+            <span data-i18n="home.quick.education.desc">Mon parcours scolaire</span>
           </a>
           <a class="quick-card" href="projects.html">
             <div class="icon pixel-icon icon-lg" data-icon="box"></div>
             <b data-i18n="home.quick.projects.label">PROJETS</b>
-            <span data-i18n="home.quick.projects.desc">Toutes mes réalisations</span>
+            <span data-i18n="home.quick.projects.desc">Mes réalisations techniques</span>
           </a>
           <a class="quick-card" href="certifications.html">
-            <div class="icon pixel-icon icon-lg" data-icon="disk"></div>
+            <div class="icon pixel-icon icon-lg" data-icon="star"></div>
             <b data-i18n="home.quick.certs.label">CERTIFICATIONS</b>
             <span data-i18n="home.quick.certs.desc">Toutes mes certifications</span>
           </a>
@@ -181,9 +184,9 @@
             <span data-i18n="home.quick.cv.desc">Télécharger le PDF</span>
           </a>
           <a class="quick-card" href="contact.html">
-            <div class="icon pixel-icon icon-lg" data-icon="disk"></div>
+            <div class="icon pixel-icon icon-lg" data-icon="envelope"></div>
             <b data-i18n="home.quick.contact.label">CONTACT</b>
-            <span data-i18n="home.quick.contact.desc">Écran de sauvegarde</span>
+            <span data-i18n="home.quick.contact.desc">Mes coordonnées</span>
           </a>
         </div>
       </div>

@@ -250,7 +250,7 @@ const TRANSLATIONS = {
     "nav.profile": "PROFIL",
     "nav.pokedex": "COMPÉTENCES",
     "nav.education": "FORMATION",
-    "nav.experience": "EXPéRIENCE",
+    "nav.experience": "EXPÉRIENCE",
     "nav.projects": "PROJETS",
     "nav.cv": "CV",
     "nav.contact": "CONTACT",
@@ -266,7 +266,7 @@ const TRANSLATIONS = {
     "status.cv": "CV",
     "status.contact": "CONTACT",
 
-    "footer.tagline": "Portfolio de Lucas Debruyne — thème Pokémon Émeraude",
+    "footer.tagline": "Lucas Debruyne — Portfolio",
 
     "home.dialog.who": "LUCAS :",
     "home.intro": "Étudiant en BTS SIO SLAM, à la recherche d'une alternance en développement informatique dès septembre 2027.",
@@ -2025,14 +2025,14 @@ const ICONS = {
   ],
   ball: [ // football / sport
     "..######..",
-    ".########.",
-    "##########",
-    "##########",
-    "##########",
-    "##########",
-    "##########",
-    "##########",
-    ".########.",
+    ".###..###.",
+    "####..####",
+    "#..####..#",
+    "#.#.##.#.#",
+    "#.#.##.#.#",
+    "#..####..#",
+    "####..####",
+    ".###..###.",
     "..######..",
   ],
   star: [ // badge / expérience
@@ -2443,7 +2443,23 @@ function renderSkills(){
     });
   }
 }
-
+// Pictogramme pixel original pour chaque projet (la teinte change d'un projet à l'autre)
+function projectIconSVG(hue){
+  const body = `hsl(${hue}, 55%, 60%)`;
+  const dark = `hsl(${hue}, 55%, 35%)`;
+  return `
+  <svg viewBox="0 0 16 16" xmlns="http://www.w3.org/2000/svg" shape-rendering="crispEdges">
+    <rect x="4" y="10" width="2" height="2" fill="${dark}"/>
+    <rect x="10" y="10" width="2" height="2" fill="${dark}"/>
+    <rect x="5" y="4" width="6" height="7" fill="${body}"/>
+    <rect x="4" y="5" width="1" height="4" fill="${body}"/>
+    <rect x="11" y="5" width="1" height="4" fill="${body}"/>
+    <rect x="4" y="2" width="2" height="3" fill="${dark}"/>
+    <rect x="10" y="2" width="2" height="3" fill="${dark}"/>
+    <rect x="6" y="7" width="1" height="1" fill="#20202a"/>
+    <rect x="9" y="7" width="1" height="1" fill="#20202a"/>
+  </svg>`;
+}
 // Original, simple pixel-critter icon (not based on any existing character design)
 function critterSVG(hue){
   const body = `hsl(${hue}, 55%, 60%)`;

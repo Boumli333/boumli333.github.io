@@ -7,9 +7,12 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
+<body data-page="skills">
 <div class="scanlines"></div>
 <div class="gba-frame">
 
@@ -22,7 +25,7 @@
       </button>
     </div>
     <div class="status-right">
-      <span data-i18n="status.pokedex">COMPÉTENCES</span>
+      <span data-i18n="status.skills">COMPÉTENCES</span>
       <div class="lang-switch">
         <button class="lang-btn" id="lang-btn" type="button" aria-haspopup="true" aria-expanded="false">
           <span class="pixel-icon icon-sm" data-icon="globe"></span>
@@ -40,9 +43,9 @@
     <ul>
       <li><a href="index.html"><span data-i18n="nav.home">ACCUEIL</span></a></li>
       <li><a href="about.html"><span data-i18n="nav.profile">PROFIL</span></a></li>
-      <li><a href="skills.html"><span data-i18n="nav.pokedex">COMPÉTENCES</span></a></li>
+      <li><a href="skills.html"><span data-i18n="nav.skills">COMPÉTENCES</span></a></li>
       <li><a href="education.html"><span data-i18n="nav.education">FORMATION</span></a></li>
-      <li><a href="experience.html"><span data-i18n="nav.experience">EXPéRIENCE</span></a></li>
+      <li><a href="experience.html"><span data-i18n="nav.experience">EXPÉRIENCE</span></a></li>
       <li><a href="stage.html"><span data-i18n="nav.internship">STAGE</span></a></li>
       <li><a href="projects.html"><span data-i18n="nav.projects">PROJETS</span></a></li>
       <li><a href="certifications.html"><span data-i18n="nav.certifications">CERTIFICATIONS</span></a></li>
@@ -58,15 +61,15 @@
       <div class="hero-cloud" style="width:90px;height:28px;top:18px;left:60%;"></div>
       <div class="hero-grass-pattern"></div>
       <div class="hero-inner">
-        <h1 class="hero-title" data-i18n="nav.pokedex">COMPÉTENCES</h1>
+        <h1 class="hero-title" data-i18n="nav.skills">COMPÉTENCES</h1>
       </div>
     </div>
 
     <section>
       <div class="section-inner">
         <h2 class="section-title" data-i18n="skills.title.tech">COMPÉTENCES TECHNIQUES</h2>
-        <div class="pokedex">
-          <div class="pokedex-screen">
+        <div class="skills-panel">
+          <div class="skills-screen">
             <div id="skills-list"></div>
           </div>
         </div>
