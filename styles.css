@@ -32,6 +32,7 @@
   --c-certs: #b5de4a;
   --c-cv: #f2677d;
   --c-contact: #7f9bff;
+  --c-thm: #88cc14;
 
   /* textures (voir /textures) */
   --grain-paper: url(textures/grain-paper.png);
@@ -152,6 +153,15 @@ body[data-page="contact"] {
   --ground: #2f6f70;
 }
 
+body[data-page="tryhackme"] {
+  --accent: var(--c-thm);
+  --sky-1: #1f3f4a;
+  --sky-2: #2a5e5e;
+  --sky-3: #3b7f6e;
+  --sky-4: #5ea581;
+  --ground: #2f6f55;
+}
+
 /* lien -> couleur de la page visée (menu, cartes d'accueil, boutons précédent/suivant) */
 .ingame-menu a[href^="index"],
 .quick-card[href^="index"],
@@ -205,6 +215,10 @@ body[data-page="contact"] {
 .quick-card[href^="cv"],
 .page-nav a[href^="cv"] {
   --c: var(--c-cv);
+}
+
+.ingame-menu a[href^="tryhackme"] {
+  --c: var(--c-thm);
 }
 
 .ingame-menu a[href^="contact"],
@@ -662,12 +676,14 @@ img {
 }
 
 body[data-page="projects"] .page-hero::before,
-body[data-page="contact"] .page-hero::before {
+body[data-page="contact"] .page-hero::before,
+body[data-page="tryhackme"] .page-hero::before {
   filter: brightness(.6) saturate(.85);
 }
 
 body[data-page="projects"] .page-hero::after,
-body[data-page="contact"] .page-hero::after {
+body[data-page="contact"] .page-hero::after,
+body[data-page="tryhackme"] .page-hero::after {
   /* ciel étoilé en fin de journée */
   content: "";
   position: absolute;
@@ -942,7 +958,8 @@ section.alt {
 }
 
 /* ---------- accueil : carte d'identité + raccourcis ---------- */
-.profile-card {
+.profile-card,
+.trainer-card {
   position: relative;
   background-color: var(--cream);
   background-image: var(--grain-paper);
@@ -955,7 +972,8 @@ section.alt {
   box-shadow: var(--bevel), var(--drop);
 }
 
-.profile-card::before {
+.profile-card::before,
+.trainer-card::before {
   /* bande multicolore en tête de carte */
   content: "";
   position: absolute;
@@ -969,12 +987,15 @@ section.alt {
 }
 
 @media (max-width:520px) {
-  .profile-card {
+
+  .profile-card,
+  .trainer-card {
     grid-template-columns: 1fr;
   }
 }
 
-.profile-card .portrait {
+.profile-card .portrait,
+.trainer-card .portrait {
   width: 100px;
   height: 100px;
   background-color: var(--route);
@@ -986,13 +1007,15 @@ section.alt {
   box-shadow: inset 0 0 0 3px rgba(255, 255, 255, .25);
 }
 
-.profile-card .portrait svg {
+.profile-card .portrait svg,
+.trainer-card .portrait svg {
   width: 70px;
   height: 70px;
   image-rendering: pixelated;
 }
 
-.profile-card h3 {
+.profile-card h3,
+.trainer-card h3 {
   margin: 0 0 8px;
   font-size: 15px;
 }
@@ -2151,4 +2174,223 @@ html:is(:lang(zh), :lang(ja), :lang(ko), :lang(hi)) :is(.status-bar, .menu-toggl
   .dialog-box .who, .cta-button) {
   font-family: var(--font-title);
   font-size: 12px;
+}
+
+/* =========================================================
+   7. PAGE TRYHACKME (détail de la certification)
+   Réutilise les composants existants ; ne définit que ce qui manque.
+   ========================================================= */
+body[data-page="tryhackme"] .section-inner>p {
+  margin: 0 0 22px;
+  font-size: 21px;
+  max-width: 70ch;
+}
+
+/* carte de dresseur */
+.trainer-card>div:last-child {
+  min-width: 0;
+}
+
+.trainer-card>div:last-child>div {
+  font-size: 20px;
+}
+
+.thm-cta {
+  margin-top: 14px;
+  font-size: 10px;
+  padding: 12px 16px;
+}
+
+/* badges : cartes compactes, icône à taille fixe */
+.thm-badges {
+  margin-top: 0;
+  grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+  gap: 12px;
+}
+
+.thm-badges .lang-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  padding: 12px 8px 10px;
+  border-left: 3px solid var(--border);
+  border-top: 10px solid var(--c, var(--accent));
+  text-align: center;
+  font-size: 17px;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.thm-badges .lang-card svg {
+  display: block;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  image-rendering: pixelated;
+}
+
+/* salles : panneaux dépliables */
+.thm-card {
+  margin-bottom: 16px;
+}
+
+.thm-card:last-child {
+  margin-bottom: 0;
+}
+
+.thm-card summary {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.thm-card summary::-webkit-details-marker {
+  display: none;
+}
+
+.thm-card summary::before {
+  content: "▶";
+  flex: none;
+  font-size: 12px;
+  color: var(--accent-ink);
+}
+
+.thm-card[open] summary::before {
+  content: "▼";
+}
+
+.thm-card summary:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+}
+
+.thm-card summary h3 {
+  margin: 0;
+  min-width: 0;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.thm-card>div {
+  margin-top: 10px;
+}
+
+.thm-card .item-list {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.thm-card .item-row.thm-room {
+  --c: var(--accent);
+  flex-direction: column;
+  align-items: stretch;
+  gap: 6px;
+  min-width: 0;
+  padding: 10px 12px;
+}
+
+.thm-name {
+  font-size: 19px;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.thm-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* niveaux : même vocabulaire de couleurs que le reste du site */
+.tag[class*="lv-"] {
+  color: var(--ink);
+  border: 2px solid var(--ink);
+  padding: 2px 5px;
+}
+
+.tag.lv-i {
+  background: var(--c-education);
+}
+
+.tag.lv-e {
+  background: var(--c-skills);
+}
+
+.tag.lv-m {
+  background: var(--c-experience);
+}
+
+.tag.lv-h {
+  background: var(--c-cv);
+}
+
+.tag.lv-x {
+  background: var(--c-projects);
+}
+
+/* compétences : sentier de la page Formation */
+.thm-block {
+  margin: 34px 0 16px;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--accent);
+  text-shadow: 2px 2px 0 rgba(0, 0, 0, .35);
+  overflow-wrap: anywhere;
+}
+
+.section-inner>h2+.thm-block {
+  margin-top: 0;
+}
+
+.thm-block+.route-path .route-stop {
+  margin-bottom: 22px;
+}
+
+.thm-block+.route-path .route-stop:last-child {
+  margin-bottom: 0;
+}
+
+.thm-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0 0 10px;
+}
+
+.thm-chips .tag {
+  min-width: 0;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.thm-proofs {
+  list-style: square;
+}
+
+.thm-proofs a {
+  color: var(--accent-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.thm-proofs a:hover {
+  background: rgba(44, 36, 56, .08);
+}
+
+@media (max-width:480px) {
+  .thm-card .item-list {
+    grid-template-columns: 1fr;
+  }
+
+  .thm-badges {
+    grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  }
 }
