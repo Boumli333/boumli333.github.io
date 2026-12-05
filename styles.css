@@ -766,8 +766,8 @@ body[data-page="tryhackme"] .page-hero::after {
 }
 
 .hero-sprite {
-  width: 64px;
-  height: 64px;
+  width: 72px;
+  height: 72px;
   margin-bottom: 14px;
   image-rendering: pixelated;
   filter: drop-shadow(3px 3px 0 rgba(0, 0, 0, .35));
@@ -1009,8 +1009,8 @@ section.alt {
 
 .profile-card .portrait svg,
 .trainer-card .portrait svg {
-  width: 70px;
-  height: 70px;
+  width: 72px;
+  height: 72px;
   image-rendering: pixelated;
 }
 
@@ -1682,8 +1682,8 @@ section.alt .exp-card {
 }
 
 .vault-preview .proj-icon {
-  width: 56px;
-  height: 56px;
+  width: 60px;
+  height: 60px;
   margin-bottom: 8px;
 }
 
@@ -2226,8 +2226,8 @@ body[data-page="tryhackme"] .section-inner>p {
 .thm-badges .lang-card svg {
   display: block;
   flex: none;
-  width: 44px;
-  height: 44px;
+  width: 40px;
+  height: 40px;
   image-rendering: pixelated;
 }
 
