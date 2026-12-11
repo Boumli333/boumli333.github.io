@@ -1,7 +1,7 @@
 // Page OpenClassrooms. Réutilise script.js (getLang, t, onReady, badgeSVG, decorateLinks)
 // et tryhackme-v3.js (THM_TEXT, THM_SKILLS, THM_LEVELS : blocs et compétences du BTS SIO, déjà traduits).
 
-// Cours suivis (même ordre que OC_TXT). level : 1 = Facile, 2 = Moyenne. ch : chapitres (fr / en), facultatif.
+// Cours suivis (même ordre que OC_TXT). level : 1 = Facile, 2 = Moyenne. ch : chapitres (12 langues), facultatif.
 const OC_COURSES = [
   { url: "https://openclassrooms.edu/fr/courses/1603881-creez-votre-site-web-avec-html5-et-css3", hours: 15, level: 1,
     ch: {
@@ -17,11 +17,81 @@ const OC_COURSES = [
         ["Structure your page", "Discover the box model", "Lay out your page with Flexbox", "Discover the basics of CSS Grids", "Explore other layout techniques"],
         ["Add tables", "Create forms", "Finalize a form and add a submit button", "Use responsive design with Media Queries", "Go further"],
       ],
+      es: [
+        ["Comprende la diferencia entre HTML y CSS", "Crea tu primera página web en HTML", "Organiza tu texto", "Crea un hipervínculo en HTML", "Inserta imágenes"],
+        ["Integra el CSS en la página HTML", "Cambia la apariencia del texto", "Añade color y un fondo", "Crea bordes y sombras", "Crea apariencias dinámicas"],
+        ["Estructura tu página", "Descubre el modelo de caja", "Maqueta tu página con Flexbox", "Descubre los fundamentos de CSS Grid", "Explora otras técnicas de maquetación"],
+        ["Añade tablas", "Crea formularios", "Finaliza un formulario y añade un botón de envío", "Usa el diseño adaptable con Media Queries", "Ve más allá"],
+      ],
+      de: [
+        ["Den Unterschied zwischen HTML und CSS verstehen", "Deine erste Webseite in HTML erstellen", "Deinen Text gliedern", "Einen Hyperlink in HTML erstellen", "Bilder einfügen"],
+        ["CSS in die HTML-Seite einbinden", "Das Aussehen von Text ändern", "Farbe und Hintergrund hinzufügen", "Rahmen und Schatten erstellen", "Dynamische Darstellungen erstellen"],
+        ["Deine Seite strukturieren", "Das Box-Modell kennenlernen", "Deine Seite mit Flexbox gestalten", "Die Grundlagen von CSS Grid kennenlernen", "Weitere Layout-Techniken erkunden"],
+        ["Tabellen hinzufügen", "Formulare erstellen", "Ein Formular fertigstellen und eine Senden-Schaltfläche hinzufügen", "Responsive Design mit Media Queries nutzen", "Noch weiter gehen"],
+      ],
+      pt: [
+        ["Compreenda a diferença entre HTML e CSS", "Crie a sua primeira página web em HTML", "Organize o seu texto", "Crie um hiperlink em HTML", "Insira imagens"],
+        ["Integre o CSS na página HTML", "Altere a aparência do texto", "Adicione cor e um fundo", "Crie bordas e sombras", "Crie aparências dinâmicas"],
+        ["Estruture a sua página", "Descubra o modelo de caixas", "Faça o layout da sua página com Flexbox", "Descubra os fundamentos do CSS Grid", "Explore outras técnicas de layout"],
+        ["Adicione tabelas", "Crie formulários", "Finalize um formulário e adicione um botão de envio", "Use o design responsivo com Media Queries", "Vá mais longe"],
+      ],
+      it: [
+        ["Comprendi la differenza tra HTML e CSS", "Crea la tua prima pagina web in HTML", "Organizza il tuo testo", "Crea un collegamento ipertestuale in HTML", "Inserisci immagini"],
+        ["Integra il CSS nella pagina HTML", "Cambia l’aspetto del testo", "Aggiungi colore e uno sfondo", "Crea bordi e ombre", "Crea aspetti dinamici"],
+        ["Struttura la tua pagina", "Scopri il box model", "Imposta il layout con Flexbox", "Scopri le basi di CSS Grid", "Esplora altre tecniche di layout"],
+        ["Aggiungi tabelle", "Crea moduli", "Finalizza un modulo e aggiungi un pulsante di invio", "Usa il responsive design con le Media Queries", "Vai oltre"],
+      ],
+      nl: [
+        ["Begrijp het verschil tussen HTML en CSS", "Maak je eerste webpagina in HTML", "Organiseer je tekst", "Maak een hyperlink in HTML", "Voeg afbeeldingen in"],
+        ["Voeg CSS toe aan de HTML-pagina", "Verander het uiterlijk van tekst", "Voeg kleur en een achtergrond toe", "Maak randen en schaduwen", "Maak dynamische weergaven"],
+        ["Structureer je pagina", "Ontdek het boxmodel", "Maak je opmaak met Flexbox", "Ontdek de basis van CSS Grid", "Verken andere opmaaktechnieken"],
+        ["Voeg tabellen toe", "Maak formulieren", "Werk een formulier af en voeg een verzendknop toe", "Gebruik responsive design met Media Queries", "Ga verder"],
+      ],
+      zh: [
+        ["理解 HTML 与 CSS 的区别", "用 HTML 创建你的第一个网页", "组织你的文本", "用 HTML 创建超链接", "插入图片"],
+        ["将 CSS 集成到 HTML 页面中", "改变文本的外观", "添加颜色和背景", "创建边框和阴影", "创建动态效果"],
+        ["构建页面结构", "了解盒模型", "用 Flexbox 进行页面布局", "了解 CSS Grid 的基础", "探索其他布局技术"],
+        ["添加表格", "创建表单", "完成表单并添加提交按钮", "通过 Media Queries 实现响应式设计", "更进一步"],
+      ],
+      ja: [
+        ["HTMLとCSSの違いを理解する", "HTMLで最初のウェブページを作る", "テキストを整理する", "HTMLでハイパーリンクを作る", "画像を挿入する"],
+        ["CSSをHTMLページに組み込む", "テキストの見た目を変える", "色と背景を追加する", "枠線と影を作る", "動的な見た目を作る"],
+        ["ページを構造化する", "ボックスモデルを知る", "Flexboxでページをレイアウトする", "CSS Gridの基本を知る", "その他のレイアウト手法を探る"],
+        ["表を追加する", "フォームを作る", "フォームを仕上げて送信ボタンを追加する", "メディアクエリでレスポンシブデザインを使う", "さらに先へ進む"],
+      ],
+      ru: [
+        ["Поймите разницу между HTML и CSS", "Создайте свою первую веб-страницу на HTML", "Организуйте текст", "Создайте гиперссылку в HTML", "Вставьте изображения"],
+        ["Подключите CSS к HTML-странице", "Измените внешний вид текста", "Добавьте цвет и фон", "Создайте границы и тени", "Создайте динамические эффекты"],
+        ["Структурируйте страницу", "Познакомьтесь с блочной моделью", "Выполните вёрстку с помощью Flexbox", "Познакомьтесь с основами CSS Grid", "Изучите другие приёмы вёрстки"],
+        ["Добавьте таблицы", "Создайте формы", "Доработайте форму и добавьте кнопку отправки", "Используйте адаптивный дизайн с Media Queries", "Идите дальше"],
+      ],
+      hi: [
+        ["HTML और CSS के बीच का अंतर समझें", "HTML में अपना पहला वेब पेज बनाएँ", "अपने टेक्स्ट को व्यवस्थित करें", "HTML में हाइपरलिंक बनाएँ", "चित्र जोड़ें"],
+        ["CSS को HTML पेज में जोड़ें", "टेक्स्ट का रूप बदलें", "रंग और पृष्ठभूमि जोड़ें", "बॉर्डर और छाया बनाएँ", "गतिशील रूप बनाएँ"],
+        ["अपने पेज को संरचित करें", "बॉक्स मॉडल को जानें", "Flexbox से अपना लेआउट बनाएँ", "CSS Grid की बुनियादी बातें जानें", "लेआउट की अन्य तकनीकें खोजें"],
+        ["तालिकाएँ जोड़ें", "फ़ॉर्म बनाएँ", "फ़ॉर्म पूरा करें और सबमिट बटन जोड़ें", "Media Queries से रेस्पॉन्सिव डिज़ाइन अपनाएँ", "और आगे बढ़ें"],
+      ],
+      ko: [
+        ["HTML과 CSS의 차이 이해하기", "HTML로 첫 웹 페이지 만들기", "텍스트 구성하기", "HTML로 하이퍼링크 만들기", "이미지 삽입하기"],
+        ["CSS를 HTML 페이지에 적용하기", "텍스트 모양 바꾸기", "색상과 배경 추가하기", "테두리와 그림자 만들기", "동적인 모양 만들기"],
+        ["페이지 구조 잡기", "박스 모델 알아보기", "Flexbox로 페이지 레이아웃하기", "CSS Grid 기초 알아보기", "다른 레이아웃 기법 살펴보기"],
+        ["표 추가하기", "양식 만들기", "양식을 마무리하고 전송 버튼 추가하기", "미디어 쿼리로 반응형 디자인 사용하기", "더 나아가기"],
+      ],
     } },
   { url: "https://openclassrooms.edu/fr/courses/4087076-testez-fonctionnellement-votre-application-php-symfony", hours: 6, level: 2,
     ch: {
       fr: [["Découvrez le principe d’un test fonctionnel", "Implémentez vos premiers tests fonctionnels", "Interagissez avec votre application lors des tests", "Testez votre application avec d’autres librairies"]],
       en: [["Discover the principle of a functional test", "Implement your first functional tests", "Interact with your application during tests", "Test your application with other libraries"]],
+      es: [["Descubre el principio de una prueba funcional", "Implementa tus primeras pruebas funcionales", "Interactúa con tu aplicación durante las pruebas", "Prueba tu aplicación con otras bibliotecas"]],
+      de: [["Das Prinzip eines Funktionstests kennenlernen", "Deine ersten Funktionstests umsetzen", "Während der Tests mit deiner Anwendung interagieren", "Deine Anwendung mit weiteren Bibliotheken testen"]],
+      pt: [["Descubra o princípio de um teste funcional", "Implemente os seus primeiros testes funcionais", "Interaja com a sua aplicação durante os testes", "Teste a sua aplicação com outras bibliotecas"]],
+      it: [["Scopri il principio di un test funzionale", "Implementa i tuoi primi test funzionali", "Interagisci con la tua applicazione durante i test", "Testa la tua applicazione con altre librerie"]],
+      nl: [["Ontdek het principe van een functionele test", "Voer je eerste functionele tests uit", "Interacteer met je applicatie tijdens de tests", "Test je applicatie met andere bibliotheken"]],
+      zh: [["了解功能测试的原理", "实现你的第一批功能测试", "在测试中与应用交互", "用其他库测试你的应用"]],
+      ja: [["機能テストの原理を知る", "最初の機能テストを実装する", "テスト中にアプリケーションを操作する", "他のライブラリでアプリケーションをテストする"]],
+      ru: [["Узнайте принцип функционального теста", "Реализуйте первые функциональные тесты", "Взаимодействуйте с приложением во время тестов", "Тестируйте приложение с помощью других библиотек"]],
+      hi: [["फ़ंक्शनल टेस्ट का सिद्धांत जानें", "अपने पहले फ़ंक्शनल टेस्ट लागू करें", "टेस्ट के दौरान अपने एप्लिकेशन से इंटरैक्ट करें", "अन्य लाइब्रेरी से अपने एप्लिकेशन को टेस्ट करें"]],
+      ko: [["기능 테스트의 원리 알아보기", "첫 기능 테스트 구현하기", "테스트 중 애플리케이션과 상호작용하기", "다른 라이브러리로 애플리케이션 테스트하기"]],
     } },
   { url: "https://openclassrooms.edu/fr/courses/7818671-requetez-une-base-de-donnees-avec-sql", hours: 12, level: 2 },
   { url: "https://openclassrooms.edu/fr/courses/6836021-exercez-votre-esprit-critique", hours: 6, level: 1 },
@@ -392,7 +462,7 @@ function renderOC(){
   const T = THM_TEXT[lang] || THM_TEXT.fr;
   const LV = THM_LEVELS[lang] || THM_LEVELS.fr;
   const S = OC_SISR[lang] || OC_SISR.fr;
-  const key = lang === 'fr' ? 'fr' : 'en';
+  const chKey = (c) => (c.ch && c.ch[lang]) ? lang : 'en'; // chapitres : langue courante, sinon anglais
   const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; };
   const partLabel = (n) => (lang === 'zh' ? U[5] + ' ' + n + ' 部分' : U[5] + ' ' + n);
   // "titre § objectifs § parties" -> objet
@@ -437,7 +507,7 @@ function renderOC(){
     L.parts.forEach((p, pi) => {
       const ph = card.appendChild(el('h4', 'oc-part', partLabel(pi + 1) + ' — ' + p));
       ph.title = F.parts[pi];
-      const chs = c.ch && c.ch[key] && c.ch[key][pi];
+      const chs = c.ch && c.ch[chKey(c)] && c.ch[chKey(c)][pi];
       if (!chs) return;
       const grid = card.appendChild(el('ul', 'item-list'));
       chs.forEach((chTitle, k) => {
