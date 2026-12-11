@@ -33,6 +33,7 @@
   --c-cv: #f2677d;
   --c-contact: #7f9bff;
   --c-thm: #88cc14;
+  --c-oc: #ff8a65;
 
   /* textures (voir /textures) */
   --grain-paper: url(textures/grain-paper.png);
@@ -160,6 +161,15 @@ body[data-page="tryhackme"] {
   --sky-3: #3b7f6e;
   --sky-4: #5ea581;
   --ground: #2f6f55;
+}
+
+body[data-page="openclassrooms"] {
+  --accent: var(--c-oc);
+  --sky-1: #b8503a;
+  --sky-2: #d96f4e;
+  --sky-3: #ec9468;
+  --sky-4: #f7bd92;
+  --ground: #6fa860;
 }
 
 /* lien -> couleur de la page visée (menu, cartes d'accueil, boutons précédent/suivant) */
@@ -2170,7 +2180,7 @@ body:is(:lang(zh), :lang(ja), :lang(ko), :lang(hi)),
 html:is(:lang(zh), :lang(ja), :lang(ko), :lang(hi)) :is(.status-bar, .menu-toggle, .lang-btn, .ingame-menu a, .ingame-menu button, .page-nav, .quick-card b, .badge,
   .vault-topbar, .vault-btn, .vault-navigator, .vault-filter-btn, .tag, .stat-label, .lang-card b, .item-row b,
   .contact-item .label, .route-sign .date, .exp-text .date, .exp-more a, .vault-details h4,
-  .vault-details .proj-link, .vault-preview .proj-name, .vault-preview .proj-number, .stage-facts b, .stage-techs b,
+  .vault-details .proj-link, .oc-part, .vault-preview .proj-name, .vault-preview .proj-number, .stage-facts b, .stage-techs b,
   .dialog-box .who, .cta-button) {
   font-family: var(--font-title);
   font-size: 12px;
@@ -2180,7 +2190,8 @@ html:is(:lang(zh), :lang(ja), :lang(ko), :lang(hi)) :is(.status-bar, .menu-toggl
    7. PAGE TRYHACKME (détail de la certification)
    Réutilise les composants existants ; ne définit que ce qui manque.
    ========================================================= */
-body[data-page="tryhackme"] .section-inner>p {
+body[data-page="tryhackme"] .section-inner>p,
+body[data-page="openclassrooms"] .section-inner>p {
   margin: 0 0 22px;
   font-size: 21px;
   max-width: 70ch;
@@ -2393,4 +2404,29 @@ body[data-page="tryhackme"] .section-inner>p {
   .thm-badges {
     grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
   }
+}
+
+/* =========================================================
+   8. PAGE OPENCLASSROOMS (parties et chapitres des cours)
+   ========================================================= */
+.oc-part {
+  margin: 18px 0 0;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 10px;
+  line-height: 1.6;
+  color: var(--accent-ink);
+  overflow-wrap: anywhere;
+}
+
+.thm-card .thm-meta {
+  margin-top: 10px;
+}
+
+.thm-card .thm-cta {
+  margin-top: 12px;
+}
+
+.thm-card>ul:not(.item-list) {
+  margin: 8px 0 0;
+  padding-left: 20px;
 }
