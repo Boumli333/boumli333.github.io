@@ -2033,6 +2033,7 @@ const LANG_META = [
    ========================================================= */
 const THEMES = [
   { id: "jeu-retro", name: "Jeu rétro", colors: ["#1b1e3a", "#eab64d", "#4ba67a"] },
+  { id: "cyberpunk-2077", name: "Cyberpunk 2077", colors: ["#050504", "#fcee0a", "#00f0ff"], css: "themes/cyberpunk-2077.css" },
 ];
 const DEFAULT_THEME = "jeu-retro";
 
