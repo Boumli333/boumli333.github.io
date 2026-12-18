@@ -2022,10 +2022,11 @@ const LANG_META = [
    THÈMES
    Un thème = une entrée dans THEMES. Au choix :
    - changement léger (couleurs) : un bloc html[data-theme="<id>"] { … } dans styles.css (section 9)
-   - changement radical (polices, mise en page, décor…) : un fichier CSS dédié,
-     indiqué par `css: "themes/<id>.css"`. Il est chargé après styles.css et
-     remplace le style du thème « jeu-retro » (celui de styles.css). L'attribut
-     data-theme="<id>" est posé sur <html> pour viser les éléments.
+   - changement radical (polices, mise en page, décor…) : une section dédiée dans
+     styles.css, dont tous les sélecteurs commencent par html[data-theme="<id>"].
+     L'attribut data-theme="<id>" est posé sur <html> pour viser les éléments.
+     (Un fichier séparé reste possible via `css: "themes/<id>.css"`, mais tout
+     est maintenant dans styles.css.)
    Champs : id (sans accent), name (affiché si pas de traduction),
    colors (3 pastilles du menu), css (facultatif).
    Traduction facultative : clé "theme.<id>" dans TRANSLATIONS.
@@ -2033,7 +2034,7 @@ const LANG_META = [
    ========================================================= */
 const THEMES = [
   { id: "jeu-retro", name: "Jeu rétro", colors: ["#1b1e3a", "#eab64d", "#4ba67a"] },
-  { id: "cyberpunk-2077", name: "Cyberpunk 2077", colors: ["#050504", "#fcee0a", "#00f0ff"], css: "themes/cyberpunk-2077.css" },
+  { id: "cyberpunk-2077", name: "Cyberpunk 2077", colors: ["#050504", "#fcee0a", "#00f0ff"] },
 ];
 const DEFAULT_THEME = "jeu-retro";
 

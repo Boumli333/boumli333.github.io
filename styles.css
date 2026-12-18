@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap');
+
 /* Polices : chargées par <link> dans chaque page (Press Start 2P + VT323) */
 
 /* =========================================================
@@ -2573,4 +2575,1214 @@ body[data-page="openclassrooms"] .section-inner>p {
   .theme-menu button {
     transition: none;
   }
+}
+
+/* =========================================================
+   10. THÈME CYBERPUNK 2077  (html[data-theme="cyberpunk-2077"])
+   ========================================================= */
+/* =========================================================
+   THÈME « CYBERPUNK 2077 » — jaune Arasaka sur noir
+   Chargé après styles.css (voir THEMES dans script.js).
+   Remplace le style « jeu-retro » : polices, décor, panneaux, effets.
+   Jaune = couleur du site ; cyan et rouge = touches de signal (glitch, alertes).
+   ========================================================= */
+
+/* ---------- 1. JETONS ---------- */
+html[data-theme="cyberpunk-2077"] {
+  --night: #050504;
+  --night-2: #0a0a06;
+  --night-3: #000;
+  --frame: #000;
+  --frame-edge: #fcee0a;
+  --cream: #0b0b07;
+  --cream-2: #26240a;
+  --ink: #e8e2a0;
+  --border: #6e6806;
+  --white: #f4f0c8;
+  --route: #fcee0a;
+  --route-dark: #b5a900;
+  --gold: #fcee0a;
+  --rose: #0d0d08;
+  --rose-deep: #ff003c;
+  --green: #fcee0a;
+
+  --c-home: #fcee0a;
+  --c-profile: #fcee0a;
+  --c-skills: #fcee0a;
+  --c-education: #fcee0a;
+  --c-experience: #fcee0a;
+  --c-stage: #fcee0a;
+  --c-projects: #fcee0a;
+  --c-certs: #fcee0a;
+  --c-cv: #fcee0a;
+  --c-contact: #fcee0a;
+  --c-thm: #fcee0a;
+  --c-oc: #fcee0a;
+
+  --cp-yellow: #fcee0a;
+  --cp-cyan: #00f0ff;
+  --cp-red: #ff003c;
+
+  --grain-paper: none;
+  --grain-night: none;
+  --stars: none;
+  --grass: none;
+  --diag: none;
+  --bevel: none;
+  --drop: none;
+
+  --font-title: 'Rajdhani', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+  --font-body: 'Share Tech Mono', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Hiragino Sans', monospace;
+
+  scrollbar-color: #fcee0a #000;
+}
+
+/* la couleur de page ne change plus : tout est jaune */
+html[data-theme="cyberpunk-2077"] body,
+html[data-theme="cyberpunk-2077"] body[data-page] {
+  --accent: #fcee0a;
+  --accent-ink: #fcee0a;
+  --sky-1: #050504;
+  --sky-2: #050504;
+  --sky-3: #0a0a06;
+  --sky-4: #0f0f08;
+  --ground: #000;
+}
+
+html[data-theme="cyberpunk-2077"] ::selection {
+  background: #fcee0a;
+  color: #000;
+}
+
+/* ---------- 2. BASE ---------- */
+html[data-theme="cyberpunk-2077"] body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  image-rendering: auto;
+  color: var(--white);
+  background-color: #030302;
+  background-image:
+    linear-gradient(rgba(252, 238, 10, .035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(252, 238, 10, .035) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+html[data-theme="cyberpunk-2077"] h1,
+html[data-theme="cyberpunk-2077"] h2,
+html[data-theme="cyberpunk-2077"] h3,
+html[data-theme="cyberpunk-2077"] h4,
+html[data-theme="cyberpunk-2077"] .pixel {
+  font-family: var(--font-title);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+/* tout ce qui était en police pixel passe en Rajdhani */
+html[data-theme="cyberpunk-2077"] .status-bar,
+html[data-theme="cyberpunk-2077"] .menu-toggle,
+html[data-theme="cyberpunk-2077"] .lang-btn,
+html[data-theme="cyberpunk-2077"] .theme-btn,
+html[data-theme="cyberpunk-2077"] .ingame-menu a,
+html[data-theme="cyberpunk-2077"] .ingame-menu button,
+html[data-theme="cyberpunk-2077"] .page-nav,
+html[data-theme="cyberpunk-2077"] .quick-card b,
+html[data-theme="cyberpunk-2077"] .badge,
+html[data-theme="cyberpunk-2077"] .vault-topbar,
+html[data-theme="cyberpunk-2077"] .vault-btn,
+html[data-theme="cyberpunk-2077"] .vault-navigator,
+html[data-theme="cyberpunk-2077"] .vault-filter-btn,
+html[data-theme="cyberpunk-2077"] .tag,
+html[data-theme="cyberpunk-2077"] .stat-label,
+html[data-theme="cyberpunk-2077"] .lang-card b,
+html[data-theme="cyberpunk-2077"] .item-row b,
+html[data-theme="cyberpunk-2077"] .contact-item .label,
+html[data-theme="cyberpunk-2077"] .route-sign .date,
+html[data-theme="cyberpunk-2077"] .exp-text .date,
+html[data-theme="cyberpunk-2077"] .exp-more a,
+html[data-theme="cyberpunk-2077"] .vault-details h4,
+html[data-theme="cyberpunk-2077"] .vault-details .proj-link,
+html[data-theme="cyberpunk-2077"] .oc-part,
+html[data-theme="cyberpunk-2077"] .vault-preview .proj-name,
+html[data-theme="cyberpunk-2077"] .vault-preview .proj-number,
+html[data-theme="cyberpunk-2077"] .stage-facts b,
+html[data-theme="cyberpunk-2077"] .stage-techs b,
+html[data-theme="cyberpunk-2077"] .dialog-box .who,
+html[data-theme="cyberpunk-2077"] .cta-button,
+html[data-theme="cyberpunk-2077"] .theme-menu .theme-menu-title,
+html[data-theme="cyberpunk-2077"] .lang-menu .lang-menu-title {
+  font-family: var(--font-title);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+}
+
+html[data-theme="cyberpunk-2077"] :focus-visible {
+  outline: 2px solid #00f0ff;
+  outline-offset: 2px;
+}
+
+/* les icônes pixel décoratives disparaissent : on garde le texte HUD
+   (les aperçus de projets et les badges, qui portent l'information, restent) */
+html[data-theme="cyberpunk-2077"] .pixel-icon:not(.proj-icon):not(.box-icon),
+html[data-theme="cyberpunk-2077"] .hero-sprite,
+html[data-theme="cyberpunk-2077"] .hero-scenery-wrap,
+html[data-theme="cyberpunk-2077"] .hero-cloud,
+html[data-theme="cyberpunk-2077"] .profile-card .portrait,
+html[data-theme="cyberpunk-2077"] .mini-badge,
+html[data-theme="cyberpunk-2077"] .badges {
+  display: none !important;
+}
+
+/* ---------- 3. CADRE DE L'ÉCRAN ---------- */
+html[data-theme="cyberpunk-2077"] .gba-frame {
+  border: 2px solid #fcee0a;
+  box-shadow: 0 0 0 4px #000, 0 0 0 5px rgba(252, 238, 10, .45), 0 0 40px rgba(252, 238, 10, .18), 0 24px 60px rgba(0, 0, 0, .8);
+}
+
+html[data-theme="cyberpunk-2077"] .scanlines {
+  opacity: .4;
+  background: repeating-linear-gradient(to bottom, rgba(0, 0, 0, .2) 0, rgba(0, 0, 0, .2) 1px, transparent 2px, transparent 4px);
+}
+
+html[data-theme="cyberpunk-2077"] .scanlines::after {
+  box-shadow: inset 0 0 160px rgba(0, 0, 0, .75);
+}
+
+/* ---------- 4. BARRE D'ÉTAT ---------- */
+html[data-theme="cyberpunk-2077"] .status-bar {
+  background-color: #000;
+  background-image: repeating-linear-gradient(-45deg, rgba(252, 238, 10, .06) 0 2px, transparent 2px 8px);
+  border-bottom: 2px solid #fcee0a;
+  color: #fcee0a;
+  font-size: 14px;
+  padding: 8px 14px;
+}
+
+html[data-theme="cyberpunk-2077"] .status-bar .brand {
+  letter-spacing: 3px;
+  font-size: 15px;
+}
+
+html[data-theme="cyberpunk-2077"] .status-bar .power-light {
+  width: 8px;
+  height: 8px;
+  background: #ff003c;
+  box-shadow: 0 0 8px #ff003c;
+}
+
+html[data-theme="cyberpunk-2077"] .status-right>span {
+  color: #fcee0a;
+  text-shadow: 0 0 8px rgba(252, 238, 10, .6);
+}
+
+html[data-theme="cyberpunk-2077"] .status-right>span::before {
+  content: "// ";
+  color: #00f0ff;
+}
+
+html[data-theme="cyberpunk-2077"] .lang-btn,
+html[data-theme="cyberpunk-2077"] .theme-btn,
+html[data-theme="cyberpunk-2077"] .menu-toggle {
+  background: #000;
+  color: #fcee0a;
+  border: 1px solid #fcee0a;
+  font-size: 13px;
+  padding: 6px 10px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%);
+}
+
+html[data-theme="cyberpunk-2077"] .menu-toggle::before {
+  content: "≡";
+  font-size: 18px;
+  line-height: 1;
+}
+
+html[data-theme="cyberpunk-2077"] .lang-btn:hover,
+html[data-theme="cyberpunk-2077"] .theme-btn:hover,
+html[data-theme="cyberpunk-2077"] .menu-toggle:hover {
+  background: #fcee0a;
+  color: #000;
+}
+
+html[data-theme="cyberpunk-2077"] .theme-btn .theme-swatch {
+  outline-color: rgba(252, 238, 10, .6);
+}
+
+html[data-theme="cyberpunk-2077"] .theme-btn:hover .theme-swatch {
+  outline-color: #000;
+}
+
+/* ---------- 5. MENUS (principal, langues, thèmes) ---------- */
+html[data-theme="cyberpunk-2077"] .ingame-menu,
+html[data-theme="cyberpunk-2077"] .lang-menu,
+html[data-theme="cyberpunk-2077"] .theme-menu {
+  background-color: #050503;
+  background-image: none;
+  border: 1px solid #fcee0a;
+  box-shadow: 0 0 0 1px #000, 0 0 28px rgba(252, 238, 10, .22), 0 12px 30px rgba(0, 0, 0, .8);
+  color: #e8e2a0;
+}
+
+html[data-theme="cyberpunk-2077"] .ingame-menu {
+  min-width: 230px;
+}
+
+html[data-theme="cyberpunk-2077"] .ingame-menu a,
+html[data-theme="cyberpunk-2077"] .ingame-menu button {
+  color: #e8e2a0;
+  font-size: 15px;
+  padding: 9px 30px 9px 24px;
+  letter-spacing: 2px;
+}
+
+html[data-theme="cyberpunk-2077"] .ingame-menu a::before,
+html[data-theme="cyberpunk-2077"] .ingame-menu button::before {
+  left: 8px;
+}
+
+html[data-theme="cyberpunk-2077"] .ingame-menu a::after {
+  width: 6px;
+  height: 6px;
+  margin-top: -3px;
+  right: 12px;
+  border: none;
+  background: #fcee0a;
+  box-shadow: 0 0 6px #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .ingame-menu a:hover,
+html[data-theme="cyberpunk-2077"] .ingame-menu a:focus-visible,
+html[data-theme="cyberpunk-2077"] .ingame-menu a.active,
+html[data-theme="cyberpunk-2077"] .ingame-menu button:hover,
+html[data-theme="cyberpunk-2077"] .ingame-menu button:focus-visible {
+  background: #fcee0a;
+  color: #000;
+}
+
+html[data-theme="cyberpunk-2077"] .ingame-menu a:hover::before,
+html[data-theme="cyberpunk-2077"] .ingame-menu a:focus-visible::before,
+html[data-theme="cyberpunk-2077"] .ingame-menu a.active::before,
+html[data-theme="cyberpunk-2077"] .ingame-menu button:hover::before,
+html[data-theme="cyberpunk-2077"] .ingame-menu button:focus-visible::before {
+  content: "▸";
+  color: #000;
+}
+
+html[data-theme="cyberpunk-2077"] .ingame-menu a:hover::after,
+html[data-theme="cyberpunk-2077"] .ingame-menu a.active::after {
+  background: #000;
+  box-shadow: none;
+}
+
+html[data-theme="cyberpunk-2077"] .ingame-menu .menu-close-item {
+  border-top: 1px dashed #6e6806;
+}
+
+html[data-theme="cyberpunk-2077"] .ingame-menu .menu-close-item button {
+  color: #ff003c;
+}
+
+html[data-theme="cyberpunk-2077"] .ingame-menu .menu-close-item button:hover,
+html[data-theme="cyberpunk-2077"] .ingame-menu .menu-close-item button:focus-visible {
+  background: #ff003c;
+  color: #000;
+}
+
+html[data-theme="cyberpunk-2077"] .lang-menu .lang-menu-title,
+html[data-theme="cyberpunk-2077"] .theme-menu .theme-menu-title {
+  background:
+    repeating-linear-gradient(-45deg, #fcee0a 0 6px, transparent 6px 12px) bottom/100% 4px no-repeat,
+    #000;
+  color: #fcee0a;
+  text-shadow: none;
+  font-size: 13px;
+  padding: 10px 8px 14px;
+  border-bottom: 1px solid #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .lang-menu button,
+html[data-theme="cyberpunk-2077"] .theme-menu button {
+  --lang-c: #fcee0a;
+  background: #0b0b07;
+  color: #e8e2a0;
+  border: 1px solid #3d3a05;
+  border-left: 3px solid #fcee0a;
+  font-family: var(--font-body);
+  font-size: 15px;
+  box-shadow: none;
+}
+
+html[data-theme="cyberpunk-2077"] .lang-menu button:hover,
+html[data-theme="cyberpunk-2077"] .lang-menu button:focus-visible,
+html[data-theme="cyberpunk-2077"] .theme-menu button:hover,
+html[data-theme="cyberpunk-2077"] .theme-menu button:focus-visible {
+  background: #fcee0a;
+  color: #000;
+  transform: translateX(-2px);
+}
+
+html[data-theme="cyberpunk-2077"] .lang-menu button:focus-visible,
+html[data-theme="cyberpunk-2077"] .theme-menu button:focus-visible {
+  outline: 2px solid #00f0ff;
+  outline-offset: 1px;
+}
+
+html[data-theme="cyberpunk-2077"] .lang-menu button.active,
+html[data-theme="cyberpunk-2077"] .theme-menu button.active {
+  background: rgba(252, 238, 10, .16);
+  border-color: #fcee0a;
+  color: #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .lang-menu button.active:hover,
+html[data-theme="cyberpunk-2077"] .theme-menu button.active:hover {
+  background: #fcee0a;
+  color: #000;
+}
+
+html[data-theme="cyberpunk-2077"] .lang-menu .flag {
+  border: 1px solid currentColor;
+  font-size: 11px;
+  justify-content: center;
+  padding: 0 2px;
+}
+
+html[data-theme="cyberpunk-2077"] .theme-menu button.active .theme-name::before,
+html[data-theme="cyberpunk-2077"] .lang-menu button.active .lang-name::before {
+  content: "▸ ";
+}
+
+/* ---------- 6. BANDEAU DE PAGE : skyline de Night City + grille néon ---------- */
+html[data-theme="cyberpunk-2077"] .page-hero {
+  --sky-h: 96px;
+  min-height: 190px;
+  background:
+    radial-gradient(ellipse 60% 55% at 72% 45%, rgba(252, 238, 10, .26), transparent 70%),
+    linear-gradient(to bottom, #020201 0, #0b0b04 45%, #000 45% 100%);
+  border-bottom: 2px solid #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .page-hero.tall {
+  --sky-h: 150px;
+  min-height: 400px;
+}
+
+html[data-theme="cyberpunk-2077"] body .page-hero::before {
+  /* skyline */
+  top: calc(45% - var(--sky-h));
+  height: var(--sky-h);
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='480' height='100' viewBox='0 0 480 100' shape-rendering='crispEdges'%3E%3Crect x='0' y='62' width='20' height='38' fill='%23070704'/%3E%3Cpath d='M0 62.5H20' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='24' y='44' width='20' height='56' fill='%23070704'/%3E%3Cpath d='M24 44.5H44' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='32' y='61' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='27' y='73' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='27' y='79' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='37' y='85' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='44' y='78' width='20' height='22' fill='%23070704'/%3E%3Cpath d='M44 78.5H64' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='68' y='78' width='20' height='22' fill='%23070704'/%3E%3Cpath d='M68 78.5H88' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='76' y='83' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='81' y='83' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='76' y='89' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='81' y='95' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='90' y='54' width='24' height='46' fill='%23070704'/%3E%3Cpath d='M90 54.5H114' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='103' y='59' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='108' y='59' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='98' y='65' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='103' y='65' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='98' y='83' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='98' y='89' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='108' y='89' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='93' y='95' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='116' y='54' width='24' height='46' fill='%23070704'/%3E%3Cpath d='M116 54.5H140' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='134' y='59' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='129' y='77' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='129' y='89' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Cpath d='M128 54V40' stroke='%23fcee0a' stroke-opacity='.6'/%3E%3Crect x='127' y='38' width='2' height='2' fill='%23ff003c'/%3E%3Crect x='140' y='28' width='16' height='72' fill='%23070704'/%3E%3Cpath d='M140 28.5H156' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='148' y='45' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='148' y='69' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='143' y='75' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='143' y='87' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='156' y='70' width='30' height='30' fill='%23070704'/%3E%3Cpath d='M156 70.5H186' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='164' y='81' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='186' y='54' width='12' height='46' fill='%23070704'/%3E%3Cpath d='M186 54.5H198' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='200' y='70' width='30' height='30' fill='%23070704'/%3E%3Cpath d='M200 70.5H230' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='203' y='75' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='208' y='81' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='218' y='87' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='208' y='93' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Cpath d='M215 70V56' stroke='%23fcee0a' stroke-opacity='.6'/%3E%3Crect x='214' y='54' width='2' height='2' fill='%23ff003c'/%3E%3Crect x='230' y='78' width='24' height='22' fill='%23070704'/%3E%3Cpath d='M230 78.5H254' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='238' y='83' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='254' y='78' width='20' height='22' fill='%23070704'/%3E%3Cpath d='M254 78.5H274' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='274' y='44' width='12' height='56' fill='%23070704'/%3E%3Cpath d='M274 44.5H286' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='282' y='55' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='286' y='78' width='24' height='22' fill='%23070704'/%3E%3Cpath d='M286 78.5H310' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='294' y='89' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='314' y='78' width='24' height='22' fill='%23070704'/%3E%3Cpath d='M314 78.5H338' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='327' y='83' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='332' y='83' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='342' y='36' width='36' height='64' fill='%23070704'/%3E%3Cpath d='M342 36.5H378' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='360' y='41' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='370' y='41' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='345' y='53' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='360' y='53' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='370' y='53' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='365' y='65' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='370' y='65' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='350' y='71' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='370' y='71' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='370' y='77' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='345' y='83' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='360' y='89' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='370' y='89' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='345' y='95' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='355' y='95' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='382' y='54' width='30' height='46' fill='%23070704'/%3E%3Cpath d='M382 54.5H412' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='395' y='65' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='405' y='71' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='390' y='89' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='400' y='89' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='390' y='95' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='412' y='78' width='24' height='22' fill='%23070704'/%3E%3Cpath d='M412 78.5H436' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='425' y='83' width='2' height='3' fill='%23fcee0a' fill-opacity='0.9'/%3E%3Crect x='425' y='89' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='430' y='89' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='436' y='70' width='16' height='30' fill='%23070704'/%3E%3Cpath d='M436 70.5H452' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='444' y='87' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='439' y='93' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='454' y='36' width='26' height='64' fill='%23070704'/%3E%3Cpath d='M454 36.5H480' stroke='%23fcee0a' stroke-opacity='.55' stroke-width='1'/%3E%3Crect x='462' y='41' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='467' y='41' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='462' y='47' width='2' height='3' fill='%23fcee0a' fill-opacity='0.7'/%3E%3Crect x='457' y='53' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='462' y='53' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='462' y='65' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='467' y='89' width='2' height='3' fill='%23fcee0a' fill-opacity='0.5'/%3E%3Crect x='250' y='6' width='3' height='22' fill='%23070704' stroke='%23fcee0a' stroke-opacity='.6' stroke-width='.6'/%3E%3Crect x='236' y='28' width='31' height='20' fill='%23070704' stroke='%23fcee0a' stroke-opacity='.6' stroke-width='.6'/%3E%3Crect x='228' y='48' width='47' height='52' fill='%23070704' stroke='%23fcee0a' stroke-opacity='.6' stroke-width='.6'/%3E%3Crect x='246' y='34' width='9' height='2' fill='%23fcee0a'/%3E%3Crect x='236' y='56' width='28' height='2' fill='%23fcee0a' fill-opacity='.8'/%3E%3Crect x='250' y='4' width='3' height='3' fill='%23ff003c'/%3E%3C/svg%3E") repeat-x left bottom / auto 100%;
+  filter: none;
+  z-index: 1;
+}
+
+html[data-theme="cyberpunk-2077"] body .page-hero::after {
+  /* ligne d'horizon */
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 45%;
+  height: 2px;
+  background: #fcee0a;
+  box-shadow: 0 0 14px 2px rgba(252, 238, 10, .7);
+  z-index: 1;
+}
+
+html[data-theme="cyberpunk-2077"] .hero-grass-pattern {
+  /* sol : grille néon en perspective */
+  top: 45%;
+  overflow: hidden;
+  background: linear-gradient(to bottom, rgba(252, 238, 10, .16), transparent 75%), #000;
+}
+
+html[data-theme="cyberpunk-2077"] .hero-grass-pattern::before {
+  content: "";
+  position: absolute;
+  left: -60%;
+  right: -60%;
+  top: 0;
+  height: 320%;
+  background-image:
+    linear-gradient(rgba(252, 238, 10, .6) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(252, 238, 10, .6) 1px, transparent 1px);
+  background-size: 44px 44px;
+  transform-origin: 50% 0;
+  transform: perspective(240px) rotateX(64deg);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0, transparent 70%);
+  mask-image: linear-gradient(to bottom, #000 0, transparent 70%);
+  animation: cp-grid 3s linear infinite;
+}
+
+@keyframes cp-grid {
+  to {
+    background-position: 0 44px, 0 0;
+  }
+}
+
+html[data-theme="cyberpunk-2077"] .hero-title {
+  font-size: 30px;
+  line-height: 1.1;
+  color: #000;
+  background: #fcee0a;
+  border: none;
+  padding: 10px 26px 9px 16px;
+  letter-spacing: 4px;
+  text-shadow: none;
+  box-shadow: none;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%);
+  position: relative;
+}
+
+html[data-theme="cyberpunk-2077"] .hero-title::after {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-left: 12px;
+  background: #ff003c;
+}
+
+html[data-theme="cyberpunk-2077"] .page-hero.tall .hero-title {
+  font-size: 40px;
+}
+
+html[data-theme="cyberpunk-2077"] .hero-title:hover {
+  animation: cp-glitch-box .35s steps(1) 1;
+}
+
+@keyframes cp-glitch-box {
+  0% {
+    box-shadow: none;
+    transform: translate(0);
+  }
+
+  20% {
+    box-shadow: 4px 0 0 #00f0ff, -4px 0 0 #ff003c;
+    transform: translate(-2px, 1px);
+  }
+
+  40% {
+    box-shadow: -4px 0 0 #00f0ff, 4px 0 0 #ff003c;
+    transform: translate(2px, -1px);
+  }
+
+  60% {
+    box-shadow: 2px 0 0 #00f0ff, -2px 0 0 #ff003c;
+    transform: translate(-1px, 0);
+  }
+
+  100% {
+    box-shadow: none;
+    transform: translate(0);
+  }
+}
+
+/* ---------- 7. PANNEAUX : fond noir, liseré jaune, coin coupé ---------- */
+html[data-theme="cyberpunk-2077"] .dialog-box,
+html[data-theme="cyberpunk-2077"] .profile-card,
+html[data-theme="cyberpunk-2077"] .trainer-card,
+html[data-theme="cyberpunk-2077"] .quick-card,
+html[data-theme="cyberpunk-2077"] .skills-panel,
+html[data-theme="cyberpunk-2077"] .skills-screen,
+html[data-theme="cyberpunk-2077"] .lang-card,
+html[data-theme="cyberpunk-2077"] .route-sign,
+html[data-theme="cyberpunk-2077"] .exp-card,
+html[data-theme="cyberpunk-2077"] .stage-text,
+html[data-theme="cyberpunk-2077"] .vault-frame,
+html[data-theme="cyberpunk-2077"] .vault-shell,
+html[data-theme="cyberpunk-2077"] .vault-details,
+html[data-theme="cyberpunk-2077"] .box-grid,
+html[data-theme="cyberpunk-2077"] .cv-panel,
+html[data-theme="cyberpunk-2077"] .item-row,
+html[data-theme="cyberpunk-2077"] .contact-panel,
+html[data-theme="cyberpunk-2077"] .contact-item,
+html[data-theme="cyberpunk-2077"] .thm-card {
+  background-color: #0b0b07;
+  background-image: linear-gradient(135deg, rgba(252, 238, 10, .06), transparent 45%);
+  color: #e8e2a0;
+  border: 1px solid #5a5505;
+  box-shadow: none;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 14px), calc(100% - 14px) 100%, 0 100%);
+}
+
+html[data-theme="cyberpunk-2077"] .dialog-box {
+  font-size: 17px;
+  max-width: 680px;
+  border-left: 4px solid #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .dialog-box .who {
+  font-size: 14px;
+  color: #00f0ff;
+}
+
+html[data-theme="cyberpunk-2077"] .dialog-box .who::before {
+  content: "> ";
+}
+
+html[data-theme="cyberpunk-2077"] .dialog-arrow {
+  border-top-color: #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] #typed-line::after {
+  content: "█";
+  color: #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .profile-card,
+html[data-theme="cyberpunk-2077"] .trainer-card {
+  grid-template-columns: 1fr;
+  border-top: 1px solid #5a5505;
+  padding: 26px 22px 22px;
+}
+
+html[data-theme="cyberpunk-2077"] .trainer-card {
+  grid-template-columns: 110px 1fr;
+}
+
+html[data-theme="cyberpunk-2077"] .profile-card::before,
+html[data-theme="cyberpunk-2077"] .trainer-card::before {
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 5px;
+  background: repeating-linear-gradient(-45deg, #fcee0a 0 8px, #000 8px 16px);
+}
+
+html[data-theme="cyberpunk-2077"] .profile-card h3,
+html[data-theme="cyberpunk-2077"] .trainer-card h3 {
+  font-size: 24px;
+  color: #fcee0a;
+  text-shadow: 0 0 10px rgba(252, 238, 10, .45);
+}
+
+html[data-theme="cyberpunk-2077"] .trainer-card .portrait {
+  background: #000;
+  border: 1px solid #fcee0a;
+  box-shadow: none;
+}
+
+html[data-theme="cyberpunk-2077"] .trainer-card .portrait svg,
+html[data-theme="cyberpunk-2077"] .box-slot svg,
+html[data-theme="cyberpunk-2077"] .vault-preview svg,
+html[data-theme="cyberpunk-2077"] .thm-badges .lang-card svg {
+  filter: grayscale(1) sepia(1) hue-rotate(10deg) saturate(6) brightness(1.08) contrast(1.05);
+}
+
+/* panneaux à liseré d'accent à gauche */
+html[data-theme="cyberpunk-2077"] .lang-card,
+html[data-theme="cyberpunk-2077"] .route-sign,
+html[data-theme="cyberpunk-2077"] .exp-card,
+html[data-theme="cyberpunk-2077"] .contact-item,
+html[data-theme="cyberpunk-2077"] .item-row {
+  border-left: 4px solid var(--c, #fcee0a);
+}
+
+/* panneaux à liseré d'accent en haut */
+html[data-theme="cyberpunk-2077"] .stage-text,
+html[data-theme="cyberpunk-2077"] .cv-panel,
+html[data-theme="cyberpunk-2077"] .quick-card {
+  border-top: 4px solid #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .quick-card {
+  padding: 16px 18px 20px;
+}
+
+html[data-theme="cyberpunk-2077"] .quick-card b {
+  font-size: 17px;
+  color: #fcee0a;
+  margin-bottom: 4px;
+}
+
+html[data-theme="cyberpunk-2077"] .quick-card b::before {
+  content: "// ";
+  color: #00f0ff;
+}
+
+html[data-theme="cyberpunk-2077"] .quick-card>span {
+  font-size: 15px;
+  color: #bdb878;
+}
+
+html[data-theme="cyberpunk-2077"] .quick-card:hover {
+  background-color: #fcee0a;
+  background-image: none;
+  transform: translateY(-3px);
+}
+
+html[data-theme="cyberpunk-2077"] .quick-card:hover b,
+html[data-theme="cyberpunk-2077"] .quick-card:hover>span {
+  color: #000;
+  animation: cp-glitch-text .35s steps(1) 1;
+}
+
+html[data-theme="cyberpunk-2077"] .quick-card:hover b::before {
+  color: #ff003c;
+}
+
+@keyframes cp-glitch-text {
+
+  0%,
+  100% {
+    text-shadow: none;
+  }
+
+  25% {
+    text-shadow: 2px 0 #00f0ff, -2px 0 #ff003c;
+  }
+
+  50% {
+    text-shadow: -2px 0 #00f0ff, 2px 0 #ff003c;
+  }
+
+  75% {
+    text-shadow: 1px 0 #00f0ff, -1px 0 #ff003c;
+  }
+}
+
+/* ---------- 8. SECTIONS ---------- */
+html[data-theme="cyberpunk-2077"] section {
+  background-color: #060604;
+  background-image: none;
+  border-bottom: 1px solid #3d3a05;
+}
+
+html[data-theme="cyberpunk-2077"] section::before {
+  height: 6px;
+  background: repeating-linear-gradient(-45deg, #fcee0a 0 8px, #000 8px 16px);
+}
+
+html[data-theme="cyberpunk-2077"] section.alt {
+  background-color: #090905;
+  background-image:
+    linear-gradient(rgba(252, 238, 10, .05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(252, 238, 10, .05) 1px, transparent 1px);
+  background-size: 28px 28px;
+}
+
+html[data-theme="cyberpunk-2077"] .section-title {
+  font-size: 24px;
+  color: #fcee0a;
+  letter-spacing: 4px;
+  text-shadow: 0 0 12px rgba(252, 238, 10, .45);
+}
+
+html[data-theme="cyberpunk-2077"] .section-title::before {
+  content: "//";
+  width: auto;
+  height: auto;
+  background: none;
+  box-shadow: none;
+  transform: none;
+  color: #00f0ff;
+  font-size: 24px;
+  text-shadow: 0 0 10px rgba(0, 240, 255, .6);
+}
+
+html[data-theme="cyberpunk-2077"] .section-title:hover {
+  animation: cp-glitch-text .35s steps(1) 1;
+}
+
+/* ---------- 9. BOUTONS PRÉCÉDENT / SUIVANT, CTA ---------- */
+html[data-theme="cyberpunk-2077"] .page-nav {
+  font-size: 15px;
+}
+
+html[data-theme="cyberpunk-2077"] .page-nav a {
+  background: #000;
+  color: #fcee0a;
+  border: 1px solid #fcee0a;
+  border-bottom: 4px solid #fcee0a;
+  padding: 12px 16px;
+  box-shadow: none;
+  letter-spacing: 2px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%);
+}
+
+html[data-theme="cyberpunk-2077"] .page-nav a:hover {
+  background: #fcee0a;
+  color: #000;
+  animation: cp-glitch-text .35s steps(1) 1;
+}
+
+html[data-theme="cyberpunk-2077"] .cta-button,
+html[data-theme="cyberpunk-2077"] .thm-cta {
+  background: #fcee0a;
+  color: #000;
+  border: none;
+  box-shadow: none;
+  font-size: 18px;
+  letter-spacing: 3px;
+  padding: 14px 26px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%);
+}
+
+html[data-theme="cyberpunk-2077"] .cta-button:hover,
+html[data-theme="cyberpunk-2077"] .thm-cta:hover {
+  background: #000;
+  color: #fcee0a;
+  outline: 1px solid #fcee0a;
+  outline-offset: -1px;
+  animation: cp-glitch-text .35s steps(1) 1;
+}
+
+/* ---------- 10. PROFIL ---------- */
+html[data-theme="cyberpunk-2077"] .badge {
+  background: transparent;
+  color: #fcee0a;
+  border: 1px solid #fcee0a;
+  box-shadow: none;
+  font-size: 14px;
+  letter-spacing: 3px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%);
+}
+
+/* ---------- 11. COMPÉTENCES : jauges HUD ---------- */
+html[data-theme="cyberpunk-2077"] .skills-panel {
+  background-color: #0b0b07;
+  padding: 18px;
+}
+
+html[data-theme="cyberpunk-2077"] .skills-screen {
+  background-color: #050503;
+  background-image:
+    linear-gradient(rgba(252, 238, 10, .06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(252, 238, 10, .06) 1px, transparent 1px);
+  background-size: 6px 6px;
+  border: 1px solid #fcee0a;
+  box-shadow: inset 0 0 30px rgba(252, 238, 10, .08);
+}
+
+html[data-theme="cyberpunk-2077"] .stat-label {
+  font-size: 15px;
+  letter-spacing: 2px;
+  color: #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .meter {
+  height: 14px;
+  background: #000;
+  border: 1px solid #fcee0a;
+  box-shadow: none;
+}
+
+html[data-theme="cyberpunk-2077"] .meter-fill {
+  background: #fcee0a !important;
+  box-shadow: 0 0 10px rgba(252, 238, 10, .7);
+}
+
+html[data-theme="cyberpunk-2077"] .meter::after {
+  background: repeating-linear-gradient(90deg, transparent 0 calc(20% - 3px), #000 calc(20% - 3px) 20%);
+}
+
+html[data-theme="cyberpunk-2077"] .lang-card {
+  font-size: 16px;
+}
+
+html[data-theme="cyberpunk-2077"] .lang-card b {
+  font-size: 15px;
+  color: #fcee0a;
+}
+
+/* ---------- 12. FORMATION : ligne de données ---------- */
+html[data-theme="cyberpunk-2077"] .route-path::before {
+  left: 6px;
+  width: 4px;
+  background: repeating-linear-gradient(to bottom, #fcee0a 0 10px, transparent 10px 16px);
+  border: none;
+  box-shadow: 0 0 8px rgba(252, 238, 10, .6);
+}
+
+html[data-theme="cyberpunk-2077"] .route-stop::before {
+  left: -37px;
+  top: 12px;
+  width: 10px;
+  height: 10px;
+  background: #fcee0a;
+  border: none;
+  box-shadow: 0 0 0 3px #000, 0 0 0 4px #fcee0a;
+  transform: rotate(45deg);
+}
+
+html[data-theme="cyberpunk-2077"] .route-sign .date,
+html[data-theme="cyberpunk-2077"] .exp-text .date {
+  font-size: 14px;
+  color: #00f0ff;
+}
+
+html[data-theme="cyberpunk-2077"] .route-sign h3,
+html[data-theme="cyberpunk-2077"] .exp-text h3 {
+  font-size: 19px;
+  color: #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .route-sign li::marker,
+html[data-theme="cyberpunk-2077"] .thm-proofs li::marker,
+html[data-theme="cyberpunk-2077"] .stage-text li::marker {
+  color: #fcee0a;
+}
+
+/* ---------- 13. STAGE ---------- */
+html[data-theme="cyberpunk-2077"] .photo-slot {
+  background-color: #070704;
+  background-image: repeating-linear-gradient(-45deg, rgba(252, 238, 10, .08) 0 6px, transparent 6px 12px);
+  border: 1px dashed #fcee0a;
+  color: #bdb878;
+}
+
+html[data-theme="cyberpunk-2077"] .stage-text {
+  font-size: 16px;
+}
+
+html[data-theme="cyberpunk-2077"] .stage-facts li {
+  border-top: 1px dotted #5a5505;
+}
+
+html[data-theme="cyberpunk-2077"] .stage-facts b,
+html[data-theme="cyberpunk-2077"] .stage-techs b,
+html[data-theme="cyberpunk-2077"] .exp-more a,
+html[data-theme="cyberpunk-2077"] .thm-proofs a {
+  color: #fcee0a;
+  font-size: 14px;
+}
+
+html[data-theme="cyberpunk-2077"] .exp-more a:hover,
+html[data-theme="cyberpunk-2077"] .thm-proofs a:hover {
+  background: #fcee0a;
+  color: #000;
+}
+
+/* ---------- 14. PROJETS ET CERTIFICATIONS : le coffre ---------- */
+html[data-theme="cyberpunk-2077"] .vault-frame {
+  background: #000;
+  border: 1px solid #fcee0a;
+  padding: 10px;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-shell {
+  background: #060604;
+  border: 1px solid #5a5505;
+  padding: 12px;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-topbar {
+  background: #000;
+  border-bottom: 2px solid #fcee0a;
+  color: #fcee0a;
+  font-size: 15px;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-btn {
+  border: 1px solid #fcee0a;
+  box-shadow: none;
+  color: #000;
+  font-size: 13px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 7px), calc(100% - 7px) 100%, 0 100%);
+}
+
+html[data-theme="cyberpunk-2077"] .vault-btn-green {
+  background: #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-btn-blue {
+  background: transparent;
+  color: #00f0ff;
+  border-color: #00f0ff;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-btn:hover {
+  animation: cp-glitch-text .35s steps(1) 1;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-navigator {
+  background: #000;
+  color: #fcee0a;
+  font-size: 14px;
+  border-top: 1px solid #3d3a05;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-navigator span#box-count {
+  background: #000;
+  border: 1px solid #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-arrow {
+  background: #000;
+  border: 1px solid #fcee0a;
+  box-shadow: none;
+  color: #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-filters {
+  background: #090905;
+  border-top: 1px solid #3d3a05;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-filter-btn {
+  font-size: 12px;
+  background: #000;
+  color: #fcee0a;
+  border: 1px solid #fcee0a;
+  box-shadow: none;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-filter-btn:hover {
+  background: rgba(252, 238, 10, .18);
+}
+
+html[data-theme="cyberpunk-2077"] .vault-filter-btn.active {
+  background: #fcee0a;
+  color: #000;
+  box-shadow: none;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-body {
+  background-color: #050503;
+  background-image:
+    linear-gradient(rgba(252, 238, 10, .05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(252, 238, 10, .05) 1px, transparent 1px);
+  background-size: 22px 22px;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-preview {
+  background-color: #000;
+  background-image: repeating-linear-gradient(-45deg, rgba(252, 238, 10, .07) 0 6px, transparent 6px 12px);
+  border: 1px solid #fcee0a;
+  color: #e8e2a0;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-preview .proj-name {
+  font-size: 14px;
+  color: #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-preview .proj-number {
+  font-size: 13px;
+  color: #00f0ff;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-details {
+  background-color: #0b0b07;
+  font-size: 16px;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-details h4 {
+  font-size: 16px;
+  color: #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-details .proj-desc {
+  font-size: 15px;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-details .proj-link {
+  background: #fcee0a;
+  color: #000;
+  border: none;
+  box-shadow: none;
+  font-size: 14px;
+  letter-spacing: 2px;
+  clip-path: polygon(0 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%);
+}
+
+html[data-theme="cyberpunk-2077"] .vault-details .proj-link:hover {
+  animation: cp-glitch-text .35s steps(1) 1;
+}
+
+html[data-theme="cyberpunk-2077"] .vault-details .proj-link.is-pending {
+  background: transparent;
+  color: #8f8a3a;
+  border: 1px dashed #6e6806;
+}
+
+html[data-theme="cyberpunk-2077"] .box-grid {
+  background-color: #000;
+  background-image: none;
+  border: 1px solid #5a5505;
+}
+
+html[data-theme="cyberpunk-2077"] .box-slot {
+  filter: none;
+}
+
+html[data-theme="cyberpunk-2077"] .box-slot:hover {
+  background: rgba(252, 238, 10, .12);
+  border-color: #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .box-slot.active {
+  background: rgba(252, 238, 10, .16);
+  border: 1px solid #fcee0a;
+  box-shadow: 0 0 14px rgba(252, 238, 10, .55);
+}
+
+/* étiquettes */
+html[data-theme="cyberpunk-2077"] .tag {
+  background: #000;
+  color: #fcee0a;
+  border: 1px solid #6e6806;
+  font-size: 12px;
+  padding: 2px 7px;
+  letter-spacing: 1px;
+}
+
+html[data-theme="cyberpunk-2077"] .tag-c {
+  background: #fcee0a !important;
+  color: #000 !important;
+  border: 1px solid #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .tag[class*="lv-"] {
+  color: #000;
+  border: 1px solid #000;
+}
+
+html[data-theme="cyberpunk-2077"] .tag.lv-i {
+  background: #00f0ff;
+}
+
+html[data-theme="cyberpunk-2077"] .tag.lv-e {
+  background: #8f8a3a;
+}
+
+html[data-theme="cyberpunk-2077"] .tag.lv-m {
+  background: #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .tag.lv-h {
+  background: #ff003c;
+  color: #000;
+}
+
+html[data-theme="cyberpunk-2077"] .tag.lv-x {
+  background: #ff003c;
+  box-shadow: 0 0 10px rgba(255, 0, 60, .6);
+}
+
+/* ---------- 15. CV, CONTACT, TRYHACKME, OPENCLASSROOMS ---------- */
+html[data-theme="cyberpunk-2077"] .cv-panel p {
+  font-size: 17px;
+}
+
+html[data-theme="cyberpunk-2077"] .item-row {
+  background-color: #0e0e08;
+}
+
+html[data-theme="cyberpunk-2077"] .item-row b,
+html[data-theme="cyberpunk-2077"] .contact-item .label {
+  font-size: 14px;
+  color: #00f0ff;
+}
+
+html[data-theme="cyberpunk-2077"] .item-row>span:last-child {
+  font-size: 16px;
+}
+
+html[data-theme="cyberpunk-2077"] .contact-panel {
+  background-color: #050503;
+  padding: 18px;
+}
+
+html[data-theme="cyberpunk-2077"] .contact-item .value {
+  font-size: 18px;
+  color: #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] a.contact-item:hover {
+  background-color: #fcee0a;
+  background-image: none;
+}
+
+html[data-theme="cyberpunk-2077"] a.contact-item:hover .value,
+html[data-theme="cyberpunk-2077"] a.contact-item:hover .label {
+  color: #000;
+}
+
+html[data-theme="cyberpunk-2077"] .thm-card summary::before {
+  color: #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .thm-name {
+  font-size: 16px;
+}
+
+html[data-theme="cyberpunk-2077"] .thm-block,
+html[data-theme="cyberpunk-2077"] .oc-part {
+  color: #fcee0a;
+  text-shadow: none;
+  font-size: 16px;
+}
+
+html[data-theme="cyberpunk-2077"] body[data-page="tryhackme"] .section-inner>p,
+html[data-theme="cyberpunk-2077"] body[data-page="openclassrooms"] .section-inner>p {
+  color: #bdb878;
+}
+
+/* ---------- 16. PIED DE PAGE ---------- */
+html[data-theme="cyberpunk-2077"] footer.site-footer {
+  background: #000;
+  border-top: 2px solid #fcee0a;
+  color: #8f8a3a;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+html[data-theme="cyberpunk-2077"] footer.site-footer::before {
+  content: "// ";
+  color: #00f0ff;
+}
+
+/* ---------- 17. PETITS ÉCRANS ---------- */
+@media (max-width:640px) {
+  html[data-theme="cyberpunk-2077"] .hero-title {
+    font-size: 21px;
+    letter-spacing: 2px;
+  }
+
+  html[data-theme="cyberpunk-2077"] .page-hero.tall .hero-title {
+    font-size: 26px;
+  }
+
+  html[data-theme="cyberpunk-2077"] .page-hero {
+    --sky-h: 70px;
+  }
+
+  html[data-theme="cyberpunk-2077"] .page-hero.tall {
+    --sky-h: 100px;
+    min-height: 340px;
+  }
+
+  html[data-theme="cyberpunk-2077"] .section-title {
+    font-size: 19px;
+    letter-spacing: 2px;
+  }
+
+  html[data-theme="cyberpunk-2077"] .trainer-card {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- 18. AJUSTEMENTS TRYHACKME / OPENCLASSROOMS ---------- */
+html[data-theme="cyberpunk-2077"] .thm-badges .lang-card {
+  border-top: 3px solid #fcee0a;
+  border-left: 1px solid #5a5505;
+  background-color: #0b0b07;
+}
+
+html[data-theme="cyberpunk-2077"] .thm-card summary h3 {
+  font-size: 16px;
+  letter-spacing: 1.5px;
+}
+
+html[data-theme="cyberpunk-2077"] .thm-card .item-row.thm-room {
+  border-left: 3px solid #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .thm-card>ul:not(.item-list) {
+  font-size: 15px;
 }
