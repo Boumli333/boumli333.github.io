@@ -9,6 +9,7 @@
   --night-2: #232a4d;
   --night-3: #10132a;
   --frame: #0e1026;
+  --frame-edge: #4a4470;
   --cream: #efe6cf;
   --cream-2: #e2d6b3;
   --ink: #2c2438;
@@ -286,7 +287,7 @@ img {
   max-width: 1100px;
   margin: 16px auto;
   border: 6px solid var(--frame);
-  box-shadow: 0 0 0 3px #4a4470, 0 0 0 6px var(--frame), 0 24px 60px rgba(0, 0, 0, .6);
+  box-shadow: 0 0 0 3px var(--frame-edge), 0 0 0 6px var(--frame), 0 24px 60px rgba(0, 0, 0, .6);
   overflow: hidden;
   position: relative;
   min-height: calc(100vh - 32px);
@@ -380,6 +381,7 @@ img {
 }
 
 .lang-btn,
+.theme-btn,
 .menu-toggle {
   background: var(--night);
   color: var(--gold);
@@ -394,6 +396,7 @@ img {
 }
 
 .lang-btn:hover,
+.theme-btn:hover,
 .menu-toggle:hover {
   background: var(--gold);
   color: var(--night);
@@ -2099,8 +2102,16 @@ footer.site-footer {
 @media (max-width:640px) {
 
   /* la barre d'état passe sur deux lignes : le menu des langues prend toute la largeur */
-  .lang-switch {
+  .lang-switch,
+  .theme-switch {
     position: static;
+  }
+
+  .theme-menu {
+    left: 8px;
+    right: 8px;
+    width: auto;
+    top: calc(100% + 4px);
   }
 
   .lang-menu {
@@ -2177,7 +2188,7 @@ body:is(:lang(zh), :lang(ja), :lang(ko), :lang(hi)),
 }
 
 /* tout ce qui est en police pixel passe sur la police de repli : on grossit un peu pour la lisibilité */
-html:is(:lang(zh), :lang(ja), :lang(ko), :lang(hi)) :is(.status-bar, .menu-toggle, .lang-btn, .ingame-menu a, .ingame-menu button, .page-nav, .quick-card b, .badge,
+html:is(:lang(zh), :lang(ja), :lang(ko), :lang(hi)) :is(.status-bar, .menu-toggle, .lang-btn, .theme-btn, .ingame-menu a, .ingame-menu button, .page-nav, .quick-card b, .badge,
   .vault-topbar, .vault-btn, .vault-navigator, .vault-filter-btn, .tag, .stat-label, .lang-card b, .item-row b,
   .contact-item .label, .route-sign .date, .exp-text .date, .exp-more a, .vault-details h4,
   .vault-details .proj-link, .oc-part, .vault-preview .proj-name, .vault-preview .proj-number, .stage-facts b, .stage-techs b,
@@ -2429,4 +2440,137 @@ body[data-page="openclassrooms"] .section-inner>p {
 .thm-card>ul:not(.item-list) {
   margin: 8px 0 0;
   padding-left: 20px;
+}
+
+/* =========================================================
+   9. THEMES (sélecteur)
+   Le style de ce fichier est celui du thème par défaut « jeu-retro »
+   (aucun attribut data-theme sur <html>).
+   Changement léger : un bloc html[data-theme="<id>"] avec des jetons ici.
+   Changement radical : un fichier CSS dédié par thème (voir THEMES dans script.js).
+   Jetons utiles : --night / --night-2 / --night-3 (fond),
+   --frame / --frame-edge / --border (cadre, bordures),
+   --cream / --cream-2 (panneaux), --ink (texte sur panneau),
+   --white, --gold, --route / --route-dark, --rose.
+   ========================================================= */
+.theme-switch {
+  position: relative;
+}
+
+.theme-btn #theme-btn-label {
+  white-space: nowrap;
+}
+
+.theme-swatch {
+  display: inline-flex;
+  flex: 0 0 auto;
+  outline: 2px solid var(--border);
+}
+
+.theme-btn .theme-swatch {
+  outline-color: rgba(255, 255, 255, .55);
+  outline-width: 1px;
+}
+
+.theme-swatch i {
+  display: block;
+  width: 7px;
+  height: 12px;
+}
+
+.theme-menu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  width: min(250px, calc(100vw - 48px));
+  max-height: calc(100vh - 90px);
+  overflow-y: auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0 6px 6px;
+  z-index: 300;
+  background-color: var(--cream);
+  background-image: var(--grain-paper);
+  border: 4px solid var(--border);
+  box-shadow: inset 0 0 0 2px var(--gold), 5px 5px 0 rgba(0, 0, 0, .5);
+}
+
+.theme-menu[hidden] {
+  display: none;
+}
+
+.theme-menu li {
+  margin: 0;
+  min-width: 0;
+}
+
+.theme-menu .theme-menu-title {
+  margin: 0 -6px 2px;
+  padding: 10px 8px 12px;
+  text-align: center;
+  font-family: var(--font-title);
+  font-size: 9px;
+  color: var(--white);
+  text-shadow: 2px 2px 0 var(--ink);
+  background:
+    repeating-linear-gradient(90deg, var(--route-dark) 0 4px, transparent 4px 8px) bottom/100% 4px no-repeat,
+    linear-gradient(to bottom, #7fb8c9 0 65%, var(--route) 65% 100%);
+  border-bottom: 3px solid var(--border);
+}
+
+.theme-menu button {
+  width: 100%;
+  text-align: left;
+  background: var(--white);
+  border: 2px solid var(--border);
+  border-left: 8px solid var(--route);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 19px;
+  line-height: 1.2;
+  padding: 7px 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 2px 2px 0 rgba(0, 0, 0, .25);
+  transition: transform .08s ease;
+}
+
+.theme-menu button:hover,
+.theme-menu button:focus-visible {
+  background: repeating-linear-gradient(135deg, var(--rose) 0 6px, #e3a3b5 6px 12px);
+  transform: translateX(-2px);
+}
+
+.theme-menu button:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: -1px;
+}
+
+.theme-menu button.active {
+  background: repeating-linear-gradient(135deg, var(--gold) 0 6px, #f2c866 6px 12px);
+}
+
+.theme-menu .theme-name {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.theme-menu button.active .theme-name::before {
+  content: "▶ ";
+}
+
+.theme-menu button:is(:lang(zh), :lang(ja), :lang(ko), :lang(hi)) {
+  font-family: var(--font-body);
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .theme-menu button {
+    transition: none;
+  }
 }

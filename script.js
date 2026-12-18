@@ -285,6 +285,8 @@ const TRANSLATIONS = {
     "nav.cv": "CV",
     "nav.contact": "CONTACT",
     "nav.menu": "MENU",
+    "theme.title": "THÈME",
+    "theme.jeu-retro": "Jeu rétro",
     "nav.close": "FERMER",
 
     "status.home": "ACCUEIL",
@@ -436,6 +438,8 @@ const TRANSLATIONS = {
     "nav.cv": "CV",
     "nav.contact": "CONTACT",
     "nav.menu": "MENU",
+    "theme.title": "THEME",
+    "theme.jeu-retro": "Retro game",
     "nav.close": "CLOSE",
 
     "status.home": "HOME",
@@ -589,6 +593,8 @@ const TRANSLATIONS = {
     "nav.cv": "CV",
     "nav.contact": "CONTACTO",
     "nav.menu": "MENÚ",
+    "theme.title": "TEMA",
+    "theme.jeu-retro": "Juego retro",
     "nav.close": "CERRAR",
     "status.home": "INICIO",
     "status.profile": "PERFIL",
@@ -729,6 +735,8 @@ const TRANSLATIONS = {
     "nav.cv": "CV",
     "nav.contact": "KONTAKT",
     "nav.menu": "MENÜ",
+    "theme.title": "THEMA",
+    "theme.jeu-retro": "Retro-Spiel",
     "nav.close": "SCHLIESSEN",
     "status.home": "START",
     "status.profile": "PROFIL",
@@ -869,6 +877,8 @@ const TRANSLATIONS = {
     "nav.cv": "CV",
     "nav.contact": "CONTATO",
     "nav.menu": "MENU",
+    "theme.title": "TEMA",
+    "theme.jeu-retro": "Jogo retrô",
     "nav.close": "FECHAR",
     "status.home": "INÍCIO",
     "status.profile": "PERFIL",
@@ -1009,6 +1019,8 @@ const TRANSLATIONS = {
     "nav.cv": "CV",
     "nav.contact": "CONTATTI",
     "nav.menu": "MENU",
+    "theme.title": "TEMA",
+    "theme.jeu-retro": "Gioco retrò",
     "nav.close": "CHIUDI",
     "status.home": "HOME",
     "status.profile": "PROFILO",
@@ -1149,6 +1161,8 @@ const TRANSLATIONS = {
     "nav.cv": "CV",
     "nav.contact": "CONTACT",
     "nav.menu": "MENU",
+    "theme.title": "THEMA",
+    "theme.jeu-retro": "Retrospel",
     "nav.close": "SLUITEN",
     "status.home": "HOME",
     "status.profile": "PROFIEL",
@@ -1289,6 +1303,8 @@ const TRANSLATIONS = {
     "nav.cv": "简历",
     "nav.contact": "联系",
     "nav.menu": "菜单",
+    "theme.title": "主题",
+    "theme.jeu-retro": "复古游戏",
     "nav.close": "关闭",
     "status.home": "首页",
     "status.profile": "简介",
@@ -1429,6 +1445,8 @@ const TRANSLATIONS = {
     "nav.cv": "履歴書",
     "nav.contact": "連絡先",
     "nav.menu": "メニュー",
+    "theme.title": "テーマ",
+    "theme.jeu-retro": "レトロゲーム",
     "nav.close": "閉じる",
     "status.home": "ホーム",
     "status.profile": "プロフィール",
@@ -1569,6 +1587,8 @@ const TRANSLATIONS = {
     "nav.cv": "РЕЗЮМЕ",
     "nav.contact": "КОНТАКТЫ",
     "nav.menu": "МЕНЮ",
+    "theme.title": "ТЕМА",
+    "theme.jeu-retro": "Ретро-игра",
     "nav.close": "ЗАКРЫТЬ",
     "status.home": "ГЛАВНАЯ",
     "status.profile": "ПРОФИЛЬ",
@@ -1709,6 +1729,8 @@ const TRANSLATIONS = {
     "nav.cv": "सीवी",
     "nav.contact": "संपर्क",
     "nav.menu": "मेनू",
+    "theme.title": "थीम",
+    "theme.jeu-retro": "रेट्रो गेम",
     "nav.close": "बंद करें",
     "status.home": "होम",
     "status.profile": "प्रोफ़ाइल",
@@ -1849,6 +1871,8 @@ const TRANSLATIONS = {
     "nav.cv": "이력서",
     "nav.contact": "연락처",
     "nav.menu": "메뉴",
+    "theme.title": "테마",
+    "theme.jeu-retro": "레트로 게임",
     "nav.close": "닫기",
     "status.home": "홈",
     "status.profile": "프로필",
@@ -1993,6 +2017,194 @@ const LANG_META = [
   { code: "hi", label: "हिन्दी" },
   { code: "ko", label: "한국어" },
 ];
+
+/* =========================================================
+   THÈMES
+   Un thème = une entrée dans THEMES. Au choix :
+   - changement léger (couleurs) : un bloc html[data-theme="<id>"] { … } dans styles.css (section 9)
+   - changement radical (polices, mise en page, décor…) : un fichier CSS dédié,
+     indiqué par `css: "themes/<id>.css"`. Il est chargé après styles.css et
+     remplace le style du thème « jeu-retro » (celui de styles.css). L'attribut
+     data-theme="<id>" est posé sur <html> pour viser les éléments.
+   Champs : id (sans accent), name (affiché si pas de traduction),
+   colors (3 pastilles du menu), css (facultatif).
+   Traduction facultative : clé "theme.<id>" dans TRANSLATIONS.
+   Le thème par défaut « jeu-retro » est le style d'origine : aucun CSS en plus.
+   ========================================================= */
+const THEMES = [
+  { id: "jeu-retro", name: "Jeu rétro", colors: ["#1b1e3a", "#eab64d", "#4ba67a"] },
+];
+const DEFAULT_THEME = "jeu-retro";
+
+// Repli en mémoire si localStorage est bloqué (comme pour la langue)
+let memoryTheme = null;
+
+function themeFromUrl(){
+  try {
+    const v = new URLSearchParams(location.search).get('theme');
+    return THEMES.some(th => th.id === v) ? v : null;
+  } catch (e) { return null; }
+}
+
+// Priorité : choix fait sur cette page > ?theme= dans l'adresse > localStorage > thème d'origine
+function getTheme(){
+  let id = memoryTheme || themeFromUrl();
+  if (!id) { try { id = localStorage.getItem('site-theme'); } catch (e) {} }
+  return THEMES.some(th => th.id === id) ? id : DEFAULT_THEME;
+}
+
+function setThemeStorage(id){
+  memoryTheme = id;
+  try { localStorage.setItem('site-theme', id); } catch (e) {}
+}
+
+function applyTheme(){
+  const id = getTheme();
+  const root = document.documentElement;
+  if (id === DEFAULT_THEME) root.removeAttribute('data-theme');
+  else root.setAttribute('data-theme', id);
+  loadThemeCss(id);
+}
+
+// Feuille de style propre au thème (facultative) : ajoutée, changée ou retirée selon le thème
+function loadThemeCss(id){
+  const th = THEMES.find(x => x.id === id);
+  const href = th && th.css;
+  let link = document.getElementById('theme-css');
+  if (!href) { if (link) link.remove(); return; }
+  if (!link) {
+    link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.id = 'theme-css';
+    document.head.appendChild(link);
+  }
+  if (link.getAttribute('href') !== href) link.setAttribute('href', href);
+}
+
+// Appliqué tout de suite, avant le premier affichage, pour éviter un flash du mauvais thème
+applyTheme();
+
+function themeLabel(th){
+  const dict = TRANSLATIONS[getLang()] || {};
+  return dict['theme.' + th.id] || th.name;
+}
+
+function themeSwatchHTML(th){
+  return '<span class="theme-swatch" aria-hidden="true">' +
+    th.colors.map(c => `<i style="background:${c}"></i>`).join('') + '</span>';
+}
+
+function openThemeMenu(){
+  const menu = document.getElementById('theme-menu');
+  const btn = document.getElementById('theme-btn');
+  if (!menu) return;
+  menu.removeAttribute('hidden');
+  if (btn) btn.setAttribute('aria-expanded', 'true');
+}
+
+function closeThemeMenu(){
+  const menu = document.getElementById('theme-menu');
+  const btn = document.getElementById('theme-btn');
+  if (!menu) return;
+  menu.setAttribute('hidden', '');
+  if (btn) btn.setAttribute('aria-expanded', 'false');
+}
+
+// Le bouton est créé ici : rien à modifier dans les fichiers HTML
+function buildThemeSwitcher(){
+  const bar = document.querySelector('.status-right');
+  if (!bar || document.getElementById('theme-btn')) return;
+  const wrap = document.createElement('div');
+  wrap.className = 'theme-switch';
+  wrap.innerHTML =
+    '<button class="theme-btn" id="theme-btn" type="button" aria-haspopup="true" aria-expanded="false">' +
+      '<span id="theme-btn-swatch"></span><span id="theme-btn-label"></span>' +
+    '</button>' +
+    '<ul class="theme-menu" id="theme-menu" hidden></ul>';
+  bar.insertBefore(wrap, bar.querySelector('.lang-switch'));
+}
+
+// Met à jour le bouton et reconstruit le menu (noms dans la langue courante, thème actif)
+function updateThemeSwitcherUI(){
+  const btn = document.getElementById('theme-btn');
+  const menu = document.getElementById('theme-menu');
+  if (!btn || !menu) return;
+  const current = getTheme();
+  const cur = THEMES.find(th => th.id === current) || THEMES[0];
+  const title = t('theme.title') || 'THEME';
+  document.getElementById('theme-btn-swatch').innerHTML = themeSwatchHTML(cur);
+  document.getElementById('theme-btn-label').textContent = title;
+  btn.setAttribute('title', title + ' : ' + themeLabel(cur));
+  btn.setAttribute('aria-label', title + ' : ' + themeLabel(cur));
+  menu.innerHTML = '<li class="theme-menu-title" aria-hidden="true">' + title + '</li>' +
+    THEMES.map(th => `
+      <li><button type="button" data-theme="${th.id}" aria-pressed="${th.id === current}"${th.id === current ? ' class="active"' : ''}>
+        ${themeSwatchHTML(th)}
+        <span class="theme-name">${themeLabel(th)}</span>
+      </button></li>`).join('');
+}
+
+function setTheme(id){
+  if (!THEMES.some(th => th.id === id)) return;
+  setThemeStorage(id);
+  // Met à jour ?theme= dans l'adresse, comme pour la langue
+  try {
+    const url = new URL(location.href);
+    if (url.searchParams.has('lang') || url.searchParams.has('theme')) {
+      if (id === DEFAULT_THEME) url.searchParams.delete('theme');
+      else url.searchParams.set('theme', id);
+      history.replaceState(null, '', url);
+    }
+  } catch (e) {}
+  applyTheme();
+  decorateLinks();
+  updateThemeSwitcherUI();
+  closeThemeMenu();
+}
+
+function initThemeSwitcher(){
+  buildThemeSwitcher();
+  const btn = document.getElementById('theme-btn');
+  const menu = document.getElementById('theme-menu');
+  if (!btn || !menu) return;
+  updateThemeSwitcherUI();
+  const options = () => Array.from(menu.querySelectorAll('button[data-theme]'));
+
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    if (menu.hasAttribute('hidden')) {
+      closeLangMenu();
+      const gameMenu = document.getElementById('ingame-menu');
+      if (gameMenu) gameMenu.setAttribute('hidden', '');
+      document.getElementById('menu-toggle')?.setAttribute('aria-expanded', 'false');
+      openThemeMenu();
+      (menu.querySelector('button.active') || options()[0])?.focus();
+    } else closeThemeMenu();
+  });
+
+  menu.addEventListener('click', (e) => {
+    e.stopPropagation();
+    const b = e.target.closest('button[data-theme]');
+    if (!b) return;
+    setTheme(b.getAttribute('data-theme'));
+    btn.focus();
+  });
+
+  menu.addEventListener('keydown', (e) => {
+    if (e.key !== 'ArrowDown' && e.key !== 'ArrowUp') return;
+    e.preventDefault();
+    const list = options();
+    const step = e.key === 'ArrowDown' ? 1 : -1;
+    list[(list.indexOf(document.activeElement) + step + list.length) % list.length].focus();
+  });
+
+  document.addEventListener('click', () => closeThemeMenu());
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape' || menu.hasAttribute('hidden')) return;
+    closeThemeMenu();
+    btn.focus();
+  });
+}
 
 
 
@@ -2236,16 +2448,18 @@ function getLang(){
   return (lang && TRANSLATIONS[lang]) ? lang : 'fr';
 }
 
-// Ajoute ?lang=xx à tous les liens internes (.html) pour garder la langue d'une page à l'autre
+// Ajoute ?lang=xx (et &theme=xx si thème non standard) à tous les liens internes (.html)
 function decorateLinks(){
   const lang = getLang();
+  const theme = getTheme();
+  const themeParam = theme === DEFAULT_THEME ? '' : '&theme=' + theme;
   document.querySelectorAll('a[href]').forEach(a => {
     if (!a.dataset.baseHref) {
       const href = a.getAttribute('href');
       if (!/^(?![a-z][a-z0-9+.-]*:|#)[^?#]*\.html$/i.test(href)) return;
       a.dataset.baseHref = href;
     }
-    a.setAttribute('href', a.dataset.baseHref + '?lang=' + lang);
+    a.setAttribute('href', a.dataset.baseHref + '?lang=' + lang + themeParam);
   });
 }
 
@@ -2287,6 +2501,7 @@ function applyTranslations(){
   if (titleKey) document.title = t(titleKey);
 
   updateLangSwitcherUI();
+  updateThemeSwitcherUI();
   decorateLinks();
 }
 
@@ -2378,6 +2593,7 @@ function initLangSwitcher(){
   btn.addEventListener('click', (e) => {
     e.stopPropagation();
     if (menu.hasAttribute('hidden')) {
+      closeThemeMenu();
       const gameMenu = document.getElementById('ingame-menu');
       if (gameMenu) gameMenu.setAttribute('hidden', '');
       document.getElementById('menu-toggle')?.setAttribute('aria-expanded', 'false');
@@ -2629,6 +2845,7 @@ function initMenuToggle(){
   btn.addEventListener('click', (e) => {
     e.stopPropagation();
     closeLangMenu();
+    closeThemeMenu();
     if (menu.hasAttribute('hidden')) open();
     else close();
   });
@@ -2679,8 +2896,11 @@ function onReady(fn){
     });
     const urlLang = langFromUrl();
     if (urlLang) setLangStorage(urlLang);
+    const urlTheme = themeFromUrl();
+    if (urlTheme) setThemeStorage(urlTheme);
+    applyTheme();
     // Chaque étape est isolée : si l'une échoue, les autres fonctionnent quand même
-    [applyTranslations, renderSkills, renderProjects, renderIcons, initLangSwitcher, initMenuToggle, restartHomeIntro]
+    [applyTranslations, renderSkills, renderProjects, renderIcons, initLangSwitcher, initThemeSwitcher, initMenuToggle, restartHomeIntro]
       .forEach(step => {
         try { step(); } catch (e) { console.error('[portfolio] ' + step.name + ' a échoué :', e); }
       });
