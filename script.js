@@ -238,7 +238,7 @@ const CERTIFICATIONS = [
     ko: { name: "나의 진로 계획", desc: "진로 계획과 BTS SIO SLAM 1학년에 취득한 인증 소개.", tags: ["작성 예정"] },
   },
   {
-    link: "https://cyber.gouv.fr/le-mooc-secnumacademie",
+    link: "secnumacademie.html",
     fr: { name: "SecNumAcadémie", desc: "Attestation de suivi du MOOC de l'ANSSI : 4 modules (panorama de la SSI, sécurité de l'authentification, sécurité sur Internet, sécurité du poste de travail et nomadisme), validés à 80 % minimum.", tags: ["Cybersécurité"] },
     en: { name: "SecNumAcadémie", desc: "Completion certificate for the ANSSI MOOC: 4 modules (ISS overview, authentication security, Internet security, workstation and mobile security), each passed with at least 80%.", tags: ["Cybersecurity"] },
     es: { name: "SecNumAcadémie", desc: "Certificado de seguimiento del MOOC de la ANSSI: 4 módulos (panorama de la seguridad de los sistemas de información, autenticación, seguridad en Internet, puesto de trabajo y movilidad), superados con un mínimo del 80 %.", tags: ["Ciberseguridad"] },
