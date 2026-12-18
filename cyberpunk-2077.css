@@ -1186,3 +1186,23 @@ html[data-theme="cyberpunk-2077"] footer.site-footer::before {
     grid-template-columns: 1fr;
   }
 }
+
+/* ---------- 18. AJUSTEMENTS TRYHACKME / OPENCLASSROOMS ---------- */
+html[data-theme="cyberpunk-2077"] .thm-badges .lang-card {
+  border-top: 3px solid #fcee0a;
+  border-left: 1px solid #5a5505;
+  background-color: #0b0b07;
+}
+
+html[data-theme="cyberpunk-2077"] .thm-card summary h3 {
+  font-size: 16px;
+  letter-spacing: 1.5px;
+}
+
+html[data-theme="cyberpunk-2077"] .thm-card .item-row.thm-room {
+  border-left: 3px solid #fcee0a;
+}
+
+html[data-theme="cyberpunk-2077"] .thm-card>ul:not(.item-list) {
+  font-size: 15px;
+}
